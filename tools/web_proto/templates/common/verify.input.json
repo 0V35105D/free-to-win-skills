@@ -1,0 +1,11 @@
+{
+  "seed": 7,
+  "ticks": 120,
+  "events": [
+    { "tick": 0, "kind": "press", "action": "start" },
+    { "tick": 10, "kind": "down", "action": "right" },
+    { "tick": 40, "kind": "up", "action": "right" },
+    { "tick": 60, "kind": "down", "action": "left" },
+    { "tick": 75, "kind": "up", "action": "left" }
+  ]
+}

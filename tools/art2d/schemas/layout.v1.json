@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "layout.v1",
+  "title": "A side-view level: ground spans, platforms, gaps, spawns and exits, with the controller's jump.",
+  "type": "object",
+  "required": [
+    "schema",
+    "name",
+    "width",
+    "physics",
+    "spans",
+    "spawns"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "art2d.layout.v1"
+    },
+    "name": {
+      "$ref": "#/$defs/name"
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "physics": {
+      "type": "object",
+      "required": [
+        "jumpHeight",
+        "jumpDistance",
+        "stepUp"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "jumpHeight": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "jumpDistance": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "stepUp": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "x0",
+          "x1",
+          "kind"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "x0": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "x1": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "kind": {
+            "enum": [
+              "ground",
+              "gap",
+              "hazard"
+            ]
+          },
+          "y": {
+            "type": "number"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "x0",
+          "x1",
+          "y"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/name"
+          },
+          "x0": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "x1": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "y": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "spawns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "x",
+          "y"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/name"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "exits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "x",
+          "y"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/name"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "name": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+    }
+  }
+}

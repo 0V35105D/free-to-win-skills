@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "packs": {
+    "meta": {
+      "description": "Shared rules, project setup skill, neutral visual-judge agent, configurable spending guard, and settings fragment",
+      "rules": [
+        "packs/meta/rules/godot-scenes.md",
+        "packs/meta/rules/gdscript.md",
+        "packs/meta/rules/web-proto.md",
+        "packs/meta/rules/process-fallback.md"
+      ],
+      "agents": [
+        "packs/meta/agents/visual-judge.md"
+      ],
+      "hooks": [
+        "packs/meta/hooks/class1_guard.py"
+      ],
+      "data": [],
+      "notices": [
+        "THIRD-PARTY.md"
+      ],
+      "settings_template": "packs/meta/settings.template.json",
+      "skills": ["packs/meta/skills/game-setup-project"],
+      "tools": [],
+      "kit": false
+    },
+    "craft": {
+      "description": "Shared game design, genre router, balance math, playtest, feel and audio skills",
+      "rules": [],
+      "agents": [],
+      "hooks": [],
+      "data": [],
+      "skills": [
+        "packs/godot-core/skills/game-genres",
+        "packs/godot-core/skills/game-craft",
+        "packs/godot-core/skills/game-balance",
+        "packs/godot-core/skills/game-playtest",
+        "packs/godot-core/skills/game-feel",
+        "packs/godot-core/skills/game-audio"
+      ],
+      "tools": ["tools/design_math"],
+      "kit": false
+    },
+    "godot-core": {
+      "description": "Godot 4.8 verification kit, game-verify and game-godot skills",
+      "rules": [],
+      "agents": [],
+      "hooks": [],
+      "data": [],
+      "skills": [
+        "packs/godot-core/skills/game-verify",
+        "packs/godot-core/skills/game-godot"
+      ],
+      "settings_template": "packs/godot-core/settings.template.json",
+      "tools": [],
+      "kit": true
+    },
+    "web-proto": {
+      "description": "Quick TS/Canvas/Three.js web prototype skill, scaffold and strict browser check",
+      "rules": [],
+      "agents": [],
+      "hooks": [],
+      "data": [],
+      "skills": ["packs/web-proto/skills/game-web-proto"],
+      "tools": ["tools/web_proto"],
+      "kit": false
+    },
+    "art-2d": {
+      "description": "Class-0 offline 2D art, animation, and map pipeline with Godot 4.8 and web export",
+      "rules": [],
+      "agents": [],
+      "hooks": [],
+      "data": [],
+      "skills": ["packs/art-2d/skills/game-art-2d"],
+      "tools": ["tools/art2d"],
+      "kit": false
+    },
+    "art-3d": {
+      "description": "Class-0 headless Blender 5.3 validation, QA renders and Godot/web GLB export",
+      "rules": [],
+      "agents": [],
+      "hooks": [],
+      "data": [],
+      "skills": ["packs/art-3d/skills/game-art-3d"],
+      "tools": ["tools/art3d"],
+      "kit": false
+    },
+    "art-materials": {
+      "description": "Class-0 Material Maker procedural PBR graphs, ORM/normal bakes, recipe pool and video ingest",
+      "rules": [],
+      "agents": [],
+      "hooks": [],
+      "data": [],
+      "skills": ["packs/art-materials/skills/game-materials"],
+      "tools": ["tools/materials"],
+      "kit": false
+    },
+    "art-local": {
+      "description": "Class-0 loopback-only ComfyUI client and local ffmpeg contact sheets and trailers",
+      "rules": [],
+      "agents": [],
+      "hooks": [],
+      "data": [],
+      "skills": ["packs/art-local/skills/game-art-local"],
+      "tools": ["tools/art_local"],
+      "kit": false
+    },
+    "assets-class1": {
+      "description": "Quote-only Class-1 paid media skill and spend/ledger router",
+      "rules": [],
+      "agents": [],
+      "hooks": [],
+      "data": [],
+      "skills": ["packs/assets-class1/skills/game-paid-media"],
+      "tools": ["tools/media_router"],
+      "kit": false
+    }
+  },
+  "profiles": {
+    "meta-only": {
+      "description": "Project setup skill, shared rules, neutral visual judge, spending guard, and settings fragment",
+      "packs": ["meta"]
+    },
+    "godot-core": {
+      "description": "Godot 4.8 verification harness, knowledge pack, and game design/craft suite",
+      "packs": ["meta", "craft", "godot-core"]
+    },
+    "godot-2d": {
+      "description": "Godot 4.8 core plus Class-0 2D art, animation, and map pipeline",
+      "packs": ["meta", "craft", "godot-core", "art-2d"]
+    },
+    "godot-3d": {
+      "description": "Godot 4.8 core plus Class-0 headless Blender 5.3 and Material Maker PBR pipelines",
+      "packs": ["meta", "craft", "godot-core", "art-3d", "art-materials"]
+    },
+    "web-proto": {
+      "description": "Quick TS/Canvas/Three.js web prototype pack with shared craft skills and Material Maker PBR",
+      "packs": ["meta", "craft", "web-proto", "art-materials"]
+    },
+    "assets-class0": {
+      "description": "All Class-0 asset pipelines (2D, 3D headless Blender, Material Maker PBR, local ComfyUI/ffmpeg)",
+      "packs": ["meta", "art-2d", "art-3d", "art-materials", "art-local"]
+    },
+    "assets-class1": {
+      "description": "Quote-only Class-1 paid media skill and spend/ledger router",
+      "packs": ["meta", "assets-class1"]
+    },
+    "full": {
+      "description": "Complete Free to Win Skills suite across all packs",
+      "packs": ["meta", "craft", "godot-core", "web-proto", "art-2d", "art-3d", "art-materials", "art-local", "assets-class1"]
+    }
+  }
+}

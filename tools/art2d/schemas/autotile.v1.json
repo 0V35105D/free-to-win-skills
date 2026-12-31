@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "autotile.v1",
+  "title": "A two-material corner autotile set, optionally with a map painted from a vertex grid.",
+  "type": "object",
+  "required": [
+    "schema",
+    "name",
+    "tileSize",
+    "materials"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "art2d.autotile.v1"
+    },
+    "name": {
+      "$ref": "#/$defs/name"
+    },
+    "tileSize": {
+      "type": "integer",
+      "minimum": 8,
+      "maximum": 64
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "variants": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8
+    },
+    "wobble": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "edge": {
+      "$ref": "#/$defs/hex"
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "colors"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "$ref": "#/$defs/name"
+          },
+          "colors": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/hex"
+            },
+            "minItems": 1,
+            "maxItems": 8
+          },
+          "walkable": {
+            "type": "boolean"
+          }
+        }
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "map": {
+      "type": "object",
+      "required": [
+        "vertices",
+        "spawns"
+      ],
+      "properties": {
+        "vertices": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[01]+$"
+          },
+          "minItems": 2
+        }
+      }
+    }
+  },
+  "$defs": {
+    "name": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+    },
+    "hex": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    }
+  }
+}

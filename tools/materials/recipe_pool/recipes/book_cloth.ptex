@@ -1,0 +1,288 @@
+{
+  "connections": [
+    {
+      "from": "weave",
+      "from_port": 0,
+      "to": "height_mix",
+      "to_port": 0
+    },
+    {
+      "from": "cloth_var",
+      "from_port": 0,
+      "to": "height_mix",
+      "to_port": 1
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "albedo_col",
+      "to_port": 0
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "rough_col",
+      "to_port": 0
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "normal_out",
+      "to_port": 0
+    },
+    {
+      "from": "weave",
+      "from_port": 0,
+      "to": "ao_out",
+      "to_port": 0
+    },
+    {
+      "from": "albedo_col",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "rough_col",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "normal_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    },
+    {
+      "from": "ao_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 5
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "height_to_depth",
+      "to_port": 0
+    },
+    {
+      "from": "height_to_depth",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 6
+    },
+    {
+      "from": "metal_zero",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 1
+    }
+  ],
+  "label": "book_cloth",
+  "name": "book_cloth",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "nodes": [
+    {
+      "export_paths": {},
+      "name": "Material",
+      "node_position": {
+        "x": 840.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "albedo_color": {
+          "a": 1.0,
+          "b": 1.0,
+          "g": 1.0,
+          "r": 1.0,
+          "type": "Color"
+        },
+        "ao": 1.0,
+        "depth_scale": 0.5,
+        "emission_energy": 1.0,
+        "flags_transparent": false,
+        "metallic": 1.0,
+        "normal": 1.0,
+        "roughness": 1.0,
+        "size": 10,
+        "sss": 0.0
+      },
+      "seed_int": 0,
+      "type": "material"
+    },
+    {
+      "name": "weave",
+      "node_position": {
+        "x": 0.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "columns": 48.0,
+        "rows": 48.0,
+        "width_x": 0.85,
+        "width_y": 0.85,
+        "stitch": 1.0
+      },
+      "seed_int": 0,
+      "type": "weave2"
+    },
+    {
+      "name": "cloth_var",
+      "node_position": {
+        "x": 0.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "noise": 2,
+        "scale_x": 8.0,
+        "scale_y": 8.0,
+        "folds": 0,
+        "iterations": 3.0,
+        "persistence": 0.55,
+        "offset": 0
+      },
+      "seed_int": 0,
+      "type": "fbm2"
+    },
+    {
+      "name": "height_mix",
+      "node_position": {
+        "x": 280.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "blend_type": 0,
+        "amount": 0.82
+      },
+      "seed_int": 0,
+      "type": "blend"
+    },
+    {
+      "name": "albedo_col",
+      "node_position": {
+        "x": 560.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.141176,
+              "g": 0.113725,
+              "pos": 0.0,
+              "r": 0.298039
+            },
+            {
+              "a": 1.0,
+              "b": 0.219608,
+              "g": 0.180392,
+              "pos": 0.55,
+              "r": 0.470588
+            },
+            {
+              "a": 1.0,
+              "b": 0.290196,
+              "g": 0.25098,
+              "pos": 1.0,
+              "r": 0.568627
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "rough_col",
+      "node_position": {
+        "x": 560.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.752941,
+              "g": 0.752941,
+              "pos": 0.0,
+              "r": 0.752941
+            },
+            {
+              "a": 1.0,
+              "b": 0.929412,
+              "g": 0.929412,
+              "pos": 1.0,
+              "r": 0.929412
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "metal_zero",
+      "node_position": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "color": 0.0
+      },
+      "seed_int": 0,
+      "type": "uniform_greyscale"
+    },
+    {
+      "name": "normal_out",
+      "node_position": {
+        "x": 560.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "param2": 0,
+        "size": 10.0,
+        "strength": 0.35,
+        "buffer": 1
+      },
+      "seed_int": 0,
+      "type": "normal_map2"
+    },
+    {
+      "name": "ao_out",
+      "node_position": {
+        "x": 280.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "param0": 10.0,
+        "param2": 1.2,
+        "param1": 12.0,
+        "param3": 1.0
+      },
+      "seed_int": 0,
+      "type": "occlusion2"
+    },
+    {
+      "name": "height_to_depth",
+      "node_position": {
+        "x": 560.0,
+        "y": -90.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    }
+  ],
+  "parameters": {},
+  "type": "graph"
+}

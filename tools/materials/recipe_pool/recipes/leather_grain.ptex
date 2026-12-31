@@ -1,0 +1,878 @@
+{
+  "connections": [
+    {
+      "from": "cells",
+      "from_port": 1,
+      "to": "cells_w",
+      "to_port": 0
+    },
+    {
+      "from": "flow",
+      "from_port": 0,
+      "to": "cells_w",
+      "to_port": 1
+    },
+    {
+      "from": "cells_w",
+      "from_port": 0,
+      "to": "pebble",
+      "to_port": 0
+    },
+    {
+      "from": "micro",
+      "from_port": 1,
+      "to": "micro_tone",
+      "to_port": 0
+    },
+    {
+      "from": "fold_noise",
+      "from_port": 0,
+      "to": "fold_line",
+      "to_port": 0
+    },
+    {
+      "from": "dye_noise",
+      "from_port": 0,
+      "to": "fold_zone",
+      "to_port": 0
+    },
+    {
+      "from": "fold_line",
+      "from_port": 0,
+      "to": "fold_mask",
+      "to_port": 0
+    },
+    {
+      "from": "fold_zone",
+      "from_port": 0,
+      "to": "fold_mask",
+      "to_port": 1
+    },
+    {
+      "from": "fold_mask",
+      "from_port": 0,
+      "to": "fold_dark",
+      "to_port": 0
+    },
+    {
+      "from": "wear_noise",
+      "from_port": 0,
+      "to": "wear_zone",
+      "to_port": 0
+    },
+    {
+      "from": "crack_cells",
+      "from_port": 1,
+      "to": "crack_w",
+      "to_port": 0
+    },
+    {
+      "from": "flow",
+      "from_port": 0,
+      "to": "crack_w",
+      "to_port": 1
+    },
+    {
+      "from": "crack_w",
+      "from_port": 0,
+      "to": "crack_line",
+      "to_port": 0
+    },
+    {
+      "from": "crack_line",
+      "from_port": 0,
+      "to": "crack_mask",
+      "to_port": 0
+    },
+    {
+      "from": "wear_zone",
+      "from_port": 0,
+      "to": "crack_mask",
+      "to_port": 1
+    },
+    {
+      "from": "crack_mask",
+      "from_port": 0,
+      "to": "crack_dark",
+      "to_port": 0
+    },
+    {
+      "from": "pebble",
+      "from_port": 0,
+      "to": "height_mix",
+      "to_port": 0
+    },
+    {
+      "from": "micro_tone",
+      "from_port": 0,
+      "to": "height_mix",
+      "to_port": 1
+    },
+    {
+      "from": "fold_dark",
+      "from_port": 0,
+      "to": "height_mix",
+      "to_port": 3
+    },
+    {
+      "from": "crack_dark",
+      "from_port": 0,
+      "to": "height_mix",
+      "to_port": 5
+    },
+    {
+      "from": "dye_noise",
+      "from_port": 0,
+      "to": "dye_col",
+      "to_port": 0
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "valley",
+      "to_port": 0
+    },
+    {
+      "from": "wear_zone",
+      "from_port": 0,
+      "to": "wear_mask",
+      "to_port": 0
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "wear_mask",
+      "to_port": 1
+    },
+    {
+      "from": "dye_col",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 0
+    },
+    {
+      "from": "worn_col",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 1
+    },
+    {
+      "from": "wear_mask",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 2
+    },
+    {
+      "from": "crease_col",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 3
+    },
+    {
+      "from": "valley",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 4
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "skin_rough",
+      "to_port": 0
+    },
+    {
+      "from": "skin_rough",
+      "from_port": 0,
+      "to": "rough_mix",
+      "to_port": 0
+    },
+    {
+      "from": "worn_rough",
+      "from_port": 0,
+      "to": "rough_mix",
+      "to_port": 1
+    },
+    {
+      "from": "wear_mask",
+      "from_port": 0,
+      "to": "rough_mix",
+      "to_port": 2
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "normal_out",
+      "to_port": 0
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "ao_out",
+      "to_port": 0
+    },
+    {
+      "from": "albedo_mix",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "rough_mix",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "normal_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    },
+    {
+      "from": "ao_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 5
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "height_to_depth",
+      "to_port": 0
+    },
+    {
+      "from": "height_to_depth",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 6
+    }
+  ],
+  "label": "material",
+  "name": "material",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "nodes": [
+    {
+      "export_paths": {},
+      "name": "Material",
+      "node_position": {
+        "x": 2240.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "albedo_color": {
+          "a": 1.0,
+          "b": 1.0,
+          "g": 1.0,
+          "r": 1.0,
+          "type": "Color"
+        },
+        "ao": 1.0,
+        "depth_scale": 0.5,
+        "emission_energy": 1.0,
+        "flags_transparent": false,
+        "metallic": 0.0,
+        "normal": 1.0,
+        "roughness": 1.0,
+        "size": 10,
+        "sss": 0.0
+      },
+      "seed_int": 0,
+      "type": "material"
+    },
+    {
+      "name": "flow",
+      "node_position": {
+        "x": 0.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 6.0,
+        "scale_y": 6.0,
+        "folds": 0,
+        "iterations": 3.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 719885386,
+      "type": "fbm2"
+    },
+    {
+      "name": "cells",
+      "node_position": {
+        "x": 0.0,
+        "y": -810.0
+      },
+      "parameters": {
+        "scale_x": 30.0,
+        "scale_y": 36.0,
+        "stretch_x": 1,
+        "stretch_y": 1,
+        "intensity": 0.75,
+        "randomness": 0.9
+      },
+      "seed_int": 1649760492,
+      "type": "voronoi2"
+    },
+    {
+      "name": "cells_w",
+      "node_position": {
+        "x": 280.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "mode": 0,
+        "amount": 0.02,
+        "eps": 0.05
+      },
+      "seed_int": 0,
+      "type": "warp"
+    },
+    {
+      "name": "pebble",
+      "node_position": {
+        "x": 560.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.101961,
+              "g": 0.101961,
+              "pos": 0.0,
+              "r": 0.101961
+            },
+            {
+              "a": 1.0,
+              "b": 0.45098,
+              "g": 0.45098,
+              "pos": 0.08,
+              "r": 0.45098
+            },
+            {
+              "a": 1.0,
+              "b": 0.8,
+              "g": 0.8,
+              "pos": 0.2,
+              "r": 0.8
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.45,
+              "r": 1.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "micro",
+      "node_position": {
+        "x": 0.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "scale_x": 96.0,
+        "scale_y": 110.0,
+        "stretch_x": 1,
+        "stretch_y": 1,
+        "intensity": 0.75,
+        "randomness": 0.95
+      },
+      "seed_int": 596516649,
+      "type": "voronoi2"
+    },
+    {
+      "name": "micro_tone",
+      "node_position": {
+        "x": 280.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.4,
+              "g": 0.4,
+              "pos": 0.0,
+              "r": 0.4
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.25,
+              "r": 1.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "fold_noise",
+      "node_position": {
+        "x": 0.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 3.0,
+        "scale_y": 4.0,
+        "folds": 0,
+        "iterations": 2.0,
+        "persistence": 0.4,
+        "offset": 0
+      },
+      "seed_int": 1189641421,
+      "type": "fbm2"
+    },
+    {
+      "name": "fold_line",
+      "node_position": {
+        "x": 280.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "value": 0.5,
+        "width": 0.07,
+        "contrast": 0.05,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_range"
+    },
+    {
+      "name": "fold_zone",
+      "node_position": {
+        "x": 280.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "value": 0.55,
+        "width": 0.2,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "fold_mask",
+      "node_position": {
+        "x": 560.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "fold_dark",
+      "node_position": {
+        "x": 840.0,
+        "y": 90.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    },
+    {
+      "name": "wear_noise",
+      "node_position": {
+        "x": 0.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 3.0,
+        "scale_y": 3.0,
+        "folds": 0,
+        "iterations": 6.0,
+        "persistence": 0.6,
+        "offset": 0
+      },
+      "seed_int": 1025202362,
+      "type": "fbm2"
+    },
+    {
+      "name": "wear_zone",
+      "node_position": {
+        "x": 280.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "value": 0.58,
+        "width": 0.25,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "crack_cells",
+      "node_position": {
+        "x": 0.0,
+        "y": -630.0
+      },
+      "parameters": {
+        "scale_x": 20.0,
+        "scale_y": 28.0,
+        "stretch_x": 1,
+        "stretch_y": 1,
+        "intensity": 0.75,
+        "randomness": 1.0
+      },
+      "seed_int": 1350490027,
+      "type": "voronoi2"
+    },
+    {
+      "name": "crack_w",
+      "node_position": {
+        "x": 280.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "mode": 0,
+        "amount": 0.05,
+        "eps": 0.02
+      },
+      "seed_int": 0,
+      "type": "warp"
+    },
+    {
+      "name": "crack_line",
+      "node_position": {
+        "x": 560.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "value": 0.05,
+        "width": 0.05,
+        "invert": true
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "crack_mask",
+      "node_position": {
+        "x": 840.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "crack_dark",
+      "node_position": {
+        "x": 1120.0,
+        "y": 0.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    },
+    {
+      "name": "height_mix",
+      "node_position": {
+        "x": 1400.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "blend_type1": 2,
+        "blend_type2": 2,
+        "blend_type3": 2,
+        "amount1": 0.3,
+        "amount2": 0.35,
+        "amount3": 0.0
+      },
+      "seed_int": 0,
+      "type": "blend2",
+      "generic_size": 3
+    },
+    {
+      "name": "dye_noise",
+      "node_position": {
+        "x": 0.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 3.0,
+        "scale_y": 3.0,
+        "folds": 0,
+        "iterations": 5.0,
+        "persistence": 0.6,
+        "offset": 0
+      },
+      "seed_int": 783368690,
+      "type": "fbm2"
+    },
+    {
+      "name": "dye_col",
+      "node_position": {
+        "x": 280.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.109804,
+              "g": 0.184314,
+              "pos": 0.25,
+              "r": 0.356863
+            },
+            {
+              "a": 1.0,
+              "b": 0.156863,
+              "g": 0.27451,
+              "pos": 0.75,
+              "r": 0.494118
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "crease_col",
+      "node_position": {
+        "x": 0.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "color": {
+          "a": 1.0,
+          "b": 0.054902,
+          "g": 0.090196,
+          "r": 0.184314,
+          "type": "Color"
+        }
+      },
+      "seed_int": 0,
+      "type": "uniform"
+    },
+    {
+      "name": "worn_col",
+      "node_position": {
+        "x": 0.0,
+        "y": 630.0
+      },
+      "parameters": {
+        "color": {
+          "a": 1.0,
+          "b": 0.321569,
+          "g": 0.478431,
+          "r": 0.662745,
+          "type": "Color"
+        }
+      },
+      "seed_int": 0,
+      "type": "uniform"
+    },
+    {
+      "name": "valley",
+      "node_position": {
+        "x": 1680.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.0,
+              "r": 1.0
+            },
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.75,
+              "r": 0.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "wear_mask",
+      "node_position": {
+        "x": 1680.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "albedo_mix",
+      "node_position": {
+        "x": 1960.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "blend_type1": 0,
+        "blend_type2": 0,
+        "amount1": 0.4,
+        "amount2": 0.7
+      },
+      "seed_int": 0,
+      "type": "blend2",
+      "generic_size": 2
+    },
+    {
+      "name": "skin_rough",
+      "node_position": {
+        "x": 1680.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.74902,
+              "g": 0.74902,
+              "pos": 0.0,
+              "r": 0.74902
+            },
+            {
+              "a": 1.0,
+              "b": 0.501961,
+              "g": 0.501961,
+              "pos": 0.6,
+              "r": 0.501961
+            },
+            {
+              "a": 1.0,
+              "b": 0.419608,
+              "g": 0.419608,
+              "pos": 1.0,
+              "r": 0.419608
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "worn_rough",
+      "node_position": {
+        "x": 0.0,
+        "y": 810.0
+      },
+      "parameters": {
+        "color": {
+          "a": 1.0,
+          "b": 0.65098,
+          "g": 0.65098,
+          "r": 0.65098,
+          "type": "Color"
+        }
+      },
+      "seed_int": 0,
+      "type": "uniform"
+    },
+    {
+      "name": "rough_mix",
+      "node_position": {
+        "x": 1960.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "blend_type1": 0,
+        "amount1": 0.5
+      },
+      "seed_int": 0,
+      "type": "blend2"
+    },
+    {
+      "name": "normal_out",
+      "node_position": {
+        "x": 1680.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "param2": 0,
+        "size": 10,
+        "strength": 0.15,
+        "buffer": 1
+      },
+      "seed_int": 0,
+      "type": "normal_map2"
+    },
+    {
+      "name": "ao_out",
+      "node_position": {
+        "x": 1680.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "param0": 10,
+        "param2": 0.9,
+        "param1": 10.0,
+        "param3": 1.0
+      },
+      "seed_int": 0,
+      "type": "occlusion2"
+    },
+    {
+      "name": "height_to_depth",
+      "node_position": {
+        "x": 1680.0,
+        "y": -270.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    }
+  ],
+  "parameters": {},
+  "type": "graph"
+}

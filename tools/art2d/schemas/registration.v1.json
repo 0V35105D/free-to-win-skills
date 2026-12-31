@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "registration.v1",
+  "title": "Frames mapped to the master canvas by one shared transform: out = in * scale + offset, plus a whole-pixel lock shift.",
+  "type": "object",
+  "required": [
+    "schema",
+    "name",
+    "jobSha256",
+    "masterSha256",
+    "size",
+    "anchor",
+    "sampling",
+    "transform",
+    "locks",
+    "frames",
+    "checks"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "art2d.registration.v1"
+    },
+    "name": {
+      "$ref": "#/$defs/name"
+    },
+    "jobSha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "masterSha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "size": {
+      "$ref": "#/$defs/size"
+    },
+    "anchor": {
+      "$ref": "#/$defs/point"
+    },
+    "sampling": {
+      "enum": [
+        "nearest",
+        "linear"
+      ]
+    },
+    "transform": {
+      "type": "object",
+      "required": [
+        "scale",
+        "offset"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "scale": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "offset": {
+          "$ref": "#/$defs/point"
+        }
+      }
+    },
+    "locks": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "feet",
+          "x"
+        ]
+      }
+    },
+    "frames": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256",
+          "sourceSha256",
+          "shift"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "$ref": "#/$defs/sha256"
+          },
+          "sourceSha256": {
+            "$ref": "#/$defs/sha256"
+          },
+          "shift": {
+            "$ref": "#/$defs/pixel"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/check"
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+    },
+    "size": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "point": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "pixel": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "check": {
+      "type": "object",
+      "required": [
+        "id",
+        "status",
+        "value",
+        "threshold"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "pass",
+            "fail"
+          ]
+        },
+        "value": {},
+        "threshold": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(*class1.py submit*)",
+      "Bash(*media_router*submit*)"
+    ],
+    "ask": [
+      "Edit(/.claude/**)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|mcp__.*|Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -B \"${CLAUDE_PROJECT_DIR}/.claude/hooks/class1_guard.py\"",
+            "timeout": 5,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "master.v1",
+  "title": "The one approved still of a subject, pinned by hash.",
+  "type": "object",
+  "required": [
+    "schema",
+    "name",
+    "image",
+    "size",
+    "anchor",
+    "sampling"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "art2d.master.v1"
+    },
+    "name": {
+      "$ref": "#/$defs/name"
+    },
+    "image": {
+      "$ref": "#/$defs/file"
+    },
+    "size": {
+      "$ref": "#/$defs/size"
+    },
+    "anchor": {
+      "$ref": "#/$defs/point"
+    },
+    "sampling": {
+      "enum": [
+        "nearest",
+        "linear"
+      ]
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+    },
+    "size": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "point": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "file": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    }
+  }
+}

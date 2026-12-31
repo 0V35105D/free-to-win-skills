@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install Python packages
+        run: pip install "pillow>=10.1" "numpy>=1.26" "scipy>=1.11" "resvg-py>=0.5"
+      # Godot, Blender and Material Maker are not installed here, so the modules that need them run locally only.
+      - name: Run the tests that need no game engine
+        run: >
+          python3 -m unittest -v evals.test_bundle evals.test_class1_guard evals.test_installer
+          evals.test_install_dogfood evals.test_genre_router evals.test_media_router evals.test_design_math
+          evals.test_art2d_pipeline evals.test_web_proto evals.test_materials_pipeline

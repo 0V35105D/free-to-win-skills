@@ -1,0 +1,445 @@
+{
+  "connections": [
+    {
+      "from": "cuts",
+      "from_port": 0,
+      "to": "scuff",
+      "to_port": 0
+    },
+    {
+      "from": "skin",
+      "from_port": 0,
+      "to": "base_cut",
+      "to_port": 0
+    },
+    {
+      "from": "skin",
+      "from_port": 0,
+      "to": "base_skin",
+      "to_port": 0
+    },
+    {
+      "from": "base_cut",
+      "from_port": 0,
+      "to": "base",
+      "to_port": 0
+    },
+    {
+      "from": "base_skin",
+      "from_port": 0,
+      "to": "base",
+      "to_port": 1
+    },
+    {
+      "from": "scuff",
+      "from_port": 0,
+      "to": "base",
+      "to_port": 2
+    },
+    {
+      "from": "skin",
+      "from_port": 0,
+      "to": "rough_cut",
+      "to_port": 0
+    },
+    {
+      "from": "skin",
+      "from_port": 0,
+      "to": "rough_skin",
+      "to_port": 0
+    },
+    {
+      "from": "rough_cut",
+      "from_port": 0,
+      "to": "rough",
+      "to_port": 0
+    },
+    {
+      "from": "rough_skin",
+      "from_port": 0,
+      "to": "rough",
+      "to_port": 1
+    },
+    {
+      "from": "scuff",
+      "from_port": 0,
+      "to": "rough",
+      "to_port": 2
+    },
+    {
+      "from": "scuff",
+      "from_port": 0,
+      "to": "groove",
+      "to_port": 0
+    },
+    {
+      "from": "groove",
+      "from_port": 0,
+      "to": "relief",
+      "to_port": 0
+    },
+    {
+      "from": "skin",
+      "from_port": 0,
+      "to": "relief",
+      "to_port": 1
+    },
+    {
+      "from": "relief",
+      "from_port": 0,
+      "to": "norm",
+      "to_port": 0
+    },
+    {
+      "from": "base",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "rough",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "relief",
+      "from_port": 0,
+      "to": "height_to_depth",
+      "to_port": 0
+    },
+    {
+      "from": "height_to_depth",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 6
+    },
+    {
+      "from": "norm",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    },
+    {
+      "from": "metal",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 1
+    },
+    {
+      "from": "ao",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 5
+    }
+  ],
+  "label": "material",
+  "name": "material",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "nodes": [
+    {
+      "export_paths": {},
+      "name": "Material",
+      "node_position": {
+        "x": 1400.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "albedo_color": {
+          "a": 1.0,
+          "b": 1.0,
+          "g": 1.0,
+          "r": 1.0,
+          "type": "Color"
+        },
+        "ao": 1.0,
+        "depth_scale": 0.5,
+        "emission_energy": 1.0,
+        "flags_transparent": false,
+        "metallic": 1.0,
+        "normal": 1.0,
+        "roughness": 1.0,
+        "size": 10,
+        "sss": 0.0
+      },
+      "seed_int": 0,
+      "type": "material"
+    },
+    {
+      "name": "cuts",
+      "node_position": {
+        "x": 0.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "length": 0.23,
+        "width": 0.32,
+        "layers": 3.0,
+        "waviness": 0.17,
+        "angle": 0,
+        "randomness": 0.7
+      },
+      "seed_int": 1708123911,
+      "type": "scratches2"
+    },
+    {
+      "name": "scuff",
+      "node_position": {
+        "x": 280.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "value": 0.36,
+        "width": 0.19,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "skin",
+      "node_position": {
+        "x": 0.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 22.0,
+        "scale_y": 22.0,
+        "folds": 0,
+        "iterations": 4.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 1735494762,
+      "type": "fbm2"
+    },
+    {
+      "name": "base_cut",
+      "node_position": {
+        "x": 280.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.392157,
+              "g": 0.341176,
+              "pos": 0.0,
+              "r": 0.27451
+            },
+            {
+              "a": 1.0,
+              "b": 0.458824,
+              "g": 0.4,
+              "pos": 1.0,
+              "r": 0.337255
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "base_skin",
+      "node_position": {
+        "x": 280.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.282353,
+              "g": 0.219608,
+              "pos": 0.0,
+              "r": 0.137255
+            },
+            {
+              "a": 1.0,
+              "b": 0.317647,
+              "g": 0.254902,
+              "pos": 1.0,
+              "r": 0.172549
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "base",
+      "node_position": {
+        "x": 560.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "blend_type": 0,
+        "amount": 1.0
+      },
+      "seed_int": 0,
+      "type": "blend"
+    },
+    {
+      "name": "rough_cut",
+      "node_position": {
+        "x": 280.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.564706,
+              "g": 0.564706,
+              "pos": 0.0,
+              "r": 0.564706
+            },
+            {
+              "a": 1.0,
+              "b": 0.690196,
+              "g": 0.690196,
+              "pos": 1.0,
+              "r": 0.690196
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "rough_skin",
+      "node_position": {
+        "x": 280.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.262745,
+              "g": 0.262745,
+              "pos": 0.0,
+              "r": 0.262745
+            },
+            {
+              "a": 1.0,
+              "b": 0.411765,
+              "g": 0.411765,
+              "pos": 1.0,
+              "r": 0.411765
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "rough",
+      "node_position": {
+        "x": 560.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "blend_type": 0,
+        "amount": 1.0
+      },
+      "seed_int": 0,
+      "type": "blend"
+    },
+    {
+      "name": "groove",
+      "node_position": {
+        "x": 560.0,
+        "y": 0.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    },
+    {
+      "name": "relief",
+      "node_position": {
+        "x": 840.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "blend_type": 0,
+        "amount": 0.29
+      },
+      "seed_int": 0,
+      "type": "blend"
+    },
+    {
+      "name": "norm",
+      "node_position": {
+        "x": 1120.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "param2": 0,
+        "size": 10,
+        "strength": 0.21,
+        "buffer": 1
+      },
+      "seed_int": 0,
+      "type": "normal_map2"
+    },
+    {
+      "name": "ao",
+      "node_position": {
+        "x": 0.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "color": 1.0
+      },
+      "seed_int": 1954461570,
+      "type": "uniform_greyscale"
+    },
+    {
+      "name": "metal",
+      "node_position": {
+        "x": 0.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "color": 0.0
+      },
+      "seed_int": 1963585187,
+      "type": "uniform_greyscale"
+    },
+    {
+      "name": "height_to_depth",
+      "node_position": {
+        "x": 1120.0,
+        "y": -90.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    }
+  ],
+  "parameters": {},
+  "type": "graph"
+}

@@ -1,0 +1,546 @@
+{
+  "connections": [
+    {
+      "from": "pits",
+      "from_port": 0,
+      "to": "field",
+      "to_port": 0
+    },
+    {
+      "from": "patch",
+      "from_port": 0,
+      "to": "field",
+      "to_port": 1
+    },
+    {
+      "from": "field",
+      "from_port": 0,
+      "to": "oxide",
+      "to_port": 0
+    },
+    {
+      "from": "pits",
+      "from_port": 0,
+      "to": "base_oxide",
+      "to_port": 0
+    },
+    {
+      "from": "patch",
+      "from_port": 0,
+      "to": "base_iron",
+      "to_port": 0
+    },
+    {
+      "from": "base_oxide",
+      "from_port": 0,
+      "to": "base",
+      "to_port": 0
+    },
+    {
+      "from": "oxide",
+      "from_port": 0,
+      "to": "base",
+      "to_port": 2
+    },
+    {
+      "from": "pits",
+      "from_port": 0,
+      "to": "rough_oxide",
+      "to_port": 0
+    },
+    {
+      "from": "patch",
+      "from_port": 0,
+      "to": "rough_iron",
+      "to_port": 0
+    },
+    {
+      "from": "rough_oxide",
+      "from_port": 0,
+      "to": "rough",
+      "to_port": 0
+    },
+    {
+      "from": "rough_iron",
+      "from_port": 0,
+      "to": "rough",
+      "to_port": 1
+    },
+    {
+      "from": "oxide",
+      "from_port": 0,
+      "to": "rough",
+      "to_port": 2
+    },
+    {
+      "from": "field",
+      "from_port": 0,
+      "to": "crust",
+      "to_port": 0
+    },
+    {
+      "from": "pits",
+      "from_port": 0,
+      "to": "relief",
+      "to_port": 0
+    },
+    {
+      "from": "crust",
+      "from_port": 0,
+      "to": "relief",
+      "to_port": 1
+    },
+    {
+      "from": "oxide",
+      "from_port": 0,
+      "to": "metal",
+      "to_port": 0
+    },
+    {
+      "from": "relief",
+      "from_port": 0,
+      "to": "norm",
+      "to_port": 0
+    },
+    {
+      "from": "relief",
+      "from_port": 0,
+      "to": "ao",
+      "to_port": 0
+    },
+    {
+      "from": "base",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "rough",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "relief",
+      "from_port": 0,
+      "to": "height_to_depth",
+      "to_port": 0
+    },
+    {
+      "from": "height_to_depth",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 6
+    },
+    {
+      "from": "norm",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    },
+    {
+      "from": "metal",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 1
+    },
+    {
+      "from": "ao",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 5
+    },
+    {
+      "from": "field",
+      "from_port": 0,
+      "to": "stain",
+      "to_port": 0
+    },
+    {
+      "from": "base_oxide",
+      "from_port": 0,
+      "to": "iron_stained",
+      "to_port": 0
+    },
+    {
+      "from": "base_iron",
+      "from_port": 0,
+      "to": "iron_stained",
+      "to_port": 1
+    },
+    {
+      "from": "stain",
+      "from_port": 0,
+      "to": "iron_stained",
+      "to_port": 2
+    },
+    {
+      "from": "iron_stained",
+      "from_port": 0,
+      "to": "base",
+      "to_port": 1
+    }
+  ],
+  "label": "material",
+  "name": "material",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "nodes": [
+    {
+      "export_paths": {},
+      "name": "Material",
+      "node_position": {
+        "x": 1400.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "albedo_color": {
+          "a": 1.0,
+          "b": 1.0,
+          "g": 1.0,
+          "r": 1.0,
+          "type": "Color"
+        },
+        "ao": 1.0,
+        "depth_scale": 0.5,
+        "emission_energy": 1.0,
+        "flags_transparent": false,
+        "metallic": 1.0,
+        "normal": 1.0,
+        "roughness": 1.0,
+        "size": 10,
+        "sss": 0.0
+      },
+      "seed_int": 0,
+      "type": "material"
+    },
+    {
+      "name": "patch",
+      "node_position": {
+        "x": 0.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 6.0,
+        "scale_y": 6.0,
+        "folds": 0,
+        "iterations": 8.0,
+        "persistence": 0.62,
+        "offset": 0
+      },
+      "seed_int": 1708123911,
+      "type": "fbm2"
+    },
+    {
+      "name": "pits",
+      "node_position": {
+        "x": 0.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 32.0,
+        "scale_y": 32.0,
+        "folds": 0,
+        "iterations": 4.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 1717247528,
+      "type": "fbm2"
+    },
+    {
+      "name": "field",
+      "node_position": {
+        "x": 280.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "blend_type": 0,
+        "amount": 0.29
+      },
+      "seed_int": 0,
+      "type": "blend"
+    },
+    {
+      "name": "oxide",
+      "node_position": {
+        "x": 560.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "value": 0.52,
+        "width": 0.03,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "base_oxide",
+      "node_position": {
+        "x": 280.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.07451,
+              "g": 0.098039,
+              "pos": 0.0,
+              "r": 0.164706
+            },
+            {
+              "a": 1.0,
+              "b": 0.117647,
+              "g": 0.172549,
+              "pos": 0.5,
+              "r": 0.305882
+            },
+            {
+              "a": 1.0,
+              "b": 0.156863,
+              "g": 0.270588,
+              "pos": 1.0,
+              "r": 0.454902
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "base_iron",
+      "node_position": {
+        "x": 280.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.713725,
+              "g": 0.709804,
+              "pos": 0.0,
+              "r": 0.705882
+            },
+            {
+              "a": 1.0,
+              "b": 0.784314,
+              "g": 0.780392,
+              "pos": 1.0,
+              "r": 0.772549
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "base",
+      "node_position": {
+        "x": 1120.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "blend_type": 0,
+        "amount": 1.0
+      },
+      "seed_int": 0,
+      "type": "blend"
+    },
+    {
+      "name": "rough_oxide",
+      "node_position": {
+        "x": 280.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.678431,
+              "g": 0.678431,
+              "pos": 0.0,
+              "r": 0.678431
+            },
+            {
+              "a": 1.0,
+              "b": 0.921569,
+              "g": 0.921569,
+              "pos": 1.0,
+              "r": 0.921569
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "rough_iron",
+      "node_position": {
+        "x": 280.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.423529,
+              "g": 0.423529,
+              "pos": 0.0,
+              "r": 0.423529
+            },
+            {
+              "a": 1.0,
+              "b": 0.603922,
+              "g": 0.603922,
+              "pos": 1.0,
+              "r": 0.603922
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "rough",
+      "node_position": {
+        "x": 840.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "blend_type": 0,
+        "amount": 1.0
+      },
+      "seed_int": 0,
+      "type": "blend"
+    },
+    {
+      "name": "crust",
+      "node_position": {
+        "x": 560.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "value": 0.52,
+        "width": 0.1,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "relief",
+      "node_position": {
+        "x": 840.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "blend_type": 0,
+        "amount": 0.34
+      },
+      "seed_int": 0,
+      "type": "blend"
+    },
+    {
+      "name": "metal",
+      "node_position": {
+        "x": 840.0,
+        "y": -90.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    },
+    {
+      "name": "norm",
+      "node_position": {
+        "x": 1120.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "param2": 0,
+        "size": 10,
+        "strength": 0.2,
+        "buffer": 1
+      },
+      "seed_int": 0,
+      "type": "normal_map2"
+    },
+    {
+      "name": "ao",
+      "node_position": {
+        "x": 1120.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "param0": 10,
+        "param2": 0.35,
+        "param1": 5.0,
+        "param3": 1
+      },
+      "seed_int": 0,
+      "type": "occlusion2"
+    },
+    {
+      "name": "height_to_depth",
+      "node_position": {
+        "x": 1120.0,
+        "y": 90.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    },
+    {
+      "name": "stain",
+      "node_position": {
+        "x": 560.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "value": 0.47,
+        "width": 0.12,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "iron_stained",
+      "node_position": {
+        "x": 840.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "blend_type": 0,
+        "amount": 0.45
+      },
+      "seed_int": 0,
+      "type": "blend"
+    }
+  ],
+  "parameters": {},
+  "type": "graph"
+}

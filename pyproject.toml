@@ -1,0 +1,19 @@
+[project]
+name = "free-to-win-skills"
+version = "0.1.0"
+description = "Modular AI game-development suite for Claude Code (Godot 4.8 and quick Web prototypes)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+art2d = [
+  "pillow>=10.1",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "resvg-py>=0.5",
+]
+dev = [
+  "pyyaml>=6.0",
+]

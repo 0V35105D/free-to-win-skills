@@ -1,0 +1,2098 @@
+{
+  "connections": [
+    {
+      "from": "board_layout",
+      "from_port": 1,
+      "to": "board_id",
+      "to_port": 0
+    },
+    {
+      "from": "id_source",
+      "from_port": 0,
+      "to": "board_id",
+      "to_port": 1
+    },
+    {
+      "from": "board_id",
+      "from_port": 0,
+      "to": "board_id_turned",
+      "to_port": 0
+    },
+    {
+      "from": "board_id_turned",
+      "from_port": 0,
+      "to": "id_grid",
+      "to_port": 0
+    },
+    {
+      "from": "id_grid",
+      "from_port": 0,
+      "to": "id_left",
+      "to_port": 0
+    },
+    {
+      "from": "id_grid",
+      "from_port": 0,
+      "to": "long_seam_diff",
+      "to_port": 0
+    },
+    {
+      "from": "id_left",
+      "from_port": 0,
+      "to": "long_seam_diff",
+      "to_port": 1
+    },
+    {
+      "from": "long_seam_diff",
+      "from_port": 0,
+      "to": "long_seam_abs",
+      "to_port": 0
+    },
+    {
+      "from": "long_seam_abs",
+      "from_port": 0,
+      "to": "long_seam",
+      "to_port": 0
+    },
+    {
+      "from": "id_grid",
+      "from_port": 0,
+      "to": "id_above",
+      "to_port": 0
+    },
+    {
+      "from": "id_grid",
+      "from_port": 0,
+      "to": "end_any_diff",
+      "to_port": 0
+    },
+    {
+      "from": "id_above",
+      "from_port": 0,
+      "to": "end_any_diff",
+      "to_port": 1
+    },
+    {
+      "from": "end_any_diff",
+      "from_port": 0,
+      "to": "end_any_abs",
+      "to_port": 0
+    },
+    {
+      "from": "end_any_abs",
+      "from_port": 0,
+      "to": "end_any",
+      "to_port": 0
+    },
+    {
+      "from": "long_seam",
+      "from_port": 0,
+      "to": "seam",
+      "to_port": 0
+    },
+    {
+      "from": "end_any",
+      "from_port": 0,
+      "to": "seam",
+      "to_port": 1
+    },
+    {
+      "from": "long_seam",
+      "from_port": 0,
+      "to": "light_side",
+      "to_port": 0
+    },
+    {
+      "from": "long_seam",
+      "from_port": 0,
+      "to": "dark_side",
+      "to_port": 0
+    },
+    {
+      "from": "end_any",
+      "from_port": 0,
+      "to": "end_light",
+      "to_port": 0
+    },
+    {
+      "from": "end_any",
+      "from_port": 0,
+      "to": "end_dark",
+      "to_port": 0
+    },
+    {
+      "from": "nail_wave",
+      "from_port": 0,
+      "to": "nail_cols",
+      "to_port": 0
+    },
+    {
+      "from": "nail_wave",
+      "from_port": 0,
+      "to": "glint_cols",
+      "to_port": 0
+    },
+    {
+      "from": "end_any",
+      "from_port": 0,
+      "to": "joint_a",
+      "to_port": 0
+    },
+    {
+      "from": "end_any",
+      "from_port": 0,
+      "to": "joint_b",
+      "to_port": 0
+    },
+    {
+      "from": "end_any",
+      "from_port": 0,
+      "to": "joint_c",
+      "to_port": 0
+    },
+    {
+      "from": "end_any",
+      "from_port": 0,
+      "to": "joint_d",
+      "to_port": 0
+    },
+    {
+      "from": "joint_a",
+      "from_port": 0,
+      "to": "rows_below",
+      "to_port": 0
+    },
+    {
+      "from": "joint_b",
+      "from_port": 0,
+      "to": "rows_below",
+      "to_port": 1
+    },
+    {
+      "from": "joint_c",
+      "from_port": 0,
+      "to": "rows_above",
+      "to_port": 0
+    },
+    {
+      "from": "joint_d",
+      "from_port": 0,
+      "to": "rows_above",
+      "to_port": 1
+    },
+    {
+      "from": "rows_below",
+      "from_port": 0,
+      "to": "nail_rows",
+      "to_port": 0
+    },
+    {
+      "from": "rows_above",
+      "from_port": 0,
+      "to": "nail_rows",
+      "to_port": 1
+    },
+    {
+      "from": "nail_rows",
+      "from_port": 0,
+      "to": "nails_raw",
+      "to_port": 0
+    },
+    {
+      "from": "nail_cols",
+      "from_port": 0,
+      "to": "nails_raw",
+      "to_port": 1
+    },
+    {
+      "from": "nails_raw",
+      "from_port": 0,
+      "to": "nails",
+      "to_port": 0
+    },
+    {
+      "from": "joint_a",
+      "from_port": 0,
+      "to": "glint_rows",
+      "to_port": 0
+    },
+    {
+      "from": "joint_d",
+      "from_port": 0,
+      "to": "glint_rows",
+      "to_port": 1
+    },
+    {
+      "from": "glint_rows",
+      "from_port": 0,
+      "to": "nail_glint",
+      "to_port": 0
+    },
+    {
+      "from": "glint_cols",
+      "from_port": 0,
+      "to": "nail_glint",
+      "to_port": 1
+    },
+    {
+      "from": "grain_noise",
+      "from_port": 0,
+      "to": "grain_turned",
+      "to_port": 0
+    },
+    {
+      "from": "grain_turned",
+      "from_port": 0,
+      "to": "grain_dash_raw",
+      "to_port": 0
+    },
+    {
+      "from": "grain_dash_raw",
+      "from_port": 0,
+      "to": "grain_dashes",
+      "to_port": 0
+    },
+    {
+      "from": "id_grid",
+      "from_port": 0,
+      "to": "id_spread",
+      "to_port": 0
+    },
+    {
+      "from": "id_spread",
+      "from_port": 0,
+      "to": "id_random",
+      "to_port": 0
+    },
+    {
+      "from": "id_random",
+      "from_port": 0,
+      "to": "id_scaled",
+      "to_port": 0
+    },
+    {
+      "from": "id_scaled",
+      "from_port": 0,
+      "to": "board_tone",
+      "to_port": 0
+    },
+    {
+      "from": "board_tone",
+      "from_port": 0,
+      "to": "tone_base",
+      "to_port": 0
+    },
+    {
+      "from": "tone_base",
+      "from_port": 0,
+      "to": "tone_grain",
+      "to_port": 0
+    },
+    {
+      "from": "grain_dashes",
+      "from_port": 0,
+      "to": "tone_grain",
+      "to_port": 1
+    },
+    {
+      "from": "light_side",
+      "from_port": 0,
+      "to": "light_all",
+      "to_port": 0
+    },
+    {
+      "from": "end_light",
+      "from_port": 0,
+      "to": "light_all",
+      "to_port": 1
+    },
+    {
+      "from": "dark_side",
+      "from_port": 0,
+      "to": "dark_all",
+      "to_port": 0
+    },
+    {
+      "from": "end_dark",
+      "from_port": 0,
+      "to": "dark_all",
+      "to_port": 1
+    },
+    {
+      "from": "tone_base",
+      "from_port": 0,
+      "to": "light_base",
+      "to_port": 0
+    },
+    {
+      "from": "light_all",
+      "from_port": 0,
+      "to": "light_base",
+      "to_port": 1
+    },
+    {
+      "from": "light_base",
+      "from_port": 0,
+      "to": "light_index",
+      "to_port": 0
+    },
+    {
+      "from": "light_all",
+      "from_port": 0,
+      "to": "light_index",
+      "to_port": 1
+    },
+    {
+      "from": "tone_base",
+      "from_port": 0,
+      "to": "dark_base",
+      "to_port": 0
+    },
+    {
+      "from": "light_all",
+      "from_port": 0,
+      "to": "not_light",
+      "to_port": 1
+    },
+    {
+      "from": "dark_all",
+      "from_port": 0,
+      "to": "not_dark",
+      "to_port": 1
+    },
+    {
+      "from": "tone_grain",
+      "from_port": 0,
+      "to": "body_index",
+      "to_port": 0
+    },
+    {
+      "from": "not_light",
+      "from_port": 0,
+      "to": "body_index",
+      "to_port": 1
+    },
+    {
+      "from": "body_index",
+      "from_port": 0,
+      "to": "lit_index",
+      "to_port": 0
+    },
+    {
+      "from": "light_index",
+      "from_port": 0,
+      "to": "lit_index",
+      "to_port": 1
+    },
+    {
+      "from": "lit_index",
+      "from_port": 0,
+      "to": "lit_kept",
+      "to_port": 0
+    },
+    {
+      "from": "not_dark",
+      "from_port": 0,
+      "to": "lit_kept",
+      "to_port": 1
+    },
+    {
+      "from": "dark_base",
+      "from_port": 0,
+      "to": "dark_index",
+      "to_port": 0
+    },
+    {
+      "from": "dark_all",
+      "from_port": 0,
+      "to": "dark_index",
+      "to_port": 1
+    },
+    {
+      "from": "lit_kept",
+      "from_port": 0,
+      "to": "shaded_index",
+      "to_port": 0
+    },
+    {
+      "from": "dark_index",
+      "from_port": 0,
+      "to": "shaded_index",
+      "to_port": 1
+    },
+    {
+      "from": "nails",
+      "from_port": 0,
+      "to": "not_nail",
+      "to_port": 1
+    },
+    {
+      "from": "shaded_index",
+      "from_port": 0,
+      "to": "nail_cut",
+      "to_port": 0
+    },
+    {
+      "from": "not_nail",
+      "from_port": 0,
+      "to": "nail_cut",
+      "to_port": 1
+    },
+    {
+      "from": "nail_glint",
+      "from_port": 0,
+      "to": "glint_up",
+      "to_port": 0
+    },
+    {
+      "from": "nails",
+      "from_port": 0,
+      "to": "nail_index",
+      "to_port": 0
+    },
+    {
+      "from": "glint_up",
+      "from_port": 0,
+      "to": "nail_index",
+      "to_port": 1
+    },
+    {
+      "from": "nail_cut",
+      "from_port": 0,
+      "to": "with_nails",
+      "to_port": 0
+    },
+    {
+      "from": "nail_index",
+      "from_port": 0,
+      "to": "with_nails",
+      "to_port": 1
+    },
+    {
+      "from": "seam",
+      "from_port": 0,
+      "to": "not_seam",
+      "to_port": 1
+    },
+    {
+      "from": "with_nails",
+      "from_port": 0,
+      "to": "seam_cut",
+      "to_port": 0
+    },
+    {
+      "from": "not_seam",
+      "from_port": 0,
+      "to": "seam_cut",
+      "to_port": 1
+    },
+    {
+      "from": "seam_cut",
+      "from_port": 0,
+      "to": "index_whole",
+      "to_port": 0
+    },
+    {
+      "from": "index_whole",
+      "from_port": 0,
+      "to": "index_norm",
+      "to_port": 0
+    },
+    {
+      "from": "index_norm",
+      "from_port": 0,
+      "to": "palette_index",
+      "to_port": 0
+    },
+    {
+      "from": "palette_index",
+      "from_port": 0,
+      "to": "albedo_final",
+      "to_port": 0
+    },
+    {
+      "from": "palette_index",
+      "from_port": 0,
+      "to": "rough_final",
+      "to_port": 0
+    },
+    {
+      "from": "grain_dashes",
+      "from_port": 0,
+      "to": "grain_cut",
+      "to_port": 0
+    },
+    {
+      "from": "dark_all",
+      "from_port": 0,
+      "to": "side_cut",
+      "to_port": 0
+    },
+    {
+      "from": "grain_cut",
+      "from_port": 0,
+      "to": "cuts",
+      "to_port": 0
+    },
+    {
+      "from": "side_cut",
+      "from_port": 0,
+      "to": "cuts",
+      "to_port": 1
+    },
+    {
+      "from": "cuts",
+      "from_port": 0,
+      "to": "board_top",
+      "to_port": 1
+    },
+    {
+      "from": "nails",
+      "from_port": 0,
+      "to": "board_nail",
+      "to_port": 0
+    },
+    {
+      "from": "board_top",
+      "from_port": 0,
+      "to": "top_nail",
+      "to_port": 0
+    },
+    {
+      "from": "board_nail",
+      "from_port": 0,
+      "to": "top_nail",
+      "to_port": 1
+    },
+    {
+      "from": "top_nail",
+      "from_port": 0,
+      "to": "height_steps",
+      "to_port": 0
+    },
+    {
+      "from": "not_seam",
+      "from_port": 0,
+      "to": "height_steps",
+      "to_port": 1
+    },
+    {
+      "from": "height_steps",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 0
+    },
+    {
+      "from": "height_final",
+      "from_port": 0,
+      "to": "normal_out",
+      "to_port": 0
+    },
+    {
+      "from": "height_final",
+      "from_port": 0,
+      "to": "ao_smooth",
+      "to_port": 0
+    },
+    {
+      "from": "ao_smooth",
+      "from_port": 0,
+      "to": "ao_out",
+      "to_port": 0
+    },
+    {
+      "from": "albedo_final",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "rough_final",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "normal_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    },
+    {
+      "from": "ao_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 5
+    },
+    {
+      "from": "height_final",
+      "from_port": 0,
+      "to": "height_to_depth",
+      "to_port": 0
+    },
+    {
+      "from": "height_to_depth",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 6
+    }
+  ],
+  "label": "material",
+  "name": "material",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "nodes": [
+    {
+      "export_paths": {},
+      "name": "Material",
+      "node_position": {
+        "x": 6160.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "albedo_color": {
+          "a": 1.0,
+          "b": 1.0,
+          "g": 1.0,
+          "r": 1.0,
+          "type": "Color"
+        },
+        "ao": 1.0,
+        "depth_scale": 0.5,
+        "emission_energy": 1.0,
+        "flags_transparent": false,
+        "metallic": 0.0,
+        "normal": 1.0,
+        "roughness": 1.0,
+        "size": 10,
+        "sss": 0.0
+      },
+      "seed_int": 0,
+      "type": "material"
+    },
+    {
+      "name": "board_layout",
+      "node_position": {
+        "x": 0.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "rows": 8.0,
+        "iterations": 4.0,
+        "min_size": 0.3,
+        "mortar": 0.0,
+        "bevel": 0.01,
+        "round": 0.0,
+        "corner": 0.3
+      },
+      "seed_int": 635723058,
+      "type": "bricks_uneven3_2"
+    },
+    {
+      "name": "id_source",
+      "node_position": {
+        "x": 0.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "noise": 0,
+        "scale_x": 31.0,
+        "scale_y": 31.0,
+        "folds": 0,
+        "iterations": 1.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 1726956429,
+      "type": "fbm2"
+    },
+    {
+      "name": "board_id",
+      "node_position": {
+        "x": 280.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "edgecolor": {
+          "a": 1,
+          "b": 0,
+          "g": 0,
+          "r": 0,
+          "type": "Color"
+        }
+      },
+      "seed_int": 0,
+      "type": "fill_to_color2"
+    },
+    {
+      "name": "board_id_turned",
+      "node_position": {
+        "x": 560.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "translate_x": 0,
+        "translate_y": 0,
+        "rotate": 90.0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "id_grid",
+      "node_position": {
+        "x": 840.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "size": 7,
+        "filter": false,
+        "mipmap": false,
+        "f32": true
+      },
+      "seed_int": 0,
+      "type": "buffer",
+      "version": 2
+    },
+    {
+      "name": "id_left",
+      "node_position": {
+        "x": 1120.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "translate_x": 0.0078125,
+        "translate_y": 0.0,
+        "rotate": 0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "long_seam_diff",
+      "node_position": {
+        "x": 1400.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "long_seam_abs",
+      "node_position": {
+        "x": 1680.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 7,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "long_seam",
+      "node_position": {
+        "x": 1960.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "value": 0.0008,
+        "width": 0.0008,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "id_above",
+      "node_position": {
+        "x": 1120.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "translate_x": 0.0,
+        "translate_y": 0.0078125,
+        "rotate": 0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "end_any_diff",
+      "node_position": {
+        "x": 1400.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "end_any_abs",
+      "node_position": {
+        "x": 1680.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 7,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "end_any",
+      "node_position": {
+        "x": 1960.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "value": 0.0008,
+        "width": 0.0008,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "seam",
+      "node_position": {
+        "x": 2240.0,
+        "y": 630.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "light_side",
+      "node_position": {
+        "x": 2240.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "translate_x": 0.0078125,
+        "translate_y": 0.0,
+        "rotate": 0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "dark_side",
+      "node_position": {
+        "x": 2240.0,
+        "y": -810.0
+      },
+      "parameters": {
+        "translate_x": -0.0078125,
+        "translate_y": 0.0,
+        "rotate": 0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "end_light",
+      "node_position": {
+        "x": 2240.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "translate_x": 0.0,
+        "translate_y": 0.0078125,
+        "rotate": 0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "end_dark",
+      "node_position": {
+        "x": 2240.0,
+        "y": -630.0
+      },
+      "parameters": {
+        "translate_x": 0.0,
+        "translate_y": -0.0078125,
+        "rotate": 0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "nail_wave",
+      "node_position": {
+        "x": 0.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "mix": 0,
+        "x_wave": 3,
+        "x_scale": 8.0,
+        "y_wave": 4,
+        "y_scale": 1.0
+      },
+      "seed_int": 0,
+      "type": "pattern"
+    },
+    {
+      "name": "nail_cols",
+      "node_position": {
+        "x": 280.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.245,
+              "r": 0.0
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.255,
+              "r": 1.0
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.37,
+              "r": 1.0
+            },
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.38,
+              "r": 0.0
+            },
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.68,
+              "r": 0.0
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.69,
+              "r": 1.0
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.81,
+              "r": 1.0
+            },
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.815,
+              "r": 0.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "glint_cols",
+      "node_position": {
+        "x": 280.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.245,
+              "r": 0.0
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.255,
+              "r": 1.0
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.31,
+              "r": 1.0
+            },
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.315,
+              "r": 0.0
+            },
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.68,
+              "r": 0.0
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.69,
+              "r": 1.0
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.745,
+              "r": 1.0
+            },
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.752,
+              "r": 0.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "joint_a",
+      "node_position": {
+        "x": 2240.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "translate_x": 0.0,
+        "translate_y": 0.0234375,
+        "rotate": 0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "joint_b",
+      "node_position": {
+        "x": 2240.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "translate_x": 0.0,
+        "translate_y": 0.03125,
+        "rotate": 0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "joint_c",
+      "node_position": {
+        "x": 2240.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "translate_x": 0.0,
+        "translate_y": -0.03125,
+        "rotate": 0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "joint_d",
+      "node_position": {
+        "x": 2240.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "translate_x": 0.0,
+        "translate_y": -0.0390625,
+        "rotate": 0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "rows_below",
+      "node_position": {
+        "x": 2520.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "rows_above",
+      "node_position": {
+        "x": 2520.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "nail_rows",
+      "node_position": {
+        "x": 2800.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "nails_raw",
+      "node_position": {
+        "x": 3080.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "nails",
+      "node_position": {
+        "x": 3360.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "size": 7,
+        "filter": false,
+        "mipmap": false,
+        "f32": true
+      },
+      "seed_int": 0,
+      "type": "buffer",
+      "version": 2
+    },
+    {
+      "name": "glint_rows",
+      "node_position": {
+        "x": 2520.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "nail_glint",
+      "node_position": {
+        "x": 2800.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "grain_noise",
+      "node_position": {
+        "x": 0.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "scale_x": 6.0,
+        "scale_y": 128.0,
+        "smoothness": 1.0,
+        "interpolation": 1.0
+      },
+      "seed_int": 1914544919,
+      "type": "noise_anisotropic"
+    },
+    {
+      "name": "grain_turned",
+      "node_position": {
+        "x": 280.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "translate_x": 0,
+        "translate_y": 0,
+        "rotate": 90.0,
+        "scale_x": 1,
+        "scale_y": 1,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "grain_dash_raw",
+      "node_position": {
+        "x": 560.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "value": 0.7,
+        "width": 0.001,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "grain_dashes",
+      "node_position": {
+        "x": 840.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "size": 7,
+        "filter": false,
+        "mipmap": false,
+        "f32": true
+      },
+      "seed_int": 0,
+      "type": "buffer",
+      "version": 2
+    },
+    {
+      "name": "id_spread",
+      "node_position": {
+        "x": 1120.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 41.7,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "id_random",
+      "node_position": {
+        "x": 1400.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 12,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "id_scaled",
+      "node_position": {
+        "x": 1680.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 2.999,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "board_tone",
+      "node_position": {
+        "x": 1960.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 9,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_base",
+      "node_position": {
+        "x": 2240.0,
+        "y": 810.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 3.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_grain",
+      "node_position": {
+        "x": 2520.0,
+        "y": 630.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "light_all",
+      "node_position": {
+        "x": 2520.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "dark_all",
+      "node_position": {
+        "x": 2520.0,
+        "y": -630.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "light_base",
+      "node_position": {
+        "x": 2800.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "light_index",
+      "node_position": {
+        "x": 3080.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "dark_base",
+      "node_position": {
+        "x": 2520.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 1.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "not_light",
+      "node_position": {
+        "x": 2800.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "not_dark",
+      "node_position": {
+        "x": 2800.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "body_index",
+      "node_position": {
+        "x": 3080.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "lit_index",
+      "node_position": {
+        "x": 3360.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "lit_kept",
+      "node_position": {
+        "x": 3640.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "dark_index",
+      "node_position": {
+        "x": 2800.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "shaded_index",
+      "node_position": {
+        "x": 3920.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "not_nail",
+      "node_position": {
+        "x": 3640.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "nail_cut",
+      "node_position": {
+        "x": 4200.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "glint_up",
+      "node_position": {
+        "x": 3080.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 4.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "nail_index",
+      "node_position": {
+        "x": 3640.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "with_nails",
+      "node_position": {
+        "x": 4480.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "not_seam",
+      "node_position": {
+        "x": 2520.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "seam_cut",
+      "node_position": {
+        "x": 4760.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "index_whole",
+      "node_position": {
+        "x": 5040.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 8,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "index_norm",
+      "node_position": {
+        "x": 5320.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 3,
+        "default_in1": 0,
+        "default_in2": 6.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "palette_index",
+      "node_position": {
+        "x": 5600.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "size": 7,
+        "filter": false,
+        "mipmap": false,
+        "f32": true
+      },
+      "seed_int": 0,
+      "type": "buffer",
+      "version": 2
+    },
+    {
+      "name": "albedo_final",
+      "node_position": {
+        "x": 5880.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.113725,
+              "g": 0.101961,
+              "pos": 0.0,
+              "r": 0.172549
+            },
+            {
+              "a": 1.0,
+              "b": 0.152941,
+              "g": 0.168627,
+              "pos": 0.166667,
+              "r": 0.301961
+            },
+            {
+              "a": 1.0,
+              "b": 0.172549,
+              "g": 0.25098,
+              "pos": 0.333333,
+              "r": 0.439216
+            },
+            {
+              "a": 1.0,
+              "b": 0.203922,
+              "g": 0.345098,
+              "pos": 0.5,
+              "r": 0.560784
+            },
+            {
+              "a": 1.0,
+              "b": 0.25098,
+              "g": 0.443137,
+              "pos": 0.666667,
+              "r": 0.678431
+            },
+            {
+              "a": 1.0,
+              "b": 0.309804,
+              "g": 0.552941,
+              "pos": 0.833333,
+              "r": 0.788235
+            },
+            {
+              "a": 1.0,
+              "b": 0.407843,
+              "g": 0.670588,
+              "pos": 1.0,
+              "r": 0.878431
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "rough_final",
+      "node_position": {
+        "x": 5880.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.901961,
+              "g": 0.901961,
+              "pos": 0.0,
+              "r": 0.901961
+            },
+            {
+              "a": 1.0,
+              "b": 0.478431,
+              "g": 0.478431,
+              "pos": 0.166667,
+              "r": 0.478431
+            },
+            {
+              "a": 1.0,
+              "b": 0.721569,
+              "g": 0.721569,
+              "pos": 0.333333,
+              "r": 0.721569
+            },
+            {
+              "a": 1.0,
+              "b": 0.65098,
+              "g": 0.65098,
+              "pos": 0.5,
+              "r": 0.65098
+            },
+            {
+              "a": 1.0,
+              "b": 0.627451,
+              "g": 0.627451,
+              "pos": 0.666667,
+              "r": 0.627451
+            },
+            {
+              "a": 1.0,
+              "b": 0.6,
+              "g": 0.6,
+              "pos": 0.833333,
+              "r": 0.6
+            },
+            {
+              "a": 1.0,
+              "b": 0.54902,
+              "g": 0.54902,
+              "pos": 1.0,
+              "r": 0.54902
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "grain_cut",
+      "node_position": {
+        "x": 1120.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.12,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "side_cut",
+      "node_position": {
+        "x": 2800.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.14,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "cuts",
+      "node_position": {
+        "x": 3080.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "board_top",
+      "node_position": {
+        "x": 3360.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0.8,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "board_nail",
+      "node_position": {
+        "x": 3640.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.15,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "top_nail",
+      "node_position": {
+        "x": 3920.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_steps",
+      "node_position": {
+        "x": 4200.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_final",
+      "node_position": {
+        "x": 4480.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "size": 7,
+        "filter": false,
+        "mipmap": false,
+        "f32": true
+      },
+      "seed_int": 0,
+      "type": "buffer",
+      "version": 2
+    },
+    {
+      "name": "normal_out",
+      "node_position": {
+        "x": 4760.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "param2": 0,
+        "size": 7,
+        "strength": 0.5,
+        "buffer": 0
+      },
+      "seed_int": 0,
+      "type": "normal_map2"
+    },
+    {
+      "name": "ao_smooth",
+      "node_position": {
+        "x": 4760.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "param0": 7,
+        "param2": 1.5,
+        "param1": 3.0,
+        "param3": 1.0
+      },
+      "seed_int": 0,
+      "type": "occlusion2"
+    },
+    {
+      "name": "ao_out",
+      "node_position": {
+        "x": 5040.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "size": 7,
+        "filter": false,
+        "mipmap": false,
+        "f32": true
+      },
+      "seed_int": 0,
+      "type": "buffer",
+      "version": 2
+    },
+    {
+      "name": "height_to_depth",
+      "node_position": {
+        "x": 4760.0,
+        "y": -90.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    }
+  ],
+  "parameters": {},
+  "type": "graph"
+}

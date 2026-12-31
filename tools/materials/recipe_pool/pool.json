@@ -1,0 +1,1472 @@
+{
+  "schema_version": 1,
+  "recipes": [
+    {
+      "id": "block_paint",
+      "title": "Painted Block Wood",
+      "category": "wood",
+      "description": "Neutral painted wood with grain showing through the paint. Tint it in engine.",
+      "file": "recipes/block_paint.ptex",
+      "sha256": "7d3101a995bf38f29d90e6dfb0303f62d1690f4682b225ad27742d027b25bfe6",
+      "provenance": "real_run",
+      "tags": [
+        "paint",
+        "painted",
+        "tintable",
+        "toy",
+        "wood"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength",
+        "grain_base.scale_x",
+        "grain_base.scale_y"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills game project"
+      }
+    },
+    {
+      "id": "block_wood",
+      "title": "Natural Block Wood",
+      "category": "wood",
+      "description": "Pale hardwood toy block with long grain along U.",
+      "file": "recipes/block_wood.ptex",
+      "sha256": "911b876a84ed42a2fe962404068d2eeeafe8e5cbd6bd8939b9aa5d368281e526",
+      "provenance": "real_run",
+      "tags": [
+        "block",
+        "hardwood",
+        "toy",
+        "wood"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength",
+        "grain_base.scale_x",
+        "grain_base.scale_y"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills game project"
+      }
+    },
+    {
+      "id": "blockout_grid_1m",
+      "title": "Blockout Grid 1 m",
+      "category": "blockout",
+      "description": "Neutral grey level blockout grid with 1 m cells and 25 cm subdivisions. One tile covers 4 x 4 m. Tint it in engine.",
+      "file": "recipes/blockout_grid_1m.ptex",
+      "sha256": "0905363db056a017fda4303200bffc420bf2366314ca317a2fb5a79518ee3f9a",
+      "provenance": "real_run",
+      "tags": [
+        "blockout",
+        "greybox",
+        "grid",
+        "prototype",
+        "tintable"
+      ],
+      "tweakable_params": [
+        "cell_tone.gradient",
+        "metre_line_col.color",
+        "quarter_line_col.color",
+        "metre_lines.value",
+        "quarter_lines.value"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "board_formed_concrete",
+      "title": "Board-Formed Concrete",
+      "category": "concrete",
+      "description": "Cast concrete with imprinted plank grain, thin board seams and clustered air holes.",
+      "file": "recipes/board_formed_concrete.ptex",
+      "sha256": "1258f9b35606cfa75228640b95417a8036194fb631c3dcec187ba3ced8a0e1af",
+      "provenance": "real_run",
+      "tags": [
+        "board-formed",
+        "cast",
+        "concrete",
+        "wall"
+      ],
+      "tweakable_params": [
+        "concrete_col.gradient",
+        "boards.rows",
+        "height_imprint.amount1",
+        "bugholes_cluster.value",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "book_cloth",
+      "title": "Woven Book Cloth",
+      "category": "fabric",
+      "description": "Tight woven cloth suitable for hardcover books, mats, and upholstery.",
+      "file": "recipes/book_cloth.ptex",
+      "sha256": "65178f4f0c555915d0d185c1cbaaf2c25c306b2873605cf53770fe3a7e2f1a2e",
+      "provenance": "real_run",
+      "tags": [
+        "book",
+        "cloth",
+        "fabric",
+        "weave"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "weave.columns",
+        "weave.rows",
+        "height_mix.amount",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills starter recipe pool"
+      }
+    },
+    {
+      "id": "book_cover",
+      "title": "Book Cloth Cover",
+      "category": "fabric",
+      "description": "Neutral woven hardcover cloth. Tint it in engine; book_cloth is the coloured version.",
+      "file": "recipes/book_cover.ptex",
+      "sha256": "994645d3d8a72e3e2afecfb12e4a5e2859cc08e40c42900be3aca0e6c48ed8fc",
+      "provenance": "real_run",
+      "tags": [
+        "book",
+        "cloth",
+        "tintable",
+        "weave"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength",
+        "weave.columns",
+        "weave.rows"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills game project"
+      }
+    },
+    {
+      "id": "brushed_steel",
+      "title": "Brushed Steel",
+      "category": "metal",
+      "description": "Bare satin steel with long horizontal brushing. The grain is in the normal and roughness maps, not true anisotropy.",
+      "file": "recipes/brushed_steel.ptex",
+      "sha256": "d88bb1cd0eaf96d0c667f7b3504ed09ef4c62ea7c735ee5e1db21273263758ed",
+      "provenance": "real_run",
+      "tags": [
+        "brushed",
+        "metal",
+        "satin",
+        "steel"
+      ],
+      "tweakable_params": [
+        "base.gradient",
+        "rough.gradient",
+        "fine_src.scale_y",
+        "long_src.scale_x",
+        "norm.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "carbon_laminate",
+      "title": "Carbon Fibre Laminate",
+      "category": "composite",
+      "description": "Dark carbon weave under glossy resin, approximated in a single layer without a separate clearcoat.",
+      "file": "recipes/carbon_laminate.ptex",
+      "sha256": "ce0535c6f90d35edc991c4a08ade61defcf81e02da6967773c1e060513590326",
+      "provenance": "real_run",
+      "tags": [
+        "carbon",
+        "composite",
+        "fibre",
+        "weave"
+      ],
+      "tweakable_params": [
+        "base.gradient",
+        "rough.gradient",
+        "norm.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "cardboard",
+      "title": "Corrugated Kraft Cardboard",
+      "category": "paper",
+      "description": "Matte fibrous kraft board with subtle flute ribbing.",
+      "file": "recipes/cardboard.ptex",
+      "sha256": "13d78e7b91a37b3cf3b31a8ba70efe65b6dd4d893efd7e5b3df96e546d54b59f",
+      "provenance": "real_run",
+      "tags": [
+        "cardboard",
+        "craft",
+        "matte",
+        "packaging"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "flutes.scale_x",
+        "height_mix.amount"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills starter recipe pool"
+      }
+    },
+    {
+      "id": "carpet_pile",
+      "title": "Short Pile Carpet",
+      "category": "fabric",
+      "description": "Dense twisted carpet tufts with small yarn colour shifts and traffic shading.",
+      "file": "recipes/carpet_pile.ptex",
+      "sha256": "4550cf6c602c8fd63e2256496af248920f6d95652cba406a0704f24422ee2a7f",
+      "provenance": "real_run",
+      "tags": [
+        "carpet",
+        "fabric",
+        "floor",
+        "pile"
+      ],
+      "tweakable_params": [
+        "yarn_col.gradient",
+        "pile.offset",
+        "traffic.gradient",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "chrome_plastic",
+      "title": "Brushed Chrome Plastic",
+      "category": "metal",
+      "description": "Neutral brushed bright metal for small toy screws, springs and trim.",
+      "file": "recipes/chrome_plastic.ptex",
+      "sha256": "d3f3b63e217d08725f9a4d9cb92f1a8fedd66af430fcd6222a539863cb181084",
+      "provenance": "real_run",
+      "tags": [
+        "brushed",
+        "chrome",
+        "metal",
+        "toy"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength",
+        "grain_base.scale_x",
+        "grain_base.scale_y"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills game project"
+      }
+    },
+    {
+      "id": "chunky_toon_brick",
+      "title": "Chunky Toon Brick",
+      "category": "brick",
+      "description": "Fat, rounded, uneven bricks packed tightly with dark gaps and no mortar. Clean painted look with per-brick colour shifts and lighter edges.",
+      "file": "recipes/chunky_toon_brick.ptex",
+      "sha256": "ef781df81b2ac1dd3589a0fdd58c3526af71cc8378b21de883749efab1e136ae",
+      "provenance": "real_run",
+      "tags": [
+        "brick",
+        "hand-painted",
+        "stylized",
+        "toon",
+        "wall"
+      ],
+      "tweakable_params": [
+        "brick_col.gradient",
+        "brick_layout.rows",
+        "brick_layout.mortar",
+        "brick_shape.amount",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "cracked_concrete",
+      "title": "Cracked Concrete",
+      "category": "concrete",
+      "description": "Weathered concrete slab with sparse branching cracks, chipped edges and faint staining.",
+      "file": "recipes/cracked_concrete.ptex",
+      "sha256": "66bce46a7fa332f275bc474c5f9471994f4721bab9d0fee3adcb46d0534b9337",
+      "provenance": "real_run",
+      "tags": [
+        "concrete",
+        "cracked",
+        "slab",
+        "weathered"
+      ],
+      "tweakable_params": [
+        "slab_col.gradient",
+        "crack_lines.value",
+        "damage_zone.value",
+        "spall_erode.param1",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "dart_foam",
+      "title": "Dart Foam",
+      "category": "rubber",
+      "description": "Neutral open-pore foam for soft toys and padding. Tint it in engine.",
+      "file": "recipes/dart_foam.ptex",
+      "sha256": "9e3283319f1a32b4fef0f586fd88fb3b4c847b47cc3301b718b7acac1705133c",
+      "provenance": "real_run",
+      "tags": [
+        "foam",
+        "pores",
+        "tintable",
+        "toy"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength",
+        "pores.scale_x",
+        "pores.scale_y"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills game project"
+      }
+    },
+    {
+      "id": "denim_twill",
+      "title": "Indigo Denim Twill",
+      "category": "fabric",
+      "description": "Warp-faced 3/1 twill with separate warp and weft colours and soft fading.",
+      "file": "recipes/denim_twill.ptex",
+      "sha256": "a92ca881ca2da7cb66f3fb55849c0bd45f25ab84ff4940fa79e3878165b2c3a1",
+      "provenance": "real_run",
+      "tags": [
+        "denim",
+        "fabric",
+        "jeans",
+        "twill"
+      ],
+      "tweakable_params": [
+        "warp_col.gradient",
+        "weft_col.color",
+        "fade_col.color",
+        "albedo_mix.amount1",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "eraser_rubber",
+      "title": "Eraser Rubber",
+      "category": "rubber",
+      "description": "Neutral fine-pored eraser rubber. Tint it in engine; rubber_eraser is the coloured version.",
+      "file": "recipes/eraser_rubber.ptex",
+      "sha256": "d8d3e4d688c6a98868470e476910d7bc280d714560c292e22e3866813961b088",
+      "provenance": "real_run",
+      "tags": [
+        "eraser",
+        "rubber",
+        "stationery",
+        "tintable"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength",
+        "pores.scale_x",
+        "pores.scale_y"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills game project"
+      }
+    },
+    {
+      "id": "falling_glyph_screen",
+      "title": "Falling Glyph Screen",
+      "category": "screen",
+      "description": "Dark glass screen with columns of falling abstract amber glyphs, bright heads and fading trails. Emission only, with no normal or height map.",
+      "file": "recipes/falling_glyph_screen.ptex",
+      "sha256": "b7f577f993e14e332f60a4ffc4a924fe32a14c2c07f13102cebff6055294d020",
+      "provenance": "real_run",
+      "tags": [
+        "emissive",
+        "glyphs",
+        "sci-fi",
+        "screen",
+        "terminal"
+      ],
+      "tweakable_params": [
+        "emission_col.gradient",
+        "glass_col.color",
+        "glass_rough.gradient",
+        "glow.param1",
+        "column_pick_z.default_in2"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "flat_sawn_knots",
+      "title": "Flat-Sawn Board with Knots",
+      "category": "wood",
+      "description": "Pale softwood board face with arched growth rings that bend around three dark knots. Grain runs along U.",
+      "file": "recipes/flat_sawn_knots.ptex",
+      "sha256": "91a658e269e285946c6d2a939543a7566edacd8dc93e1be7eb7ddf0a3f3f3cb5",
+      "provenance": "real_run",
+      "tags": [
+        "board",
+        "grain",
+        "knots",
+        "softwood",
+        "wood"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "knot_col.gradient",
+        "bark_colour.color",
+        "ring_wander.scale_y",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "foil_motif_wrap",
+      "title": "Foil Motif Wrapping Paper",
+      "category": "paper",
+      "description": "Matte wrapping paper stamped with shiny metallic bursts, crescents and dots. Change the paper and foil gradients for other color sets.",
+      "file": "recipes/foil_motif_wrap.ptex",
+      "sha256": "e76634185ff293fc1e46c564b471a6585128b31e4e748cb6650e298aedf16254",
+      "provenance": "real_run",
+      "tags": [
+        "foil",
+        "gift",
+        "metallic",
+        "paper",
+        "wrapping"
+      ],
+      "tweakable_params": [
+        "paper_col.gradient",
+        "foil_col.gradient",
+        "foil_rough.gradient",
+        "burst_layout.scale_x",
+        "burst_layout.scale_y",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "furniture_wood_neutral",
+      "title": "Neutral Furniture Wood",
+      "category": "wood",
+      "description": "Fine, nearly straight furniture grain in a pale neutral tone with tiny pores and a satin finish. Tint it in engine.",
+      "file": "recipes/furniture_wood_neutral.ptex",
+      "sha256": "ca38d456da2656981e11f9b0003862fa1e54e43eb15cb277220d8f1a77ecf597",
+      "provenance": "real_run",
+      "tags": [
+        "furniture",
+        "neutral",
+        "satin",
+        "tintable",
+        "wood"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "pore_colour.color",
+        "pore_stamps.scale_x",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "glazed_wall_tile",
+      "title": "Glazed Wall Tile",
+      "category": "ceramic",
+      "description": "Glossy sea-green wall tiles with softly pillowed faces and rough pale grout.",
+      "file": "recipes/glazed_wall_tile.ptex",
+      "sha256": "af367c961f13b707b07e88f3509692f6204dd19396ff98a13db6cc02fdb84846",
+      "provenance": "real_run",
+      "tags": [
+        "ceramic",
+        "glossy",
+        "tile",
+        "wall"
+      ],
+      "tweakable_params": [
+        "tile_col.gradient",
+        "grout_col.gradient",
+        "tiles.rows",
+        "tiles.columns",
+        "glaze_rough.gradient",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "granite_stone",
+      "title": "Speckled Granite",
+      "category": "stone",
+      "description": "Polished granite with interlocking feldspar, quartz and dark mica flecks. Raise roughness and normal strength for rough stone.",
+      "file": "recipes/granite_stone.ptex",
+      "sha256": "bfc8ed3124a3496cbe4bc6cf814d58e92a8284d2fe42dda0d1cc228c6032daa9",
+      "provenance": "real_run",
+      "tags": [
+        "countertop",
+        "granite",
+        "polished",
+        "stone"
+      ],
+      "tweakable_params": [
+        "feldspar_col.gradient",
+        "mica_col.gradient",
+        "mica_mask.value",
+        "rough_base.gradient",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "knit_stockinette",
+      "title": "Knitted Wool Stockinette",
+      "category": "fabric",
+      "description": "Chunky cream wool in columns of V stitches with ply twist and melange colour.",
+      "file": "recipes/knit_stockinette.ptex",
+      "sha256": "c9629063c48b6014bd970734523d185979dca6156ac497fb9447b9f80c4ae1e6",
+      "provenance": "real_run",
+      "tags": [
+        "fabric",
+        "knit",
+        "sweater",
+        "wool"
+      ],
+      "tweakable_params": [
+        "wool_col.gradient",
+        "depth_tint.gradient",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "kraft_card",
+      "title": "Kraft Cardboard",
+      "category": "paper",
+      "description": "Plain speckled kraft liner with faint, evenly spaced flute ribs.",
+      "file": "recipes/kraft_card.ptex",
+      "sha256": "3b5624d7f10958ba7b8a047bf7cd88a8eab87a5d4374f8b79799b29cbf17702c",
+      "provenance": "real_run",
+      "tags": [
+        "cardboard",
+        "kraft",
+        "paper"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength",
+        "flutes.x_scale",
+        "flutes.y_scale"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills game project"
+      }
+    },
+    {
+      "id": "layered_sandstone",
+      "title": "Layered Sandstone",
+      "category": "stone",
+      "description": "Weathered sandstone cliff face with uneven horizontal beds. Hard beds form ledges, soft beds are cut back, and the colour shifts from bed to bed.",
+      "file": "recipes/layered_sandstone.ptex",
+      "sha256": "c8389577d0280583177cda10c3daf0c037cd91fb34ed8016829e1d62bab81230",
+      "provenance": "real_run",
+      "tags": [
+        "cliff",
+        "rock",
+        "sandstone",
+        "strata",
+        "weathered"
+      ],
+      "tweakable_params": [
+        "bed_colour_profile.gradient",
+        "bed_height_profile.gradient",
+        "joint_zone.value",
+        "pit_zone.value",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "leather_grain",
+      "title": "Pebbled Leather",
+      "category": "leather",
+      "description": "Brown pebbled hide with soft folds, darker creases and rubbed high spots. Raise height_mix.amount3 for cracked leather.",
+      "file": "recipes/leather_grain.ptex",
+      "sha256": "e31216012ddca711647864b737a533d780b39ca3733a60c47750fbac99cbf8f6",
+      "provenance": "real_run",
+      "tags": [
+        "hide",
+        "leather",
+        "pebbled",
+        "upholstery"
+      ],
+      "tweakable_params": [
+        "dye_col.gradient",
+        "cells.scale_x",
+        "cells.scale_y",
+        "height_mix.amount3",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "leather_quilted",
+      "title": "Quilted Stitched Leather",
+      "category": "leather",
+      "description": "Near-black padded leather diamonds with dashed tan seam thread.",
+      "file": "recipes/leather_quilted.ptex",
+      "sha256": "1b9a91ef512adf8d920d5f29bc37d127893efe8d719718e64b3bf7f29f144484",
+      "provenance": "real_run",
+      "tags": [
+        "leather",
+        "padding",
+        "quilted",
+        "stitched"
+      ],
+      "tweakable_params": [
+        "dye_col.gradient",
+        "thread_col.color",
+        "stitch_dash.value",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "moulded_abs",
+      "title": "Textured Moulded ABS",
+      "category": "plastic",
+      "description": "Matte charcoal equipment-housing plastic with a fine moulded grain.",
+      "file": "recipes/moulded_abs.ptex",
+      "sha256": "5ddce5e70b5f59c0848918407268b28193cede5496582023e9893ca5d5cf7efc",
+      "provenance": "real_run",
+      "tags": [
+        "abs",
+        "matte",
+        "moulded",
+        "plastic"
+      ],
+      "tweakable_params": [
+        "base.gradient",
+        "rough.gradient",
+        "repeat.scale_x",
+        "repeat.scale_y",
+        "norm.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "note_paper",
+      "title": "Notebook Paper",
+      "category": "paper",
+      "description": "Off-white pulp with soft creases, for use under printed lines or text.",
+      "file": "recipes/note_paper.ptex",
+      "sha256": "c22dc1ecef40abc13b03b0d5fb3c00eb98c68dbcdb199a48427b0912dd1b70fb",
+      "provenance": "real_run",
+      "tags": [
+        "notebook",
+        "paper",
+        "pulp",
+        "stationery"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength",
+        "crease.scale_x",
+        "crease.scale_y"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills game project"
+      }
+    },
+    {
+      "id": "oxide_iron",
+      "title": "Rusted Iron",
+      "category": "metal",
+      "description": "Dark rust crust over dull bare iron with stained edges. Recolour base_oxide for copper patina.",
+      "file": "recipes/oxide_iron.ptex",
+      "sha256": "6bd5e62708a48fd91f58a1869855e0e86bc69710f820bd39e645822710454798",
+      "provenance": "real_run",
+      "tags": [
+        "corrosion",
+        "iron",
+        "patina",
+        "rust"
+      ],
+      "tweakable_params": [
+        "oxide.value",
+        "crust.value",
+        "base_oxide.gradient",
+        "base_iron.gradient",
+        "norm.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "painted_drywall",
+      "title": "Painted Drywall Plaster",
+      "category": "wall",
+      "description": "Matte greige wall paint laid on with a roller: short broken nap ridges in uneven patches, soft orange peel and a few hard paint nibs. Raise nap_height.default_in2 for a heavier roller texture.",
+      "file": "recipes/painted_drywall.ptex",
+      "sha256": "e32f657ea885368281af97af778985fe2985084e000e6a7c9ac66d549c79b66c",
+      "provenance": "real_run",
+      "tags": [
+        "drywall",
+        "interior",
+        "paint",
+        "plaster",
+        "roller",
+        "wall"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "orange_peel.scale_x",
+        "nap_height.default_in2",
+        "nap_noise.scale_x",
+        "nap_noise.scale_y",
+        "nib_height.default_in2",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills starter recipe pool"
+      }
+    },
+    {
+      "id": "painted_metal",
+      "title": "Painted Metal with Scratches",
+      "category": "metal",
+      "description": "Matte-satin painted shell with binary scratches cut through the paint into bare conductor metal.",
+      "file": "recipes/painted_metal.ptex",
+      "sha256": "db349fe90eb96187f0f8403aa8f85d22bb366108b3f5c67b0cbbe8cd45652cce",
+      "provenance": "real_run",
+      "tags": [
+        "metal",
+        "paint",
+        "scratches",
+        "wear"
+      ],
+      "tweakable_params": [
+        "paint_col.gradient",
+        "bare_metal.color",
+        "scratch_mask.value",
+        "scratches.layers",
+        "height_mix.amount"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills starter recipe pool"
+      }
+    },
+    {
+      "id": "paper_sheet",
+      "title": "Fibrous Paper Sheet",
+      "category": "paper",
+      "description": "Warm matte paper sheet with fine pulp grain and gentle crease variation.",
+      "file": "recipes/paper_sheet.ptex",
+      "sha256": "27c1e96f5eb6e7b479fca62f614dd5bce9290acd231f696ed4f4b9a25b291c8b",
+      "provenance": "real_run",
+      "tags": [
+        "craft",
+        "matte",
+        "paper"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "pulp.scale_x",
+        "crease.scale_x"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills starter recipe pool"
+      }
+    },
+    {
+      "id": "patterned_cement_tile",
+      "title": "Patterned Cement Tile",
+      "category": "ceramic",
+      "description": "Matte cement floor tiles in a patchwork of eight geometric motifs with thin grout and faint wear.",
+      "file": "recipes/patterned_cement_tile.ptex",
+      "sha256": "e3ca762f49661bb91484f87f55f105c2b40b2eec8e7f6c2233bee4bc32f7b468",
+      "provenance": "real_run",
+      "tags": [
+        "cement",
+        "floor",
+        "geometric",
+        "patchwork",
+        "tile"
+      ],
+      "tweakable_params": [
+        "ground_col.gradient",
+        "figure_col.gradient",
+        "accent_col.gradient",
+        "wear_mask.gradient",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "pixel_floor_planks",
+      "title": "Pixel Floor Planks",
+      "category": "wood",
+      "description": "Seven-colour pixel-art floorboards on a 128x128 grid, with normal and roughness on the same grid. Use nearest-neighbour filtering.",
+      "file": "recipes/pixel_floor_planks.ptex",
+      "sha256": "d75d0158c9f1474ebe600873c5f2a9254d0e59fe1732b5cf8de3771c8b4afdf5",
+      "provenance": "real_run",
+      "tags": [
+        "floor",
+        "pixel-art",
+        "planks",
+        "stylized",
+        "wood"
+      ],
+      "tweakable_params": [
+        "albedo_final.gradient",
+        "rough_final.gradient",
+        "board_layout.min_size",
+        "grain_dash_raw.value",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "plastic_gloss",
+      "title": "Glossy Moulded Plastic",
+      "category": "plastic",
+      "description": "Neutral shiny moulded plastic with faint handling scratches. Tint it in engine.",
+      "file": "recipes/plastic_gloss.ptex",
+      "sha256": "93637e099f2cae8d7fdad80d68fb120b3644a0491e63b56514681b7fe86dd279",
+      "provenance": "real_run",
+      "tags": [
+        "glossy",
+        "moulded",
+        "plastic",
+        "tintable",
+        "toy"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength",
+        "scuff_level.gradient"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills game project"
+      }
+    },
+    {
+      "id": "plastic_matte",
+      "title": "Matte Moulded Plastic",
+      "category": "plastic",
+      "description": "Neutral fine-grain moulded plastic with light scuffs. Tint it in engine.",
+      "file": "recipes/plastic_matte.ptex",
+      "sha256": "17f81ee37e929c12e9d9442a5702a140122986ea7bed96184fbf24340b203c08",
+      "provenance": "real_run",
+      "tags": [
+        "matte",
+        "moulded",
+        "plastic",
+        "tintable",
+        "toy"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength",
+        "scuff_level.gradient"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills game project"
+      }
+    },
+    {
+      "id": "raised_square_tile",
+      "title": "Raised Square Tile",
+      "category": "ceramic",
+      "description": "1970s relief tile with stepped raised squares in glossy brown, burnt orange and amber glaze.",
+      "file": "recipes/raised_square_tile.ptex",
+      "sha256": "9eb32fdfb83b537c29fe05c83edda44db1c535772c26d980c73459f325e33d6b",
+      "provenance": "real_run",
+      "tags": [
+        "ceramic",
+        "glossy",
+        "relief",
+        "retro",
+        "tile"
+      ],
+      "tweakable_params": [
+        "field_col.gradient",
+        "large_col.gradient",
+        "small_col.gradient",
+        "glaze_rough.gradient",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "rubber_eraser",
+      "title": "Porous Rubber Eraser",
+      "category": "rubber",
+      "description": "Grippy matte rubber with fine pore texture and soft dust breakup.",
+      "file": "recipes/rubber_eraser.ptex",
+      "sha256": "db760bde1911e6028b6152f1dd9ad05007d56c96f11a7480e7c0c878e24493ce",
+      "provenance": "real_run",
+      "tags": [
+        "eraser",
+        "grippy",
+        "matte",
+        "rubber"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "pores.scale_x",
+        "rough_col.gradient"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills starter recipe pool"
+      }
+    },
+    {
+      "id": "rubber_tread",
+      "title": "Track Rubber",
+      "category": "rubber",
+      "description": "Neutral dusty rubber for tracks, tyres and grips. Tint it in engine.",
+      "file": "recipes/rubber_tread.ptex",
+      "sha256": "f557f5b2f2a57033a37e3f498bede90903ffedf31276565db019e4d4e23b9abe",
+      "provenance": "real_run",
+      "tags": [
+        "dusty",
+        "rubber",
+        "tintable",
+        "tread"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength",
+        "pores.scale_x",
+        "pores.scale_y"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills game project"
+      }
+    },
+    {
+      "id": "running_bond_brick",
+      "title": "Running Bond Brick",
+      "category": "brick",
+      "description": "Fired clay bricks in running bond with varied colours, worn edges and recessed grey mortar.",
+      "file": "recipes/running_bond_brick.ptex",
+      "sha256": "f9ef9004a08435cb2fa900058ca4ffe243e99584441e62a72b64bfc489db85d5",
+      "provenance": "real_run",
+      "tags": [
+        "brick",
+        "clay",
+        "masonry",
+        "wall"
+      ],
+      "tweakable_params": [
+        "bricks.rows",
+        "bricks.columns",
+        "bricks.mortar",
+        "brick_col.gradient",
+        "mortar_col.gradient",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "scuffed_plastic",
+      "title": "Scuffed Plastic",
+      "category": "plastic",
+      "description": "Navy moulded plastic with pale shallow scuffs that dull the gloss.",
+      "file": "recipes/scuffed_plastic.ptex",
+      "sha256": "9e9ab3be352db3b2c4e90e69cddd2e007f56f0b73bf883a1201ca8a55293d51b",
+      "provenance": "real_run",
+      "tags": [
+        "plastic",
+        "scratches",
+        "scuffed",
+        "worn"
+      ],
+      "tweakable_params": [
+        "base_skin.gradient",
+        "base_cut.gradient",
+        "cuts.layers",
+        "scuff.value",
+        "norm.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "staggered_floorboards",
+      "title": "Staggered Hardwood Floorboards",
+      "category": "wood",
+      "description": "Hardwood floor with staggered end joints and thin gaps. Tone and grain change from board to board under a satin varnish.",
+      "file": "recipes/staggered_floorboards.ptex",
+      "sha256": "3b80ab23931737256135a37785a3690113230527f2630b4aab761faad4df7d6b",
+      "provenance": "real_run",
+      "tags": [
+        "floor",
+        "hardwood",
+        "planks",
+        "varnish",
+        "wood"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "board_tint.gradient",
+        "gap_colour.color",
+        "varnish_wear.persistence",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "striped_short_fur",
+      "title": "Striped Short Fur",
+      "category": "fur",
+      "description": "Short dense animal fur that lies one way, with dark tapering stripes on a warm base. Each hair takes one colour, so the stripe edges are ragged.",
+      "file": "recipes/striped_short_fur.ptex",
+      "sha256": "0221840334528ed3222da89e1599259412914e3069df10f3aba0afbb1a6dc0ba",
+      "provenance": "real_run",
+      "tags": [
+        "animal",
+        "fur",
+        "hair",
+        "stripes"
+      ],
+      "tweakable_params": [
+        "ground_col.gradient",
+        "stripe_col.gradient",
+        "stripe_mask.value",
+        "stripe_count.default_in2",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "terrazzo_floor",
+      "title": "Terrazzo Floor",
+      "category": "stone",
+      "description": "Polished terrazzo with two sizes of coloured stone chips in a pale binder.",
+      "file": "recipes/terrazzo_floor.ptex",
+      "sha256": "cf2cac4360a98728445dc098b8ae2fbb6d2681ba6aade7ed6958da7b491d04bc",
+      "provenance": "real_run",
+      "tags": [
+        "chips",
+        "floor",
+        "polished",
+        "terrazzo"
+      ],
+      "tweakable_params": [
+        "chips_large_col.gradient",
+        "chips_small_col.gradient",
+        "binder_col.gradient",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "toon_lava_flow",
+      "title": "Toon Lava Flow",
+      "category": "stone",
+      "description": "Dark cooled crust plates split by glowing channels from red to yellow. Emission is black on the crust; set brightness with emission_energy.",
+      "file": "recipes/toon_lava_flow.ptex",
+      "sha256": "f74a9d96f113a58a057ca65ee80e1919fcd921580aa8e72d248c97cd851dd74d",
+      "provenance": "real_run",
+      "tags": [
+        "emissive",
+        "lava",
+        "magma",
+        "stylized",
+        "toon"
+      ],
+      "tweakable_params": [
+        "emission_final.gradient",
+        "channel_width.gradient",
+        "crust_col.gradient",
+        "hair_zone_mask.value",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "toon_nailed_planks",
+      "title": "Toon Nailed Planks",
+      "category": "wood",
+      "description": "Cartoon wooden boards with bold grain strokes, chunky bevels and round nail heads near each board end.",
+      "file": "recipes/toon_nailed_planks.ptex",
+      "sha256": "177bae813f0f471900a67fa01d9811cbeb88305ed663d90aef8cd44bb9f3047d",
+      "provenance": "real_run",
+      "tags": [
+        "nails",
+        "planks",
+        "stylized",
+        "toon",
+        "wood"
+      ],
+      "tweakable_params": [
+        "board_col.gradient",
+        "board_layout.bevel",
+        "stroke_width.gradient",
+        "nail_col.gradient",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "toy_plastic",
+      "title": "Injection-Molded Toy Plastic",
+      "category": "plastic",
+      "description": "Glossy cheap plastic with subtle micro-grain and roughness breakup.",
+      "file": "recipes/toy_plastic.ptex",
+      "sha256": "a7778bf3491dad2ad3a9b00e396943ea31cff4c36edde706c580e33027763c42",
+      "provenance": "real_run",
+      "tags": [
+        "dielectric",
+        "glossy",
+        "plastic",
+        "toy"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "rough_col.gradient",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills starter recipe pool"
+      }
+    },
+    {
+      "id": "vein_cut_stone_floor",
+      "title": "Vein-Cut Stone Floor Tiles",
+      "category": "stone",
+      "description": "Satin beige limestone planks in running bond, with jagged rust veins that differ per tile, dirt-filled pits and thin patchy joints. One repeat is 8 rows of 4:1 tiles; set tiles.rows 4 and tiles.columns 1 for close-ups.",
+      "file": "recipes/vein_cut_stone_floor.ptex",
+      "sha256": "cf78af340bdaa4c2e38c347eac6d35568767d9b946273c42dcc977208f864c18",
+      "provenance": "real_run",
+      "tags": [
+        "floor",
+        "limestone",
+        "marble",
+        "stone",
+        "tile",
+        "veined"
+      ],
+      "tweakable_params": [
+        "stone_col.gradient",
+        "vein_col.color",
+        "busy.value",
+        "pit_zone.value",
+        "joint_col.gradient",
+        "tiles.rows",
+        "tiles.columns",
+        "tiles.mortar",
+        "polish_rough.gradient"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "veined_marble",
+      "title": "Veined White Marble",
+      "category": "stone",
+      "description": "Polished white marble with thin, fading grey veins.",
+      "file": "recipes/veined_marble.ptex",
+      "sha256": "cf94e465fdddb8154f5654668bb28c71e473074e62fc38b6ce9077a8a8b1709a",
+      "provenance": "real_run",
+      "tags": [
+        "marble",
+        "polished",
+        "stone",
+        "veined"
+      ],
+      "tweakable_params": [
+        "marble_body_col.gradient",
+        "vein_col.gradient",
+        "vein_primary_mask.width",
+        "vein_zone.value",
+        "polish_rough.gradient"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "weathered_asphalt",
+      "title": "Weathered Asphalt",
+      "category": "asphalt",
+      "description": "Worn asphalt with packed aggregate, pale exposed stones and fine tar cracks.",
+      "file": "recipes/weathered_asphalt.ptex",
+      "sha256": "c59241d83a6d5a18efc4ccbfd039d9f6f19449369aea15efab4aead63df4b4ab",
+      "provenance": "real_run",
+      "tags": [
+        "asphalt",
+        "gravel",
+        "road",
+        "tarmac"
+      ],
+      "tweakable_params": [
+        "binder_col.gradient",
+        "pale_gravel_col.gradient",
+        "pale_stone_mask.value",
+        "crack_zone.value",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "weathered_timber",
+      "title": "Weathered Timber Beam",
+      "category": "wood",
+      "description": "Old silver-grey structural timber with raised grain, hairline checks and long deep splits along U.",
+      "file": "recipes/weathered_timber.ptex",
+      "sha256": "cacf6f4f8302aae559ffe7e6d868ceba049f72c246b61c3dce53c4c74f9a7726",
+      "provenance": "real_run",
+      "tags": [
+        "beam",
+        "cracked",
+        "timber",
+        "weathered",
+        "wood"
+      ],
+      "tweakable_params": [
+        "albedo_col.gradient",
+        "brown_wood.color",
+        "split_stamps.scale_y",
+        "split_stamps.scale_x",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "wire_enamel",
+      "title": "Wire Enamel",
+      "category": "ceramic",
+      "description": "Glossy enamel cells in several colors, separated by thin raised metal wire bent into flowers, leaves and curls.",
+      "file": "recipes/wire_enamel.ptex",
+      "sha256": "0904a0fa21c19c5c37da88383bdf959092520269e330fc2304d9f171bb047bac",
+      "provenance": "real_run",
+      "tags": [
+        "enamel",
+        "floral",
+        "glossy",
+        "metal",
+        "ornament"
+      ],
+      "tweakable_params": [
+        "ground_col.gradient",
+        "wire_col.gradient",
+        "wire_mask.value",
+        "outer_petal_col_a.gradient",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "woodland_floor",
+      "title": "Woodland Floor",
+      "category": "ground",
+      "description": "Dark damp forest soil with half-buried stones and dry broad leaves lying on top. Soil, stones and leaves each have their own height, colour and roughness.",
+      "file": "recipes/woodland_floor.ptex",
+      "sha256": "d0170e79f9b578cce0174e331c1cfad76c2663ea8499c0bf4795f8355abea8f9",
+      "provenance": "real_run",
+      "tags": [
+        "forest",
+        "ground",
+        "leaves",
+        "soil",
+        "stones"
+      ],
+      "tweakable_params": [
+        "leaf_presence.value",
+        "leaf_col.gradient",
+        "soil_rough.gradient",
+        "stone_scatter.value",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "wool_felt",
+      "title": "Wool Felt",
+      "category": "fabric",
+      "description": "Matted wool felt with faint curved loose fibres.",
+      "file": "recipes/wool_felt.ptex",
+      "sha256": "a5f43c839ad20502f490545eb98acc64919c31ac89273596df7ea86a38991138",
+      "provenance": "real_run",
+      "tags": [
+        "fabric",
+        "felt",
+        "matte",
+        "wool"
+      ],
+      "tweakable_params": [
+        "wool_col.gradient",
+        "fibre_col.color",
+        "normal_out.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    },
+    {
+      "id": "zinc_spangle",
+      "title": "Galvanised Zinc Spangle",
+      "category": "metal",
+      "description": "Galvanised sheet with overlapping silver-grey crystal patches and no grooves between them.",
+      "file": "recipes/zinc_spangle.ptex",
+      "sha256": "c625b0416df20cb823b1de0b9420eb3b14ad3e234ff198452e7c2a29e4271691",
+      "provenance": "real_run",
+      "tags": [
+        "galvanised",
+        "sheet",
+        "spangle",
+        "zinc"
+      ],
+      "tweakable_params": [
+        "base.gradient",
+        "rough.gradient",
+        "big.scale_x",
+        "big.scale_y",
+        "norm.strength"
+      ],
+      "source": {
+        "kind": "authored",
+        "title": "Free to Win Skills materials research"
+      }
+    }
+  ]
+}

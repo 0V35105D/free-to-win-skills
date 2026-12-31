@@ -1,0 +1,5543 @@
+{
+  "connections": [
+    {
+      "from": "coord_u",
+      "from_port": 0,
+      "to": "knot1_sub",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_sub",
+      "from_port": 0,
+      "to": "knot1_fract",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_fract",
+      "from_port": 0,
+      "to": "knot1_sub_2",
+      "to_port": 0
+    },
+    {
+      "from": "coord_v",
+      "from_port": 0,
+      "to": "knot1_sub_3",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_sub_3",
+      "from_port": 0,
+      "to": "knot1_fract_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_fract_2",
+      "from_port": 0,
+      "to": "knot1_sub_4",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_sub_2",
+      "from_port": 0,
+      "to": "knot1_mul",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul",
+      "from_port": 0,
+      "to": "knot1_mul_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul",
+      "from_port": 0,
+      "to": "knot1_mul_2",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_sub_4",
+      "from_port": 0,
+      "to": "knot1_mul_3",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_sub_4",
+      "from_port": 0,
+      "to": "knot1_mul_3",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_mul_2",
+      "from_port": 0,
+      "to": "knot1_add",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul_3",
+      "from_port": 0,
+      "to": "knot1_add",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_add",
+      "from_port": 0,
+      "to": "knot1_pow",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_pow",
+      "from_port": 0,
+      "to": "knot1_mul_4",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul_4",
+      "from_port": 0,
+      "to": "knot1_sub_5",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_sub_5",
+      "from_port": 0,
+      "to": "knot1_max",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_max",
+      "from_port": 0,
+      "to": "knot1_mul_5",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_max",
+      "from_port": 0,
+      "to": "knot1_mul_5",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_sub_4",
+      "from_port": 0,
+      "to": "knot1_mul_6",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul_5",
+      "from_port": 0,
+      "to": "knot1_mul_6",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_mul_5",
+      "from_port": 0,
+      "to": "knot1_mul_7",
+      "to_port": 0
+    },
+    {
+      "from": "knot_wobble",
+      "from_port": 0,
+      "to": "knot1_sub_6",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_sub_6",
+      "from_port": 0,
+      "to": "knot1_mul_8",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul_8",
+      "from_port": 0,
+      "to": "knot1_mul_9",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_pow",
+      "from_port": 0,
+      "to": "knot1_add_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul_9",
+      "from_port": 0,
+      "to": "knot1_add_2",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_add_2",
+      "from_port": 0,
+      "to": "knot1_mul_10",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul",
+      "from_port": 0,
+      "to": "knot1_mul_11",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_sub_4",
+      "from_port": 0,
+      "to": "knot1_add_3",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul_11",
+      "from_port": 0,
+      "to": "knot1_add_3",
+      "to_port": 1
+    },
+    {
+      "from": "knot_wobble",
+      "from_port": 0,
+      "to": "knot1_sub_7",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_sub_7",
+      "from_port": 0,
+      "to": "knot1_mul_12",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul_12",
+      "from_port": 0,
+      "to": "knot1_mul_13",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_add_3",
+      "from_port": 0,
+      "to": "knot1_add_4",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul_13",
+      "from_port": 0,
+      "to": "knot1_add_4",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_add_4",
+      "from_port": 0,
+      "to": "knot1_abs",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_abs",
+      "from_port": 0,
+      "to": "knot1_mul_14",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul_14",
+      "from_port": 0,
+      "to": "knot1_sub_8",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_sub_8",
+      "from_port": 0,
+      "to": "knot1_max_2",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_mul_10",
+      "from_port": 0,
+      "to": "knot1_sub_9",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_sub_9",
+      "from_port": 0,
+      "to": "knot1_mul_15",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_mul_15",
+      "from_port": 0,
+      "to": "knot1_smooth",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_smooth",
+      "from_port": 0,
+      "to": "knot1_sub_10",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_max_2",
+      "from_port": 0,
+      "to": "knot1_mul_16",
+      "to_port": 0
+    },
+    {
+      "from": "knot1_sub_10",
+      "from_port": 0,
+      "to": "knot1_mul_16",
+      "to_port": 1
+    },
+    {
+      "from": "coord_u",
+      "from_port": 0,
+      "to": "knot2_sub",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_sub",
+      "from_port": 0,
+      "to": "knot2_fract",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_fract",
+      "from_port": 0,
+      "to": "knot2_sub_2",
+      "to_port": 0
+    },
+    {
+      "from": "coord_v",
+      "from_port": 0,
+      "to": "knot2_sub_3",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_sub_3",
+      "from_port": 0,
+      "to": "knot2_fract_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_fract_2",
+      "from_port": 0,
+      "to": "knot2_sub_4",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_sub_2",
+      "from_port": 0,
+      "to": "knot2_mul",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul",
+      "from_port": 0,
+      "to": "knot2_mul_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul",
+      "from_port": 0,
+      "to": "knot2_mul_2",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_sub_4",
+      "from_port": 0,
+      "to": "knot2_mul_3",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_sub_4",
+      "from_port": 0,
+      "to": "knot2_mul_3",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_mul_2",
+      "from_port": 0,
+      "to": "knot2_add",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_3",
+      "from_port": 0,
+      "to": "knot2_add",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_add",
+      "from_port": 0,
+      "to": "knot2_pow",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_pow",
+      "from_port": 0,
+      "to": "knot2_mul_4",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_4",
+      "from_port": 0,
+      "to": "knot2_sub_5",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_sub_5",
+      "from_port": 0,
+      "to": "knot2_max",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_max",
+      "from_port": 0,
+      "to": "knot2_mul_5",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_max",
+      "from_port": 0,
+      "to": "knot2_mul_5",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_sub_4",
+      "from_port": 0,
+      "to": "knot2_mul_6",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_5",
+      "from_port": 0,
+      "to": "knot2_mul_6",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_mul_5",
+      "from_port": 0,
+      "to": "knot2_mul_7",
+      "to_port": 0
+    },
+    {
+      "from": "knot_wobble",
+      "from_port": 0,
+      "to": "knot2_sub_6",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_sub_6",
+      "from_port": 0,
+      "to": "knot2_mul_8",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_8",
+      "from_port": 0,
+      "to": "knot2_mul_9",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_pow",
+      "from_port": 0,
+      "to": "knot2_add_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_9",
+      "from_port": 0,
+      "to": "knot2_add_2",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_add_2",
+      "from_port": 0,
+      "to": "knot2_mul_10",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul",
+      "from_port": 0,
+      "to": "knot2_mul_11",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_sub_4",
+      "from_port": 0,
+      "to": "knot2_add_3",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_11",
+      "from_port": 0,
+      "to": "knot2_add_3",
+      "to_port": 1
+    },
+    {
+      "from": "knot_wobble",
+      "from_port": 0,
+      "to": "knot2_sub_7",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_sub_7",
+      "from_port": 0,
+      "to": "knot2_mul_12",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_12",
+      "from_port": 0,
+      "to": "knot2_mul_13",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_add_3",
+      "from_port": 0,
+      "to": "knot2_add_4",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_13",
+      "from_port": 0,
+      "to": "knot2_add_4",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_add_4",
+      "from_port": 0,
+      "to": "knot2_abs",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_abs",
+      "from_port": 0,
+      "to": "knot2_mul_14",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_14",
+      "from_port": 0,
+      "to": "knot2_sub_8",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_sub_8",
+      "from_port": 0,
+      "to": "knot2_max_2",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_mul_10",
+      "from_port": 0,
+      "to": "knot2_sub_9",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_sub_9",
+      "from_port": 0,
+      "to": "knot2_mul_15",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_15",
+      "from_port": 0,
+      "to": "knot2_smooth",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_smooth",
+      "from_port": 0,
+      "to": "knot2_sub_10",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_max_2",
+      "from_port": 0,
+      "to": "knot2_mul_16",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_sub_10",
+      "from_port": 0,
+      "to": "knot2_mul_16",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_mul_7",
+      "from_port": 0,
+      "to": "knot2_add_5",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_7",
+      "from_port": 0,
+      "to": "knot2_add_5",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_mul_6",
+      "from_port": 0,
+      "to": "knot2_add_6",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_6",
+      "from_port": 0,
+      "to": "knot2_add_6",
+      "to_port": 1
+    },
+    {
+      "from": "coord_u",
+      "from_port": 0,
+      "to": "knot3_sub",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_sub",
+      "from_port": 0,
+      "to": "knot3_fract",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_fract",
+      "from_port": 0,
+      "to": "knot3_sub_2",
+      "to_port": 0
+    },
+    {
+      "from": "coord_v",
+      "from_port": 0,
+      "to": "knot3_sub_3",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_sub_3",
+      "from_port": 0,
+      "to": "knot3_fract_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_fract_2",
+      "from_port": 0,
+      "to": "knot3_sub_4",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_sub_2",
+      "from_port": 0,
+      "to": "knot3_mul",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_mul",
+      "from_port": 0,
+      "to": "knot3_mul_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_mul",
+      "from_port": 0,
+      "to": "knot3_mul_2",
+      "to_port": 1
+    },
+    {
+      "from": "knot3_sub_4",
+      "from_port": 0,
+      "to": "knot3_mul_3",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_sub_4",
+      "from_port": 0,
+      "to": "knot3_mul_3",
+      "to_port": 1
+    },
+    {
+      "from": "knot3_mul_2",
+      "from_port": 0,
+      "to": "knot3_add",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_mul_3",
+      "from_port": 0,
+      "to": "knot3_add",
+      "to_port": 1
+    },
+    {
+      "from": "knot3_add",
+      "from_port": 0,
+      "to": "knot3_pow",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_pow",
+      "from_port": 0,
+      "to": "knot3_mul_4",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_mul_4",
+      "from_port": 0,
+      "to": "knot3_sub_5",
+      "to_port": 1
+    },
+    {
+      "from": "knot3_sub_5",
+      "from_port": 0,
+      "to": "knot3_max",
+      "to_port": 1
+    },
+    {
+      "from": "knot3_max",
+      "from_port": 0,
+      "to": "knot3_mul_5",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_max",
+      "from_port": 0,
+      "to": "knot3_mul_5",
+      "to_port": 1
+    },
+    {
+      "from": "knot3_sub_4",
+      "from_port": 0,
+      "to": "knot3_mul_6",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_mul_5",
+      "from_port": 0,
+      "to": "knot3_mul_6",
+      "to_port": 1
+    },
+    {
+      "from": "knot3_mul_5",
+      "from_port": 0,
+      "to": "knot3_mul_7",
+      "to_port": 0
+    },
+    {
+      "from": "knot_wobble",
+      "from_port": 0,
+      "to": "knot3_sub_6",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_sub_6",
+      "from_port": 0,
+      "to": "knot3_mul_8",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_mul_8",
+      "from_port": 0,
+      "to": "knot3_mul_9",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_pow",
+      "from_port": 0,
+      "to": "knot3_add_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_mul_9",
+      "from_port": 0,
+      "to": "knot3_add_2",
+      "to_port": 1
+    },
+    {
+      "from": "knot3_add_2",
+      "from_port": 0,
+      "to": "knot3_mul_10",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_add_5",
+      "from_port": 0,
+      "to": "knot3_add_5",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_mul_7",
+      "from_port": 0,
+      "to": "knot3_add_5",
+      "to_port": 1
+    },
+    {
+      "from": "knot2_add_6",
+      "from_port": 0,
+      "to": "knot3_add_6",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_mul_6",
+      "from_port": 0,
+      "to": "knot3_add_6",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_mul_10",
+      "from_port": 0,
+      "to": "knots_min",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_10",
+      "from_port": 0,
+      "to": "knots_min",
+      "to_port": 1
+    },
+    {
+      "from": "knots_min",
+      "from_port": 0,
+      "to": "knots_min_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_mul_10",
+      "from_port": 0,
+      "to": "knots_min_2",
+      "to_port": 1
+    },
+    {
+      "from": "knot1_mul_16",
+      "from_port": 0,
+      "to": "knots_max",
+      "to_port": 0
+    },
+    {
+      "from": "knot2_mul_16",
+      "from_port": 0,
+      "to": "knots_max",
+      "to_port": 1
+    },
+    {
+      "from": "knots_max",
+      "from_port": 0,
+      "to": "knot_checks",
+      "to_port": 0
+    },
+    {
+      "from": "knots_min_2",
+      "from_port": 0,
+      "to": "knots_sub",
+      "to_port": 0
+    },
+    {
+      "from": "knots_sub",
+      "from_port": 0,
+      "to": "knots_mul",
+      "to_port": 0
+    },
+    {
+      "from": "knots_mul",
+      "from_port": 0,
+      "to": "knots_smooth",
+      "to_port": 0
+    },
+    {
+      "from": "knots_smooth",
+      "from_port": 0,
+      "to": "knots_sub_2",
+      "to_port": 1
+    },
+    {
+      "from": "knots_sub_2",
+      "from_port": 0,
+      "to": "knot_mask",
+      "to_port": 0
+    },
+    {
+      "from": "knots_min_2",
+      "from_port": 0,
+      "to": "knots_sub_3",
+      "to_port": 0
+    },
+    {
+      "from": "knots_sub_3",
+      "from_port": 0,
+      "to": "knots_mul_2",
+      "to_port": 0
+    },
+    {
+      "from": "knots_mul_2",
+      "from_port": 0,
+      "to": "knots_smooth_2",
+      "to_port": 0
+    },
+    {
+      "from": "knots_min_2",
+      "from_port": 0,
+      "to": "knots_sub_4",
+      "to_port": 0
+    },
+    {
+      "from": "knots_sub_4",
+      "from_port": 0,
+      "to": "knots_mul_3",
+      "to_port": 0
+    },
+    {
+      "from": "knots_mul_3",
+      "from_port": 0,
+      "to": "knots_smooth_3",
+      "to_port": 0
+    },
+    {
+      "from": "knots_smooth_3",
+      "from_port": 0,
+      "to": "knots_sub_5",
+      "to_port": 1
+    },
+    {
+      "from": "knots_smooth_2",
+      "from_port": 0,
+      "to": "knots_mul_4",
+      "to_port": 0
+    },
+    {
+      "from": "knots_sub_5",
+      "from_port": 0,
+      "to": "knots_mul_4",
+      "to_port": 1
+    },
+    {
+      "from": "knots_mul_4",
+      "from_port": 0,
+      "to": "bark_rim",
+      "to_port": 0
+    },
+    {
+      "from": "knots_min_2",
+      "from_port": 0,
+      "to": "knots_sub_6",
+      "to_port": 0
+    },
+    {
+      "from": "knots_sub_6",
+      "from_port": 0,
+      "to": "knots_mul_5",
+      "to_port": 0
+    },
+    {
+      "from": "knots_mul_5",
+      "from_port": 0,
+      "to": "knots_smooth_4",
+      "to_port": 0
+    },
+    {
+      "from": "knots_smooth_4",
+      "from_port": 0,
+      "to": "knots_sub_7",
+      "to_port": 1
+    },
+    {
+      "from": "knot_mask",
+      "from_port": 0,
+      "to": "knots_sub_8",
+      "to_port": 1
+    },
+    {
+      "from": "knots_sub_7",
+      "from_port": 0,
+      "to": "knots_mul_6",
+      "to_port": 0
+    },
+    {
+      "from": "knots_sub_8",
+      "from_port": 0,
+      "to": "knots_mul_6",
+      "to_port": 1
+    },
+    {
+      "from": "knots_mul_6",
+      "from_port": 0,
+      "to": "knot_halo",
+      "to_port": 0
+    },
+    {
+      "from": "coord_v",
+      "from_port": 0,
+      "to": "arch_sub",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_add_6",
+      "from_port": 0,
+      "to": "arch_sub",
+      "to_port": 1
+    },
+    {
+      "from": "ring_wander",
+      "from_port": 0,
+      "to": "arch_sub_2",
+      "to_port": 0
+    },
+    {
+      "from": "arch_sub_2",
+      "from_port": 0,
+      "to": "arch_mul",
+      "to_port": 0
+    },
+    {
+      "from": "arch_sub",
+      "from_port": 0,
+      "to": "arch_add",
+      "to_port": 0
+    },
+    {
+      "from": "arch_mul",
+      "from_port": 0,
+      "to": "arch_add",
+      "to_port": 1
+    },
+    {
+      "from": "arch_add",
+      "from_port": 0,
+      "to": "arch_sub_3",
+      "to_port": 0
+    },
+    {
+      "from": "arch_sub_3",
+      "from_port": 0,
+      "to": "arch_abs",
+      "to_port": 0
+    },
+    {
+      "from": "arch_abs",
+      "from_port": 0,
+      "to": "arch_mul_2",
+      "to_port": 0
+    },
+    {
+      "from": "arch_abs",
+      "from_port": 0,
+      "to": "arch_mul_2",
+      "to_port": 1
+    },
+    {
+      "from": "arch_mul_2",
+      "from_port": 0,
+      "to": "arch_add_2",
+      "to_port": 0
+    },
+    {
+      "from": "arch_add_2",
+      "from_port": 0,
+      "to": "arch_pow",
+      "to_port": 0
+    },
+    {
+      "from": "arch_pow",
+      "from_port": 0,
+      "to": "arch_mul_3",
+      "to_port": 0
+    },
+    {
+      "from": "coord_u",
+      "from_port": 0,
+      "to": "arch_mul_4",
+      "to_port": 0
+    },
+    {
+      "from": "arch_mul_3",
+      "from_port": 0,
+      "to": "arch_add_3",
+      "to_port": 0
+    },
+    {
+      "from": "arch_mul_4",
+      "from_port": 0,
+      "to": "arch_add_3",
+      "to_port": 1
+    },
+    {
+      "from": "arch_add_3",
+      "from_port": 0,
+      "to": "arch_add_4",
+      "to_port": 0
+    },
+    {
+      "from": "knot3_add_5",
+      "from_port": 0,
+      "to": "arch_add_4",
+      "to_port": 1
+    },
+    {
+      "from": "ring_jitter",
+      "from_port": 0,
+      "to": "arch_sub_4",
+      "to_port": 0
+    },
+    {
+      "from": "arch_sub_4",
+      "from_port": 0,
+      "to": "arch_mul_5",
+      "to_port": 0
+    },
+    {
+      "from": "arch_add_4",
+      "from_port": 0,
+      "to": "arch_add_5",
+      "to_port": 0
+    },
+    {
+      "from": "arch_mul_5",
+      "from_port": 0,
+      "to": "arch_add_5",
+      "to_port": 1
+    },
+    {
+      "from": "arch_add_5",
+      "from_port": 0,
+      "to": "ring_phase",
+      "to_port": 0
+    },
+    {
+      "from": "ring_phase",
+      "from_port": 0,
+      "to": "arch_fract",
+      "to_port": 0
+    },
+    {
+      "from": "arch_fract",
+      "from_port": 0,
+      "to": "arch_pow_2",
+      "to_port": 0
+    },
+    {
+      "from": "arch_fract",
+      "from_port": 0,
+      "to": "arch_sub_5",
+      "to_port": 0
+    },
+    {
+      "from": "arch_sub_5",
+      "from_port": 0,
+      "to": "arch_mul_6",
+      "to_port": 0
+    },
+    {
+      "from": "arch_mul_6",
+      "from_port": 0,
+      "to": "arch_smooth",
+      "to_port": 0
+    },
+    {
+      "from": "arch_smooth",
+      "from_port": 0,
+      "to": "arch_sub_6",
+      "to_port": 1
+    },
+    {
+      "from": "arch_pow_2",
+      "from_port": 0,
+      "to": "arch_mul_7",
+      "to_port": 0
+    },
+    {
+      "from": "arch_sub_6",
+      "from_port": 0,
+      "to": "arch_mul_7",
+      "to_port": 1
+    },
+    {
+      "from": "arch_mul_7",
+      "from_port": 0,
+      "to": "latewood",
+      "to_port": 0
+    },
+    {
+      "from": "coord_v",
+      "from_port": 0,
+      "to": "arch_sub_7",
+      "to_port": 0
+    },
+    {
+      "from": "arch_sub_7",
+      "from_port": 0,
+      "to": "arch_abs_2",
+      "to_port": 0
+    },
+    {
+      "from": "arch_abs_2",
+      "from_port": 0,
+      "to": "arch_sub_8",
+      "to_port": 0
+    },
+    {
+      "from": "arch_sub_8",
+      "from_port": 0,
+      "to": "arch_mul_8",
+      "to_port": 0
+    },
+    {
+      "from": "arch_mul_8",
+      "from_port": 0,
+      "to": "arch_smooth_2",
+      "to_port": 0
+    },
+    {
+      "from": "ring_wander",
+      "from_port": 0,
+      "to": "arch_sub_9",
+      "to_port": 0
+    },
+    {
+      "from": "arch_sub_9",
+      "from_port": 0,
+      "to": "arch_mul_9",
+      "to_port": 0
+    },
+    {
+      "from": "coord_v",
+      "from_port": 0,
+      "to": "arch_add_6",
+      "to_port": 0
+    },
+    {
+      "from": "arch_mul_9",
+      "from_port": 0,
+      "to": "arch_add_6",
+      "to_port": 1
+    },
+    {
+      "from": "coord_u",
+      "from_port": 0,
+      "to": "edge_grain_uv",
+      "to_port": 0
+    },
+    {
+      "from": "arch_add_6",
+      "from_port": 0,
+      "to": "edge_grain_uv",
+      "to_port": 1
+    },
+    {
+      "from": "edge_grain_src",
+      "from_port": 0,
+      "to": "edge_grain",
+      "to_port": 0
+    },
+    {
+      "from": "edge_grain_uv",
+      "from_port": 0,
+      "to": "edge_grain",
+      "to_port": 1
+    },
+    {
+      "from": "edge_grain",
+      "from_port": 0,
+      "to": "arch_sub_10",
+      "to_port": 0
+    },
+    {
+      "from": "arch_sub_10",
+      "from_port": 0,
+      "to": "arch_mul_10",
+      "to_port": 0
+    },
+    {
+      "from": "arch_mul_10",
+      "from_port": 0,
+      "to": "arch_smooth_3",
+      "to_port": 0
+    },
+    {
+      "from": "arch_smooth_3",
+      "from_port": 0,
+      "to": "arch_mul_11",
+      "to_port": 0
+    },
+    {
+      "from": "arch_smooth_2",
+      "from_port": 0,
+      "to": "arch_sub_11",
+      "to_port": 1
+    },
+    {
+      "from": "latewood",
+      "from_port": 0,
+      "to": "arch_mul_12",
+      "to_port": 0
+    },
+    {
+      "from": "arch_sub_11",
+      "from_port": 0,
+      "to": "arch_mul_12",
+      "to_port": 1
+    },
+    {
+      "from": "arch_mul_11",
+      "from_port": 0,
+      "to": "arch_mul_13",
+      "to_port": 0
+    },
+    {
+      "from": "arch_smooth_2",
+      "from_port": 0,
+      "to": "arch_mul_13",
+      "to_port": 1
+    },
+    {
+      "from": "arch_mul_12",
+      "from_port": 0,
+      "to": "arch_add_7",
+      "to_port": 0
+    },
+    {
+      "from": "arch_mul_13",
+      "from_port": 0,
+      "to": "arch_add_7",
+      "to_port": 1
+    },
+    {
+      "from": "arch_add_7",
+      "from_port": 0,
+      "to": "grain_mask",
+      "to_port": 0
+    },
+    {
+      "from": "coord_u",
+      "from_port": 0,
+      "to": "fibre_uv",
+      "to_port": 0
+    },
+    {
+      "from": "arch_add",
+      "from_port": 0,
+      "to": "fibre_uv",
+      "to_port": 1
+    },
+    {
+      "from": "fibre_src",
+      "from_port": 0,
+      "to": "fibre",
+      "to_port": 0
+    },
+    {
+      "from": "fibre_uv",
+      "from_port": 0,
+      "to": "fibre",
+      "to_port": 1
+    },
+    {
+      "from": "knots_min_2",
+      "from_port": 0,
+      "to": "knot_face_mul",
+      "to_port": 0
+    },
+    {
+      "from": "knot_wobble",
+      "from_port": 0,
+      "to": "knot_face_sub",
+      "to_port": 0
+    },
+    {
+      "from": "knot_face_sub",
+      "from_port": 0,
+      "to": "knot_face_mul_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot_face_mul",
+      "from_port": 0,
+      "to": "knot_face_add",
+      "to_port": 0
+    },
+    {
+      "from": "knot_face_mul_2",
+      "from_port": 0,
+      "to": "knot_face_add",
+      "to_port": 1
+    },
+    {
+      "from": "knot_face_add",
+      "from_port": 0,
+      "to": "knot_face_fract",
+      "to_port": 0
+    },
+    {
+      "from": "knot_face_fract",
+      "from_port": 0,
+      "to": "knot_face_pow",
+      "to_port": 0
+    },
+    {
+      "from": "knot_face_pow",
+      "from_port": 0,
+      "to": "knot_face_mul_3",
+      "to_port": 0
+    },
+    {
+      "from": "fibre",
+      "from_port": 0,
+      "to": "knot_face_mul_4",
+      "to_port": 0
+    },
+    {
+      "from": "knot_face_mul_3",
+      "from_port": 0,
+      "to": "knot_face_add_2",
+      "to_port": 0
+    },
+    {
+      "from": "knot_face_mul_4",
+      "from_port": 0,
+      "to": "knot_face_add_2",
+      "to_port": 1
+    },
+    {
+      "from": "knots_min_2",
+      "from_port": 0,
+      "to": "knot_face_mul_5",
+      "to_port": 0
+    },
+    {
+      "from": "knot_face_add_2",
+      "from_port": 0,
+      "to": "knot_face_add_3",
+      "to_port": 0
+    },
+    {
+      "from": "knot_face_mul_5",
+      "from_port": 0,
+      "to": "knot_face_add_3",
+      "to_port": 1
+    },
+    {
+      "from": "knot_face_add_3",
+      "from_port": 0,
+      "to": "knot_rings",
+      "to_port": 0
+    },
+    {
+      "from": "ring_strength",
+      "from_port": 0,
+      "to": "tone_mul",
+      "to_port": 0
+    },
+    {
+      "from": "tone_mul",
+      "from_port": 0,
+      "to": "tone_add",
+      "to_port": 1
+    },
+    {
+      "from": "grain_mask",
+      "from_port": 0,
+      "to": "tone_mul_2",
+      "to_port": 0
+    },
+    {
+      "from": "tone_add",
+      "from_port": 0,
+      "to": "tone_mul_2",
+      "to_port": 1
+    },
+    {
+      "from": "fibre",
+      "from_port": 0,
+      "to": "tone_sub",
+      "to_port": 0
+    },
+    {
+      "from": "tone_sub",
+      "from_port": 0,
+      "to": "tone_mul_3",
+      "to_port": 0
+    },
+    {
+      "from": "tone_mul_2",
+      "from_port": 0,
+      "to": "tone_add_2",
+      "to_port": 0
+    },
+    {
+      "from": "tone_mul_3",
+      "from_port": 0,
+      "to": "tone_add_2",
+      "to_port": 1
+    },
+    {
+      "from": "board_mottle",
+      "from_port": 0,
+      "to": "tone_sub_2",
+      "to_port": 0
+    },
+    {
+      "from": "tone_sub_2",
+      "from_port": 0,
+      "to": "tone_mul_4",
+      "to_port": 0
+    },
+    {
+      "from": "tone_add_2",
+      "from_port": 0,
+      "to": "tone_add_3",
+      "to_port": 0
+    },
+    {
+      "from": "tone_mul_4",
+      "from_port": 0,
+      "to": "tone_add_3",
+      "to_port": 1
+    },
+    {
+      "from": "knot_halo",
+      "from_port": 0,
+      "to": "tone_mul_5",
+      "to_port": 0
+    },
+    {
+      "from": "tone_add_3",
+      "from_port": 0,
+      "to": "tone_add_4",
+      "to_port": 0
+    },
+    {
+      "from": "tone_mul_5",
+      "from_port": 0,
+      "to": "tone_add_4",
+      "to_port": 1
+    },
+    {
+      "from": "tone_add_4",
+      "from_port": 0,
+      "to": "tone_add_5",
+      "to_port": 0
+    },
+    {
+      "from": "tone_add_5",
+      "from_port": 0,
+      "to": "wood_tone",
+      "to_port": 0
+    },
+    {
+      "from": "wood_tone",
+      "from_port": 0,
+      "to": "albedo_col",
+      "to_port": 0
+    },
+    {
+      "from": "knot_rings",
+      "from_port": 0,
+      "to": "knot_col",
+      "to_port": 0
+    },
+    {
+      "from": "albedo_col",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 0
+    },
+    {
+      "from": "knot_col",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 1
+    },
+    {
+      "from": "knot_mask",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 2
+    },
+    {
+      "from": "bark_colour",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 3
+    },
+    {
+      "from": "bark_rim",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 4
+    },
+    {
+      "from": "check_colour",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 5
+    },
+    {
+      "from": "knot_checks",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 6
+    },
+    {
+      "from": "grain_mask",
+      "from_port": 0,
+      "to": "height_mul",
+      "to_port": 0
+    },
+    {
+      "from": "height_mul",
+      "from_port": 0,
+      "to": "height_add",
+      "to_port": 1
+    },
+    {
+      "from": "fibre",
+      "from_port": 0,
+      "to": "height_sub",
+      "to_port": 0
+    },
+    {
+      "from": "height_sub",
+      "from_port": 0,
+      "to": "height_mul_2",
+      "to_port": 0
+    },
+    {
+      "from": "height_add",
+      "from_port": 0,
+      "to": "height_add_2",
+      "to_port": 0
+    },
+    {
+      "from": "height_mul_2",
+      "from_port": 0,
+      "to": "height_add_2",
+      "to_port": 1
+    },
+    {
+      "from": "knot_mask",
+      "from_port": 0,
+      "to": "height_mul_3",
+      "to_port": 0
+    },
+    {
+      "from": "height_add_2",
+      "from_port": 0,
+      "to": "height_add_3",
+      "to_port": 0
+    },
+    {
+      "from": "height_mul_3",
+      "from_port": 0,
+      "to": "height_add_3",
+      "to_port": 1
+    },
+    {
+      "from": "knot_face_pow",
+      "from_port": 0,
+      "to": "height_mul_4",
+      "to_port": 0
+    },
+    {
+      "from": "knot_mask",
+      "from_port": 0,
+      "to": "height_mul_4",
+      "to_port": 1
+    },
+    {
+      "from": "height_mul_4",
+      "from_port": 0,
+      "to": "height_mul_5",
+      "to_port": 0
+    },
+    {
+      "from": "height_add_3",
+      "from_port": 0,
+      "to": "height_add_4",
+      "to_port": 0
+    },
+    {
+      "from": "height_mul_5",
+      "from_port": 0,
+      "to": "height_add_4",
+      "to_port": 1
+    },
+    {
+      "from": "bark_rim",
+      "from_port": 0,
+      "to": "height_mul_6",
+      "to_port": 0
+    },
+    {
+      "from": "height_add_4",
+      "from_port": 0,
+      "to": "height_sub_2",
+      "to_port": 0
+    },
+    {
+      "from": "height_mul_6",
+      "from_port": 0,
+      "to": "height_sub_2",
+      "to_port": 1
+    },
+    {
+      "from": "knot_checks",
+      "from_port": 0,
+      "to": "height_mul_7",
+      "to_port": 0
+    },
+    {
+      "from": "height_sub_2",
+      "from_port": 0,
+      "to": "height_sub_3",
+      "to_port": 0
+    },
+    {
+      "from": "height_mul_7",
+      "from_port": 0,
+      "to": "height_sub_3",
+      "to_port": 1
+    },
+    {
+      "from": "height_sub_3",
+      "from_port": 0,
+      "to": "surface_height",
+      "to_port": 0
+    },
+    {
+      "from": "grain_mask",
+      "from_port": 0,
+      "to": "rough_mul",
+      "to_port": 0
+    },
+    {
+      "from": "rough_mul",
+      "from_port": 0,
+      "to": "rough_sub",
+      "to_port": 1
+    },
+    {
+      "from": "fibre",
+      "from_port": 0,
+      "to": "rough_sub_2",
+      "to_port": 0
+    },
+    {
+      "from": "rough_sub_2",
+      "from_port": 0,
+      "to": "rough_mul_2",
+      "to_port": 0
+    },
+    {
+      "from": "rough_sub",
+      "from_port": 0,
+      "to": "rough_add",
+      "to_port": 0
+    },
+    {
+      "from": "rough_mul_2",
+      "from_port": 0,
+      "to": "rough_add",
+      "to_port": 1
+    },
+    {
+      "from": "knot_mask",
+      "from_port": 0,
+      "to": "rough_mul_3",
+      "to_port": 0
+    },
+    {
+      "from": "rough_add",
+      "from_port": 0,
+      "to": "rough_sub_3",
+      "to_port": 0
+    },
+    {
+      "from": "rough_mul_3",
+      "from_port": 0,
+      "to": "rough_sub_3",
+      "to_port": 1
+    },
+    {
+      "from": "knot_checks",
+      "from_port": 0,
+      "to": "rough_mul_4",
+      "to_port": 0
+    },
+    {
+      "from": "rough_sub_3",
+      "from_port": 0,
+      "to": "rough_add_2",
+      "to_port": 0
+    },
+    {
+      "from": "rough_mul_4",
+      "from_port": 0,
+      "to": "rough_add_2",
+      "to_port": 1
+    },
+    {
+      "from": "rough_add_2",
+      "from_port": 0,
+      "to": "planed_rough",
+      "to_port": 0
+    },
+    {
+      "from": "surface_height",
+      "from_port": 0,
+      "to": "normal_out",
+      "to_port": 0
+    },
+    {
+      "from": "surface_height",
+      "from_port": 0,
+      "to": "ao_out",
+      "to_port": 0
+    },
+    {
+      "from": "albedo_mix",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "planed_rough",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "normal_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    },
+    {
+      "from": "ao_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 5
+    },
+    {
+      "from": "surface_height",
+      "from_port": 0,
+      "to": "height_to_depth",
+      "to_port": 0
+    },
+    {
+      "from": "height_to_depth",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 6
+    }
+  ],
+  "label": "flat_sawn_knots",
+  "name": "flat_sawn_knots",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "nodes": [
+    {
+      "export_paths": {},
+      "name": "Material",
+      "node_position": {
+        "x": 12880.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "albedo_color": {
+          "a": 1.0,
+          "b": 1.0,
+          "g": 1.0,
+          "r": 1.0,
+          "type": "Color"
+        },
+        "ao": 1.0,
+        "depth_scale": 0.5,
+        "emission_energy": 1.0,
+        "flags_transparent": false,
+        "metallic": 0.0,
+        "normal": 1.0,
+        "roughness": 1.0,
+        "size": 10,
+        "sss": 0.0
+      },
+      "seed_int": 0,
+      "type": "material"
+    },
+    {
+      "name": "coord_u",
+      "node_position": {
+        "x": 0.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "repeat": 1.0,
+        "rotate": 0.0,
+        "mirror": false,
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.0,
+              "r": 0.0
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 1.0,
+              "r": 1.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "gradient"
+    },
+    {
+      "name": "coord_v",
+      "node_position": {
+        "x": 0.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "repeat": 1.0,
+        "rotate": 90.0,
+        "mirror": false,
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.0,
+              "r": 0.0
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 1.0,
+              "r": 1.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "gradient"
+    },
+    {
+      "name": "knot_wobble",
+      "node_position": {
+        "x": 0.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 9.0,
+        "scale_y": 9.0,
+        "folds": 0,
+        "iterations": 5.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 508843218,
+      "type": "fbm2"
+    },
+    {
+      "name": "knot1_sub",
+      "node_position": {
+        "x": 280.0,
+        "y": -720.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": -0.22999999999999998,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_fract",
+      "node_position": {
+        "x": 560.0,
+        "y": -810.0
+      },
+      "parameters": {
+        "op": 12,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_sub_2",
+      "node_position": {
+        "x": 840.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_sub_3",
+      "node_position": {
+        "x": 280.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": -0.22999999999999998,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_fract_2",
+      "node_position": {
+        "x": 560.0,
+        "y": -630.0
+      },
+      "parameters": {
+        "op": 12,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_sub_4",
+      "node_position": {
+        "x": 840.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul",
+      "node_position": {
+        "x": 1120.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.62,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_2",
+      "node_position": {
+        "x": 1400.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_3",
+      "node_position": {
+        "x": 1120.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_add",
+      "node_position": {
+        "x": 1680.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_pow",
+      "node_position": {
+        "x": 1960.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 6,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_4",
+      "node_position": {
+        "x": 2240.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 4.761904761904762,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_sub_5",
+      "node_position": {
+        "x": 2520.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_max",
+      "node_position": {
+        "x": 2800.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_5",
+      "node_position": {
+        "x": 3080.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_6",
+      "node_position": {
+        "x": 3360.0,
+        "y": -1170.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_7",
+      "node_position": {
+        "x": 3360.0,
+        "y": -990.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 2.6,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_sub_6",
+      "node_position": {
+        "x": 280.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_8",
+      "node_position": {
+        "x": 560.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.046,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_9",
+      "node_position": {
+        "x": 840.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_add_2",
+      "node_position": {
+        "x": 2240.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_10",
+      "node_position": {
+        "x": 2520.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 21.73913043478261,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_11",
+      "node_position": {
+        "x": 1400.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.9,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_add_3",
+      "node_position": {
+        "x": 1680.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_sub_7",
+      "node_position": {
+        "x": 280.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_12",
+      "node_position": {
+        "x": 560.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.046,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_13",
+      "node_position": {
+        "x": 840.0,
+        "y": -720.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_add_4",
+      "node_position": {
+        "x": 1960.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_abs",
+      "node_position": {
+        "x": 2240.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "op": 7,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_14",
+      "node_position": {
+        "x": 2520.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 434.7826086956522,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_sub_8",
+      "node_position": {
+        "x": 2800.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_max_2",
+      "node_position": {
+        "x": 3080.0,
+        "y": -630.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_sub_9",
+      "node_position": {
+        "x": 2800.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.35,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_15",
+      "node_position": {
+        "x": 3080.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 1.6666666666666667,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_smooth",
+      "node_position": {
+        "x": 3360.0,
+        "y": -810.0
+      },
+      "parameters": {
+        "op": 20,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_sub_10",
+      "node_position": {
+        "x": 3640.0,
+        "y": -720.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot1_mul_16",
+      "node_position": {
+        "x": 3920.0,
+        "y": -720.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_sub",
+      "node_position": {
+        "x": 280.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.21999999999999997,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_fract",
+      "node_position": {
+        "x": 560.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 12,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_sub_2",
+      "node_position": {
+        "x": 840.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_sub_3",
+      "node_position": {
+        "x": 280.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.18999999999999995,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_fract_2",
+      "node_position": {
+        "x": 560.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 12,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_sub_4",
+      "node_position": {
+        "x": 840.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul",
+      "node_position": {
+        "x": 1120.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.62,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_2",
+      "node_position": {
+        "x": 1400.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_3",
+      "node_position": {
+        "x": 1120.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_add",
+      "node_position": {
+        "x": 1680.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_pow",
+      "node_position": {
+        "x": 1960.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 6,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_4",
+      "node_position": {
+        "x": 2240.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 4.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_sub_5",
+      "node_position": {
+        "x": 2520.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_max",
+      "node_position": {
+        "x": 2800.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_5",
+      "node_position": {
+        "x": 3080.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_6",
+      "node_position": {
+        "x": 3360.0,
+        "y": -630.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_7",
+      "node_position": {
+        "x": 3360.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 3.2,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_sub_6",
+      "node_position": {
+        "x": 280.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_8",
+      "node_position": {
+        "x": 560.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.06,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_9",
+      "node_position": {
+        "x": 840.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_add_2",
+      "node_position": {
+        "x": 2240.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_10",
+      "node_position": {
+        "x": 2520.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 16.666666666666668,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_11",
+      "node_position": {
+        "x": 1400.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": -0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_add_3",
+      "node_position": {
+        "x": 1680.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_sub_7",
+      "node_position": {
+        "x": 280.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_12",
+      "node_position": {
+        "x": 560.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.06,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_13",
+      "node_position": {
+        "x": 840.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_add_4",
+      "node_position": {
+        "x": 1960.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_abs",
+      "node_position": {
+        "x": 2240.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 7,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_14",
+      "node_position": {
+        "x": 2520.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 333.3333333333333,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_sub_8",
+      "node_position": {
+        "x": 2800.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_max_2",
+      "node_position": {
+        "x": 3080.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_sub_9",
+      "node_position": {
+        "x": 2800.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.35,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_15",
+      "node_position": {
+        "x": 3080.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 1.6666666666666667,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_smooth",
+      "node_position": {
+        "x": 3360.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 20,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_sub_10",
+      "node_position": {
+        "x": 3640.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_mul_16",
+      "node_position": {
+        "x": 3920.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_add_5",
+      "node_position": {
+        "x": 3640.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot2_add_6",
+      "node_position": {
+        "x": 3640.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_sub",
+      "node_position": {
+        "x": 280.0,
+        "y": 720.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.050000000000000044,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_fract",
+      "node_position": {
+        "x": 560.0,
+        "y": 630.0
+      },
+      "parameters": {
+        "op": 12,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_sub_2",
+      "node_position": {
+        "x": 840.0,
+        "y": 900.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_sub_3",
+      "node_position": {
+        "x": 280.0,
+        "y": 900.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": -0.37,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_fract_2",
+      "node_position": {
+        "x": 560.0,
+        "y": 810.0
+      },
+      "parameters": {
+        "op": 12,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_sub_4",
+      "node_position": {
+        "x": 840.0,
+        "y": 1080.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_mul",
+      "node_position": {
+        "x": 1120.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.62,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_mul_2",
+      "node_position": {
+        "x": 1400.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_mul_3",
+      "node_position": {
+        "x": 1120.0,
+        "y": 630.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_add",
+      "node_position": {
+        "x": 1680.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_pow",
+      "node_position": {
+        "x": 1960.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "op": 6,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_mul_4",
+      "node_position": {
+        "x": 2240.0,
+        "y": 720.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 10.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_sub_5",
+      "node_position": {
+        "x": 2520.0,
+        "y": 720.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_max",
+      "node_position": {
+        "x": 2800.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_mul_5",
+      "node_position": {
+        "x": 3080.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_mul_6",
+      "node_position": {
+        "x": 3360.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_mul_7",
+      "node_position": {
+        "x": 3360.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.8,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_sub_6",
+      "node_position": {
+        "x": 280.0,
+        "y": 1080.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_mul_8",
+      "node_position": {
+        "x": 560.0,
+        "y": 990.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.016,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_mul_9",
+      "node_position": {
+        "x": 840.0,
+        "y": 720.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_add_2",
+      "node_position": {
+        "x": 2240.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_mul_10",
+      "node_position": {
+        "x": 2520.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 62.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_add_5",
+      "node_position": {
+        "x": 3920.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot3_add_6",
+      "node_position": {
+        "x": 3920.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_min",
+      "node_position": {
+        "x": 2800.0,
+        "y": 720.0
+      },
+      "parameters": {
+        "op": 13,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_min_2",
+      "node_position": {
+        "x": 3080.0,
+        "y": 630.0
+      },
+      "parameters": {
+        "op": 13,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_max",
+      "node_position": {
+        "x": 4200.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_checks",
+      "node_position": {
+        "x": 4480.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_sub",
+      "node_position": {
+        "x": 3360.0,
+        "y": 630.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.97,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_mul",
+      "node_position": {
+        "x": 3640.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 16.666666666666654,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_smooth",
+      "node_position": {
+        "x": 3920.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 20,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_sub_2",
+      "node_position": {
+        "x": 4200.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_mask",
+      "node_position": {
+        "x": 4480.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_sub_3",
+      "node_position": {
+        "x": 3360.0,
+        "y": 810.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.8,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_mul_2",
+      "node_position": {
+        "x": 3640.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 5.882352941176473,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_smooth_2",
+      "node_position": {
+        "x": 3920.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 20,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_sub_4",
+      "node_position": {
+        "x": 3360.0,
+        "y": 990.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 1.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_mul_3",
+      "node_position": {
+        "x": 3640.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 9.999999999999991,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_smooth_3",
+      "node_position": {
+        "x": 3920.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "op": 20,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_sub_5",
+      "node_position": {
+        "x": 4200.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_mul_4",
+      "node_position": {
+        "x": 4480.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "bark_rim",
+      "node_position": {
+        "x": 4760.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_sub_6",
+      "node_position": {
+        "x": 3360.0,
+        "y": 1170.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 1.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_mul_5",
+      "node_position": {
+        "x": 3640.0,
+        "y": 720.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.7692307692307694,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_smooth_4",
+      "node_position": {
+        "x": 3920.0,
+        "y": 720.0
+      },
+      "parameters": {
+        "op": 20,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_sub_7",
+      "node_position": {
+        "x": 4200.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_sub_8",
+      "node_position": {
+        "x": 4760.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knots_mul_6",
+      "node_position": {
+        "x": 5040.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_halo",
+      "node_position": {
+        "x": 5320.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "ring_wander",
+      "node_position": {
+        "x": 0.0,
+        "y": 900.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 2.0,
+        "scale_y": 2.0,
+        "folds": 0,
+        "iterations": 2.0,
+        "persistence": 0.4,
+        "offset": 0
+      },
+      "seed_int": 605843219,
+      "type": "fbm2"
+    },
+    {
+      "name": "arch_sub",
+      "node_position": {
+        "x": 4200.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_sub_2",
+      "node_position": {
+        "x": 280.0,
+        "y": -1440.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul",
+      "node_position": {
+        "x": 560.0,
+        "y": -1350.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.09,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_add",
+      "node_position": {
+        "x": 4480.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_sub_3",
+      "node_position": {
+        "x": 4760.0,
+        "y": -720.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_abs",
+      "node_position": {
+        "x": 5040.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 7,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_2",
+      "node_position": {
+        "x": 5320.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_add_2",
+      "node_position": {
+        "x": 5600.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.006,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_pow",
+      "node_position": {
+        "x": 5880.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 6,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_3",
+      "node_position": {
+        "x": 6160.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 36.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_4",
+      "node_position": {
+        "x": 280.0,
+        "y": -1620.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 5.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_add_3",
+      "node_position": {
+        "x": 6440.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_add_4",
+      "node_position": {
+        "x": 6720.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "ring_jitter",
+      "node_position": {
+        "x": 0.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 2.0,
+        "scale_y": 7.0,
+        "folds": 0,
+        "iterations": 4.0,
+        "persistence": 0.4,
+        "offset": 0
+      },
+      "seed_int": 702843220,
+      "type": "fbm2"
+    },
+    {
+      "name": "arch_sub_4",
+      "node_position": {
+        "x": 280.0,
+        "y": -1260.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_5",
+      "node_position": {
+        "x": 560.0,
+        "y": -1170.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 1.1,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_add_5",
+      "node_position": {
+        "x": 7000.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "ring_phase",
+      "node_position": {
+        "x": 7280.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_fract",
+      "node_position": {
+        "x": 7560.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 12,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_pow_2",
+      "node_position": {
+        "x": 7840.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 6,
+        "default_in1": 0,
+        "default_in2": 3.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_sub_5",
+      "node_position": {
+        "x": 7840.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.93,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_6",
+      "node_position": {
+        "x": 8120.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 14.285714285714295,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_smooth",
+      "node_position": {
+        "x": 8400.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 20,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_sub_6",
+      "node_position": {
+        "x": 8680.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_7",
+      "node_position": {
+        "x": 8960.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "latewood",
+      "node_position": {
+        "x": 9240.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_sub_7",
+      "node_position": {
+        "x": 280.0,
+        "y": -1080.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_abs_2",
+      "node_position": {
+        "x": 560.0,
+        "y": -1530.0
+      },
+      "parameters": {
+        "op": 7,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_sub_8",
+      "node_position": {
+        "x": 840.0,
+        "y": -900.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.36,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_8",
+      "node_position": {
+        "x": 1120.0,
+        "y": -630.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 9.090909090909092,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_smooth_2",
+      "node_position": {
+        "x": 1400.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "op": 20,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "edge_grain_src",
+      "node_position": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 1.0,
+        "scale_y": 44.0,
+        "folds": 0,
+        "iterations": 3.0,
+        "persistence": 0.6,
+        "offset": 0
+      },
+      "seed_int": 799843221,
+      "type": "fbm2"
+    },
+    {
+      "name": "arch_sub_9",
+      "node_position": {
+        "x": 280.0,
+        "y": -900.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_9",
+      "node_position": {
+        "x": 560.0,
+        "y": -990.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.09,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_add_6",
+      "node_position": {
+        "x": 840.0,
+        "y": -1080.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "edge_grain_uv",
+      "node_position": {
+        "x": 1120.0,
+        "y": -450.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "combine"
+    },
+    {
+      "name": "edge_grain",
+      "node_position": {
+        "x": 1400.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "inputs": 0,
+        "sx": 1.0,
+        "sy": 1.0,
+        "rotate": 0.0,
+        "scale": 0.0,
+        "mode": 1,
+        "variations": false
+      },
+      "seed_int": 611843217,
+      "type": "custom_uv2"
+    },
+    {
+      "name": "arch_sub_10",
+      "node_position": {
+        "x": 1680.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.45,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_10",
+      "node_position": {
+        "x": 1960.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 4.347826086956521,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_smooth_3",
+      "node_position": {
+        "x": 2240.0,
+        "y": -720.0
+      },
+      "parameters": {
+        "op": 20,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_11",
+      "node_position": {
+        "x": 2520.0,
+        "y": -720.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.7,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_sub_11",
+      "node_position": {
+        "x": 1680.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_12",
+      "node_position": {
+        "x": 9520.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_mul_13",
+      "node_position": {
+        "x": 2800.0,
+        "y": -720.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "arch_add_7",
+      "node_position": {
+        "x": 9800.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "grain_mask",
+      "node_position": {
+        "x": 10080.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "fibre_src",
+      "node_position": {
+        "x": 0.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 5.0,
+        "scale_y": 170.0,
+        "folds": 0,
+        "iterations": 4.0,
+        "persistence": 0.6,
+        "offset": 0
+      },
+      "seed_int": 896843222,
+      "type": "fbm2"
+    },
+    {
+      "name": "fibre_uv",
+      "node_position": {
+        "x": 4760.0,
+        "y": -360.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "combine"
+    },
+    {
+      "name": "fibre",
+      "node_position": {
+        "x": 5040.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "inputs": 0,
+        "sx": 1.0,
+        "sy": 1.0,
+        "rotate": 0.0,
+        "scale": 0.0,
+        "mode": 1,
+        "variations": false
+      },
+      "seed_int": 611843217,
+      "type": "custom_uv2"
+    },
+    {
+      "name": "knot_face_mul",
+      "node_position": {
+        "x": 3360.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 6.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_face_sub",
+      "node_position": {
+        "x": 280.0,
+        "y": 1260.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_face_mul_2",
+      "node_position": {
+        "x": 560.0,
+        "y": 1170.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 1.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_face_add",
+      "node_position": {
+        "x": 3640.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_face_fract",
+      "node_position": {
+        "x": 3920.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 12,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_face_pow",
+      "node_position": {
+        "x": 4200.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 6,
+        "default_in1": 0,
+        "default_in2": 1.6,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_face_mul_3",
+      "node_position": {
+        "x": 4480.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_face_mul_4",
+      "node_position": {
+        "x": 5320.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.3,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_face_add_2",
+      "node_position": {
+        "x": 5600.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_face_mul_5",
+      "node_position": {
+        "x": 3360.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.2,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_face_add_3",
+      "node_position": {
+        "x": 5880.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "knot_rings",
+      "node_position": {
+        "x": 6160.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "ring_strength",
+      "node_position": {
+        "x": 0.0,
+        "y": 720.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 2.0,
+        "scale_y": 8.0,
+        "folds": 0,
+        "iterations": 3.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 993843223,
+      "type": "fbm2"
+    },
+    {
+      "name": "tone_mul",
+      "node_position": {
+        "x": 280.0,
+        "y": 1440.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_add",
+      "node_position": {
+        "x": 560.0,
+        "y": 1350.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0.45,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_mul_2",
+      "node_position": {
+        "x": 10360.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_sub",
+      "node_position": {
+        "x": 5320.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_mul_3",
+      "node_position": {
+        "x": 5600.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.85,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_add_2",
+      "node_position": {
+        "x": 10640.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "board_mottle",
+      "node_position": {
+        "x": 0.0,
+        "y": -720.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 2.0,
+        "scale_y": 4.0,
+        "folds": 0,
+        "iterations": 3.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 1090843224,
+      "type": "fbm2"
+    },
+    {
+      "name": "tone_sub_2",
+      "node_position": {
+        "x": 280.0,
+        "y": 1620.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_mul_4",
+      "node_position": {
+        "x": 560.0,
+        "y": 1530.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.3,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_add_3",
+      "node_position": {
+        "x": 10920.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_mul_5",
+      "node_position": {
+        "x": 5600.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.14,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_add_4",
+      "node_position": {
+        "x": 11200.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "tone_add_5",
+      "node_position": {
+        "x": 11480.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.06,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "wood_tone",
+      "node_position": {
+        "x": 11760.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "albedo_col",
+      "node_position": {
+        "x": 12040.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.6,
+              "g": 0.760784,
+              "pos": 0.0,
+              "r": 0.87451
+            },
+            {
+              "a": 1.0,
+              "b": 0.478431,
+              "g": 0.670588,
+              "pos": 0.25,
+              "r": 0.815686
+            },
+            {
+              "a": 1.0,
+              "b": 0.341176,
+              "g": 0.545098,
+              "pos": 0.5,
+              "r": 0.72549
+            },
+            {
+              "a": 1.0,
+              "b": 0.235294,
+              "g": 0.411765,
+              "pos": 0.75,
+              "r": 0.603922
+            },
+            {
+              "a": 1.0,
+              "b": 0.172549,
+              "g": 0.309804,
+              "pos": 1.0,
+              "r": 0.486275
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "knot_col",
+      "node_position": {
+        "x": 6440.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.290196,
+              "g": 0.454902,
+              "pos": 0.1,
+              "r": 0.658824
+            },
+            {
+              "a": 1.0,
+              "b": 0.215686,
+              "g": 0.360784,
+              "pos": 0.5,
+              "r": 0.560784
+            },
+            {
+              "a": 1.0,
+              "b": 0.141176,
+              "g": 0.239216,
+              "pos": 0.9,
+              "r": 0.392157
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "bark_colour",
+      "node_position": {
+        "x": 0.0,
+        "y": -900.0
+      },
+      "parameters": {
+        "color": {
+          "a": 1.0,
+          "b": 0.12549,
+          "g": 0.184314,
+          "r": 0.290196,
+          "type": "Color"
+        }
+      },
+      "seed_int": 0,
+      "type": "uniform"
+    },
+    {
+      "name": "check_colour",
+      "node_position": {
+        "x": 0.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "color": {
+          "a": 1.0,
+          "b": 0.058824,
+          "g": 0.078431,
+          "r": 0.121569,
+          "type": "Color"
+        }
+      },
+      "seed_int": 0,
+      "type": "uniform"
+    },
+    {
+      "name": "albedo_mix",
+      "node_position": {
+        "x": 12320.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "blend_type1": 0,
+        "blend_type2": 0,
+        "blend_type3": 0,
+        "amount1": 1.0,
+        "amount2": 0.8,
+        "amount3": 0.85
+      },
+      "seed_int": 0,
+      "type": "blend2",
+      "generic_size": 3
+    },
+    {
+      "name": "height_mul",
+      "node_position": {
+        "x": 10360.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.05,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_add",
+      "node_position": {
+        "x": 10640.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0.75,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_sub",
+      "node_position": {
+        "x": 5320.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_mul_2",
+      "node_position": {
+        "x": 5600.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.09,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_add_2",
+      "node_position": {
+        "x": 10920.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_mul_3",
+      "node_position": {
+        "x": 4760.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.05,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_add_3",
+      "node_position": {
+        "x": 11200.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_mul_4",
+      "node_position": {
+        "x": 4760.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_mul_5",
+      "node_position": {
+        "x": 5040.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.03,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_add_4",
+      "node_position": {
+        "x": 11480.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_mul_6",
+      "node_position": {
+        "x": 5040.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.07,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_sub_2",
+      "node_position": {
+        "x": 11760.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_mul_7",
+      "node_position": {
+        "x": 4760.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "height_sub_3",
+      "node_position": {
+        "x": 12040.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "surface_height",
+      "node_position": {
+        "x": 12320.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "rough_mul",
+      "node_position": {
+        "x": 10360.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.1,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "rough_sub",
+      "node_position": {
+        "x": 10640.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0.64,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "rough_sub_2",
+      "node_position": {
+        "x": 5320.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0.5,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "rough_mul_2",
+      "node_position": {
+        "x": 5600.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.12,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "rough_add",
+      "node_position": {
+        "x": 10920.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "rough_mul_3",
+      "node_position": {
+        "x": 4760.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.12,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "rough_sub_3",
+      "node_position": {
+        "x": 11200.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "rough_mul_4",
+      "node_position": {
+        "x": 4760.0,
+        "y": 720.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.3,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "rough_add_2",
+      "node_position": {
+        "x": 11480.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "planed_rough",
+      "node_position": {
+        "x": 11760.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "normal_out",
+      "node_position": {
+        "x": 12600.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "param2": 0,
+        "size": 10,
+        "strength": 0.1,
+        "buffer": 1
+      },
+      "seed_int": 0,
+      "type": "normal_map2"
+    },
+    {
+      "name": "ao_out",
+      "node_position": {
+        "x": 12600.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "param0": 10,
+        "param2": 0.5,
+        "param1": 16.0,
+        "param3": 1.0
+      },
+      "seed_int": 0,
+      "type": "occlusion2"
+    },
+    {
+      "name": "height_to_depth",
+      "node_position": {
+        "x": 12600.0,
+        "y": 0.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    }
+  ],
+  "parameters": {},
+  "type": "graph"
+}

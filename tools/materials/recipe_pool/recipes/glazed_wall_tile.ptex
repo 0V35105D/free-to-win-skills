@@ -1,0 +1,1166 @@
+{
+  "connections": [
+    {
+      "from": "tiles",
+      "from_port": 1,
+      "to": "tile_id",
+      "to_port": 0
+    },
+    {
+      "from": "tiles",
+      "from_port": 1,
+      "to": "tile_uv",
+      "to_port": 0
+    },
+    {
+      "from": "tile_uv",
+      "from_port": 0,
+      "to": "tile_xy",
+      "to_port": 0
+    },
+    {
+      "from": "tiles",
+      "from_port": 1,
+      "to": "tile_tilt",
+      "to_port": 0
+    },
+    {
+      "from": "tile_xy",
+      "from_port": 0,
+      "to": "x_double",
+      "to_port": 0
+    },
+    {
+      "from": "x_double",
+      "from_port": 0,
+      "to": "x_centred",
+      "to_port": 0
+    },
+    {
+      "from": "x_centred",
+      "from_port": 0,
+      "to": "x_fold",
+      "to_port": 0
+    },
+    {
+      "from": "x_fold",
+      "from_port": 0,
+      "to": "x_power",
+      "to_port": 0
+    },
+    {
+      "from": "x_power",
+      "from_port": 0,
+      "to": "x_dome",
+      "to_port": 1
+    },
+    {
+      "from": "tile_xy",
+      "from_port": 1,
+      "to": "y_double",
+      "to_port": 0
+    },
+    {
+      "from": "y_double",
+      "from_port": 0,
+      "to": "y_centred",
+      "to_port": 0
+    },
+    {
+      "from": "y_centred",
+      "from_port": 0,
+      "to": "y_fold",
+      "to_port": 0
+    },
+    {
+      "from": "y_fold",
+      "from_port": 0,
+      "to": "y_power",
+      "to_port": 0
+    },
+    {
+      "from": "y_power",
+      "from_port": 0,
+      "to": "y_dome",
+      "to_port": 1
+    },
+    {
+      "from": "x_dome",
+      "from_port": 0,
+      "to": "pillow",
+      "to_port": 0
+    },
+    {
+      "from": "y_dome",
+      "from_port": 0,
+      "to": "pillow",
+      "to_port": 1
+    },
+    {
+      "from": "glaze_cloud",
+      "from_port": 0,
+      "to": "glaze_cloud_tile",
+      "to_port": 0
+    },
+    {
+      "from": "tile_uv",
+      "from_port": 0,
+      "to": "glaze_cloud_tile",
+      "to_port": 1
+    },
+    {
+      "from": "tiles",
+      "from_port": 0,
+      "to": "tile_mask",
+      "to_port": 0
+    },
+    {
+      "from": "tiles",
+      "from_port": 0,
+      "to": "edge_round",
+      "to_port": 0
+    },
+    {
+      "from": "pillow",
+      "from_port": 0,
+      "to": "face_shape",
+      "to_port": 0
+    },
+    {
+      "from": "tile_tilt",
+      "from_port": 0,
+      "to": "face_shape",
+      "to_port": 1
+    },
+    {
+      "from": "glaze_ripple",
+      "from_port": 0,
+      "to": "face_shape",
+      "to_port": 3
+    },
+    {
+      "from": "face_shape",
+      "from_port": 0,
+      "to": "face_height",
+      "to_port": 0
+    },
+    {
+      "from": "face_height",
+      "from_port": 0,
+      "to": "face_rounded",
+      "to_port": 0
+    },
+    {
+      "from": "edge_round",
+      "from_port": 0,
+      "to": "face_rounded",
+      "to_port": 1
+    },
+    {
+      "from": "grout_sand",
+      "from_port": 0,
+      "to": "grout_height",
+      "to_port": 0
+    },
+    {
+      "from": "grout_height",
+      "from_port": 0,
+      "to": "height_mix",
+      "to_port": 0
+    },
+    {
+      "from": "face_rounded",
+      "from_port": 0,
+      "to": "height_mix",
+      "to_port": 1
+    },
+    {
+      "from": "tile_mask",
+      "from_port": 0,
+      "to": "height_mix",
+      "to_port": 2
+    },
+    {
+      "from": "tile_id",
+      "from_port": 0,
+      "to": "tile_col",
+      "to_port": 0
+    },
+    {
+      "from": "glaze_cloud_tile",
+      "from_port": 0,
+      "to": "glaze_tone",
+      "to_port": 0
+    },
+    {
+      "from": "pillow",
+      "from_port": 0,
+      "to": "thin_edge",
+      "to_port": 0
+    },
+    {
+      "from": "tile_col",
+      "from_port": 0,
+      "to": "glaze_face",
+      "to_port": 0
+    },
+    {
+      "from": "glaze_tone",
+      "from_port": 0,
+      "to": "glaze_face",
+      "to_port": 1
+    },
+    {
+      "from": "thin_col",
+      "from_port": 0,
+      "to": "glaze_face",
+      "to_port": 3
+    },
+    {
+      "from": "thin_edge",
+      "from_port": 0,
+      "to": "glaze_face",
+      "to_port": 4
+    },
+    {
+      "from": "grout_sand",
+      "from_port": 0,
+      "to": "grout_col",
+      "to_port": 0
+    },
+    {
+      "from": "grout_col",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 0
+    },
+    {
+      "from": "glaze_face",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 1
+    },
+    {
+      "from": "tile_mask",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 2
+    },
+    {
+      "from": "glaze_cloud_tile",
+      "from_port": 0,
+      "to": "glaze_rough",
+      "to_port": 0
+    },
+    {
+      "from": "grout_sand",
+      "from_port": 0,
+      "to": "grout_rough",
+      "to_port": 0
+    },
+    {
+      "from": "grout_rough",
+      "from_port": 0,
+      "to": "rough_mix",
+      "to_port": 0
+    },
+    {
+      "from": "glaze_rough",
+      "from_port": 0,
+      "to": "rough_mix",
+      "to_port": 1
+    },
+    {
+      "from": "tile_mask",
+      "from_port": 0,
+      "to": "rough_mix",
+      "to_port": 2
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "normal_out",
+      "to_port": 0
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "ao_out",
+      "to_port": 0
+    },
+    {
+      "from": "albedo_mix",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "rough_mix",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "normal_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    },
+    {
+      "from": "ao_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 5
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "height_to_depth",
+      "to_port": 0
+    },
+    {
+      "from": "height_to_depth",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 6
+    },
+    {
+      "from": "metal_zero",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 1
+    }
+  ],
+  "label": "material",
+  "name": "material",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "nodes": [
+    {
+      "export_paths": {},
+      "name": "Material",
+      "node_position": {
+        "x": 3920.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "albedo_color": {
+          "a": 1.0,
+          "b": 1.0,
+          "g": 1.0,
+          "r": 1.0,
+          "type": "Color"
+        },
+        "ao": 1.0,
+        "depth_scale": 0.5,
+        "emission_energy": 1.0,
+        "flags_transparent": false,
+        "metallic": 1.0,
+        "normal": 1.0,
+        "roughness": 1.0,
+        "size": 10,
+        "sss": 0.0
+      },
+      "seed_int": 0,
+      "type": "material"
+    },
+    {
+      "name": "tiles",
+      "node_position": {
+        "x": 0.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "pattern": 0,
+        "repeat": 1.0,
+        "rows": 5.0,
+        "columns": 5.0,
+        "row_offset": 0.0,
+        "mortar": 0.022,
+        "bevel": 0.035,
+        "round": 0.06,
+        "corner": 0.1
+      },
+      "seed_int": 0,
+      "type": "bricks3"
+    },
+    {
+      "name": "tile_id",
+      "node_position": {
+        "x": 280.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "edgecolor": 1.0
+      },
+      "seed_int": 1804289383,
+      "type": "fill_to_random_grey2"
+    },
+    {
+      "name": "tile_uv",
+      "node_position": {
+        "x": 280.0,
+        "y": 630.0
+      },
+      "parameters": {
+        "mode": 0
+      },
+      "seed_int": 846930886,
+      "type": "fill_to_uv2"
+    },
+    {
+      "name": "tile_xy",
+      "node_position": {
+        "x": 560.0,
+        "y": 180.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "decompose"
+    },
+    {
+      "name": "tile_tilt",
+      "node_position": {
+        "x": 280.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "grad": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1,
+              "b": 0,
+              "g": 0,
+              "pos": 0,
+              "r": 0
+            },
+            {
+              "a": 1,
+              "b": 1,
+              "g": 1,
+              "pos": 1,
+              "r": 1
+            }
+          ],
+          "type": "Gradient"
+        },
+        "mode": 0,
+        "layers": 1.0,
+        "rotate": 0.0,
+        "r_rotate": 180.0,
+        "r_offset": 0.0
+      },
+      "seed_int": 1714636915,
+      "type": "fill_to_gradient2"
+    },
+    {
+      "name": "x_double",
+      "node_position": {
+        "x": 840.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 2.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "x_centred",
+      "node_position": {
+        "x": 1120.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 1.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "x_fold",
+      "node_position": {
+        "x": 1400.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 7,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "x_power",
+      "node_position": {
+        "x": 1680.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 6,
+        "default_in1": 0,
+        "default_in2": 5.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "x_dome",
+      "node_position": {
+        "x": 1960.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": true
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "y_double",
+      "node_position": {
+        "x": 840.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 2.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "y_centred",
+      "node_position": {
+        "x": 1120.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 0,
+        "default_in2": 1.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "y_fold",
+      "node_position": {
+        "x": 1400.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 7,
+        "default_in1": 0,
+        "default_in2": 0.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "y_power",
+      "node_position": {
+        "x": 1680.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 6,
+        "default_in1": 0,
+        "default_in2": 5.0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "y_dome",
+      "node_position": {
+        "x": 1960.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 1,
+        "default_in1": 1.0,
+        "default_in2": 0,
+        "clamp": true
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "pillow",
+      "node_position": {
+        "x": 2240.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "glaze_ripple",
+      "node_position": {
+        "x": 0.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 9.0,
+        "scale_y": 9.0,
+        "folds": 0.0,
+        "iterations": 2.0,
+        "persistence": 0.3,
+        "offset": 0
+      },
+      "seed_int": 1359140915,
+      "type": "fbm2"
+    },
+    {
+      "name": "glaze_cloud",
+      "node_position": {
+        "x": 0.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 2.0,
+        "scale_y": 2.0,
+        "folds": 0.0,
+        "iterations": 2.0,
+        "persistence": 0.35,
+        "offset": 0
+      },
+      "seed_int": 2446453647,
+      "type": "fbm2"
+    },
+    {
+      "name": "grout_sand",
+      "node_position": {
+        "x": 0.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 32.0,
+        "scale_y": 32.0,
+        "folds": 0.0,
+        "iterations": 6.0,
+        "persistence": 0.9,
+        "offset": 0
+      },
+      "seed_int": 2990110013,
+      "type": "fbm2"
+    },
+    {
+      "name": "glaze_cloud_tile",
+      "node_position": {
+        "x": 560.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "inputs": 0.0,
+        "sx": 1.0,
+        "sy": 1.0,
+        "rotate": 180.0,
+        "scale": 0.25,
+        "mode": 2,
+        "variations": true
+      },
+      "seed_int": 0,
+      "type": "custom_uv2",
+      "generic_size": 1
+    },
+    {
+      "name": "tile_mask",
+      "node_position": {
+        "x": 280.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "value": 0.35,
+        "width": 0.3,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "edge_round",
+      "node_position": {
+        "x": 280.0,
+        "y": -630.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.45098,
+              "g": 0.45098,
+              "pos": 0.0,
+              "r": 0.45098
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 1.0,
+              "r": 1.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "face_shape",
+      "node_position": {
+        "x": 2520.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "blend_type1": 0,
+        "blend_type2": 0,
+        "amount1": 0.22,
+        "amount2": 0.1
+      },
+      "seed_int": 0,
+      "type": "blend2",
+      "generic_size": 2
+    },
+    {
+      "name": "face_height",
+      "node_position": {
+        "x": 2800.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.619608,
+              "g": 0.619608,
+              "pos": 0.0,
+              "r": 0.619608
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 1.0,
+              "r": 1.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "face_rounded",
+      "node_position": {
+        "x": 3080.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "grout_height",
+      "node_position": {
+        "x": 280.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.180392,
+              "g": 0.180392,
+              "pos": 0.0,
+              "r": 0.180392
+            },
+            {
+              "a": 1.0,
+              "b": 0.341176,
+              "g": 0.341176,
+              "pos": 1.0,
+              "r": 0.341176
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "height_mix",
+      "node_position": {
+        "x": 3360.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "blend_type1": 0,
+        "amount1": 1.0
+      },
+      "seed_int": 0,
+      "type": "blend2",
+      "generic_size": 1
+    },
+    {
+      "name": "tile_col",
+      "node_position": {
+        "x": 560.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.501961,
+              "g": 0.541176,
+              "pos": 0.0,
+              "r": 0.309804
+            },
+            {
+              "a": 1.0,
+              "b": 0.545098,
+              "g": 0.592157,
+              "pos": 0.35,
+              "r": 0.356863
+            },
+            {
+              "a": 1.0,
+              "b": 0.588235,
+              "g": 0.635294,
+              "pos": 0.7,
+              "r": 0.407843
+            },
+            {
+              "a": 1.0,
+              "b": 0.627451,
+              "g": 0.678431,
+              "pos": 1.0,
+              "r": 0.470588
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "glaze_tone",
+      "node_position": {
+        "x": 840.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.839216,
+              "g": 0.854902,
+              "pos": 0.25,
+              "r": 0.811765
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.7,
+              "r": 1.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "thin_edge",
+      "node_position": {
+        "x": 2520.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.0,
+              "r": 1.0
+            },
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.6,
+              "r": 0.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "thin_col",
+      "node_position": {
+        "x": 0.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "color": {
+          "a": 1.0,
+          "b": 0.74902,
+          "g": 0.796078,
+          "r": 0.662745,
+          "type": "Color"
+        }
+      },
+      "seed_int": 0,
+      "type": "uniform"
+    },
+    {
+      "name": "glaze_face",
+      "node_position": {
+        "x": 2800.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "blend_type1": 2,
+        "blend_type2": 0,
+        "amount1": 0.5,
+        "amount2": 0.5
+      },
+      "seed_int": 0,
+      "type": "blend2",
+      "generic_size": 2
+    },
+    {
+      "name": "grout_col",
+      "node_position": {
+        "x": 280.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.619608,
+              "g": 0.654902,
+              "pos": 0.3,
+              "r": 0.666667
+            },
+            {
+              "a": 1.0,
+              "b": 0.764706,
+              "g": 0.8,
+              "pos": 0.7,
+              "r": 0.811765
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "albedo_mix",
+      "node_position": {
+        "x": 3080.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "blend_type1": 0,
+        "amount1": 1.0
+      },
+      "seed_int": 0,
+      "type": "blend2",
+      "generic_size": 1
+    },
+    {
+      "name": "glaze_rough",
+      "node_position": {
+        "x": 840.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.121569,
+              "g": 0.121569,
+              "pos": 0.25,
+              "r": 0.121569
+            },
+            {
+              "a": 1.0,
+              "b": 0.2,
+              "g": 0.2,
+              "pos": 0.75,
+              "r": 0.2
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "grout_rough",
+      "node_position": {
+        "x": 280.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.760784,
+              "g": 0.760784,
+              "pos": 0.0,
+              "r": 0.760784
+            },
+            {
+              "a": 1.0,
+              "b": 0.858824,
+              "g": 0.858824,
+              "pos": 1.0,
+              "r": 0.858824
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "rough_mix",
+      "node_position": {
+        "x": 1120.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "blend_type1": 0,
+        "amount1": 1.0
+      },
+      "seed_int": 0,
+      "type": "blend2",
+      "generic_size": 1
+    },
+    {
+      "name": "metal_zero",
+      "node_position": {
+        "x": 0.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "color": 0.0
+      },
+      "seed_int": 0,
+      "type": "uniform_greyscale"
+    },
+    {
+      "name": "normal_out",
+      "node_position": {
+        "x": 3640.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "param2": 0,
+        "size": 10,
+        "strength": 1.0,
+        "buffer": 1
+      },
+      "seed_int": 0,
+      "type": "normal_map2"
+    },
+    {
+      "name": "ao_out",
+      "node_position": {
+        "x": 3640.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "param0": 10,
+        "param2": 1.3,
+        "param1": 14.0,
+        "param3": 1.0
+      },
+      "seed_int": 0,
+      "type": "occlusion2"
+    },
+    {
+      "name": "height_to_depth",
+      "node_position": {
+        "x": 3640.0,
+        "y": 0.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    }
+  ],
+  "parameters": {},
+  "type": "graph"
+}

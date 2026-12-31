@@ -1,0 +1,35 @@
+{
+  "schema": "ftw.art3d.budgets.v1",
+  "note": "Per asset. Above target is a note, above max is NO_SHIP. Triangles count LOD0 plus non-LOD meshes; collision-only proxies are totalled separately.",
+  "max_bone_influences": 4,
+  "profiles": {
+    "prop": {
+      "triangles": {"target": 15000, "max": 50000},
+      "texture_px": {"target": 2048, "max": 4096},
+      "material_slots": {"target": 2, "max": 4},
+      "texel_px_per_m": {"min": 512, "max": 4096},
+      "lod_ratios": [1.0, 0.5, 0.25, 0.1]
+    },
+    "character": {
+      "triangles": {"target": 40000, "max": 100000},
+      "texture_px": {"target": 2048, "max": 4096},
+      "material_slots": {"target": 4, "max": 8},
+      "texel_px_per_m": {"min": 512, "max": 2048},
+      "lod_ratios": [1.0, 0.5, 0.25, 0.1]
+    },
+    "env": {
+      "triangles": {"target": 5000, "max": 20000},
+      "texture_px": {"target": 2048, "max": 4096},
+      "material_slots": {"target": 3, "max": 6},
+      "texel_px_per_m": {"min": 256, "max": 1024},
+      "lod_ratios": [1.0, 0.45, 0.2, 0.08]
+    },
+    "vehicle": {
+      "triangles": {"target": 80000, "max": 200000},
+      "texture_px": {"target": 4096, "max": 4096},
+      "material_slots": {"target": 6, "max": 12},
+      "texel_px_per_m": {"min": 256, "max": 1024},
+      "lod_ratios": [1.0, 0.55, 0.3, 0.12]
+    }
+  }
+}

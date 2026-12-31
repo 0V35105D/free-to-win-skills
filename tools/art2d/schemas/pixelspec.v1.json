@@ -1,0 +1,524 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pixelspec.v1",
+  "title": "Pixel art as text: palette characters, layers, limbs, frames and clips.",
+  "type": "object",
+  "required": [
+    "schema",
+    "name",
+    "canvas",
+    "palette"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "art2d.pixelspec.v1"
+    },
+    "name": {
+      "$ref": "#/$defs/name"
+    },
+    "canvas": {
+      "$ref": "#/$defs/size"
+    },
+    "anchor": {
+      "$ref": "#/$defs/point"
+    },
+    "palette": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/hex"
+      }
+    },
+    "variants": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "$ref": "#/$defs/hex"
+        }
+      }
+    },
+    "outline": {
+      "type": "object",
+      "required": [
+        "fill"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "fill": {
+          "$ref": "#/$defs/char"
+        },
+        "map": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/char"
+          }
+        }
+      }
+    },
+    "poses": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      }
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "$ref": "#/$defs/name"
+          },
+          "z": {
+            "type": "integer"
+          },
+          "origin": {
+            "$ref": "#/$defs/pixel"
+          },
+          "rows": {
+            "$ref": "#/$defs/grid"
+          },
+          "shapes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/shape"
+            },
+            "minItems": 1
+          },
+          "mirror": {
+            "type": "boolean"
+          },
+          "hidden": {
+            "type": "boolean"
+          },
+          "still": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "limbs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "root",
+          "lengths",
+          "fill"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "$ref": "#/$defs/name"
+          },
+          "z": {
+            "type": "integer"
+          },
+          "root": {
+            "$ref": "#/$defs/point"
+          },
+          "lengths": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "fill": {
+            "$ref": "#/$defs/char"
+          },
+          "width": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "kind": {
+            "enum": [
+              "leg",
+              "arm"
+            ]
+          },
+          "bend": {
+            "enum": [
+              -1,
+              1
+            ]
+          },
+          "phase": {
+            "type": "number"
+          },
+          "angles": {
+            "$ref": "#/$defs/point"
+          }
+        }
+      }
+    },
+    "frames": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "$ref": "#/$defs/name"
+          },
+          "dx": {
+            "type": "integer"
+          },
+          "dy": {
+            "type": "integer"
+          },
+          "flipX": {
+            "type": "boolean"
+          },
+          "layers": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": [],
+              "additionalProperties": false,
+              "properties": {
+                "rows": {
+                  "$ref": "#/$defs/grid"
+                },
+                "shapes": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/shape"
+                  },
+                  "minItems": 1
+                },
+                "dx": {
+                  "type": "integer"
+                },
+                "dy": {
+                  "type": "integer"
+                },
+                "mirror": {
+                  "type": "boolean"
+                },
+                "hidden": {
+                  "type": "boolean"
+                }
+              }
+            }
+          },
+          "limbs": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": [],
+              "additionalProperties": false,
+              "properties": {
+                "angles": {
+                  "$ref": "#/$defs/point"
+                },
+                "foot": {
+                  "$ref": "#/$defs/point"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "clips": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "durationMs"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "frames": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "durationMs": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "minItems": 1
+              }
+            ]
+          },
+          "loop": {
+            "enum": [
+              "once",
+              "cycle",
+              "pingpong"
+            ]
+          },
+          "events": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/event"
+            }
+          },
+          "gait": {
+            "type": "object",
+            "required": [
+              "frames",
+              "stride"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "frames": {
+                "type": "integer",
+                "minimum": 4,
+                "maximum": 64
+              },
+              "stride": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "lift": {
+                "type": "number",
+                "minimum": 0
+              },
+              "bob": {
+                "type": "number",
+                "minimum": 0
+              },
+              "swing": {
+                "type": "number",
+                "minimum": 0
+              }
+            }
+          },
+          "fx": {
+            "type": "object",
+            "required": [
+              "kind",
+              "frames",
+              "radius",
+              "ramp"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "enum": [
+                  "burst",
+                  "ring",
+                  "slash"
+                ]
+              },
+              "frames": {
+                "type": "integer",
+                "minimum": 2,
+                "maximum": 64
+              },
+              "radius": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "center": {
+                "$ref": "#/$defs/point"
+              },
+              "ramp": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/char"
+                },
+                "minItems": 1
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "seed": {
+                "type": "integer"
+              },
+              "angle": {
+                "type": "number"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "name": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+    },
+    "hex": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "size": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "point": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "pixel": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "event": {
+      "type": "object",
+      "required": [
+        "frame",
+        "name"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "char": {
+      "type": "string",
+      "pattern": "^[^. ]$"
+    },
+    "grid": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      ]
+    },
+    "shape": {
+      "anyOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "box",
+            "fill"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "rect",
+                "ellipse"
+              ]
+            },
+            "box": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            },
+            "fill": {
+              "$ref": "#/$defs/char"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "points",
+            "fill"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "polygon"
+            },
+            "points": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/point"
+              },
+              "minItems": 3
+            },
+            "fill": {
+              "$ref": "#/$defs/char"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "points",
+            "fill"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "line"
+            },
+            "points": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/point"
+              },
+              "minItems": 2
+            },
+            "fill": {
+              "$ref": "#/$defs/char"
+            },
+            "width": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        }
+      ]
+    }
+  }
+}

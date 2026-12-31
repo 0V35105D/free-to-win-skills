@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "edit_locality.v1",
+  "title": "Proof that an edit changed only the pixels it was allowed to change (RGBA).",
+  "type": "object",
+  "required": [
+    "schema",
+    "before",
+    "after",
+    "size",
+    "exact",
+    "edit",
+    "protect",
+    "changedPx",
+    "checks"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "art2d.edit_locality.v1"
+    },
+    "before": {
+      "$ref": "#/$defs/sha256"
+    },
+    "after": {
+      "$ref": "#/$defs/sha256"
+    },
+    "size": {
+      "$ref": "#/$defs/size"
+    },
+    "exact": {
+      "type": "boolean"
+    },
+    "edit": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/box"
+      }
+    },
+    "protect": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/box"
+      }
+    },
+    "changedPx": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/check"
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "size": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "check": {
+      "type": "object",
+      "required": [
+        "id",
+        "status",
+        "value",
+        "threshold"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "pass",
+            "fail"
+          ]
+        },
+        "value": {},
+        "threshold": {}
+      }
+    },
+    "box": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 4,
+      "maxItems": 4
+    }
+  }
+}

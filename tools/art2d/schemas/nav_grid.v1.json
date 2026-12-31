@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "nav_grid.v1",
+  "title": "Navigation grid: node (col, row) sits at ((col + 0.5) * cell, (row + 0.5) * cell). moves holds '#' for a blocked node, else a hex digit of open moves (E=1, S=2, W=4, N=8).",
+  "type": "object",
+  "required": [
+    "schema",
+    "map",
+    "mapSha256",
+    "world",
+    "actor",
+    "cell",
+    "cols",
+    "rows",
+    "moves",
+    "reachable",
+    "blockedRects",
+    "targets"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "art2d.nav_grid.v1"
+    },
+    "map": {
+      "$ref": "#/$defs/name"
+    },
+    "mapSha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "world": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "actor": {
+      "type": "object",
+      "required": [
+        "radius",
+        "ySquash"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "radius": {
+          "type": "number",
+          "minimum": 0
+        },
+        "ySquash": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "cell": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "cols": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "rows": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "moves": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9a-f#]+$"
+      },
+      "minItems": 1
+    },
+    "reachable": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[01]+$"
+      },
+      "minItems": 1
+    },
+    "blockedRects": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "minItems": 4,
+        "maxItems": 4
+      }
+    },
+    "targets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "id",
+          "reachable",
+          "steps",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "kind": {
+            "enum": [
+              "spawn",
+              "target",
+              "portal"
+            ]
+          },
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reachable": {
+            "type": "boolean"
+          },
+          "steps": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+    }
+  }
+}

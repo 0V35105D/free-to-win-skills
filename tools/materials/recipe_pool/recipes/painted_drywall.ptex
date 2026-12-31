@@ -1,0 +1,644 @@
+{
+  "connections": [
+    {
+      "from": "orange_peel",
+      "from_port": 0,
+      "to": "height_mix",
+      "to_port": 0
+    },
+    {
+      "from": "broad_var",
+      "from_port": 0,
+      "to": "height_mix",
+      "to_port": 1
+    },
+    {
+      "from": "broad_var",
+      "from_port": 0,
+      "to": "albedo_col",
+      "to_port": 0
+    },
+    {
+      "from": "albedo_col",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "rough_col",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "normal_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    },
+    {
+      "from": "ao_flat",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 5
+    },
+    {
+      "from": "height_to_depth",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 6
+    },
+    {
+      "from": "metal_zero",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 1
+    },
+    {
+      "from": "nap_noise",
+      "from_port": 0,
+      "to": "nap_ridges",
+      "to_port": 0
+    },
+    {
+      "from": "nap_patches",
+      "from_port": 0,
+      "to": "nap_zone",
+      "to_port": 0
+    },
+    {
+      "from": "nap_ridges",
+      "from_port": 0,
+      "to": "nap_mask",
+      "to_port": 0
+    },
+    {
+      "from": "nap_zone",
+      "from_port": 0,
+      "to": "nap_mask",
+      "to_port": 1
+    },
+    {
+      "from": "nap_mask",
+      "from_port": 0,
+      "to": "nap_height",
+      "to_port": 0
+    },
+    {
+      "from": "nib_cells",
+      "from_port": 0,
+      "to": "nib_dots",
+      "to_port": 0
+    },
+    {
+      "from": "nib_cells",
+      "from_port": 2,
+      "to": "nib_pick",
+      "to_port": 0
+    },
+    {
+      "from": "nib_pick",
+      "from_port": 0,
+      "to": "nib_amount",
+      "to_port": 0
+    },
+    {
+      "from": "nib_dots",
+      "from_port": 0,
+      "to": "nibs",
+      "to_port": 0
+    },
+    {
+      "from": "nib_amount",
+      "from_port": 0,
+      "to": "nibs",
+      "to_port": 1
+    },
+    {
+      "from": "nap_height",
+      "from_port": 0,
+      "to": "relief",
+      "to_port": 0
+    },
+    {
+      "from": "nib_height",
+      "from_port": 0,
+      "to": "relief",
+      "to_port": 1
+    },
+    {
+      "from": "height_mix",
+      "from_port": 0,
+      "to": "base_height",
+      "to_port": 0
+    },
+    {
+      "from": "base_height",
+      "from_port": 0,
+      "to": "wall_height",
+      "to_port": 0
+    },
+    {
+      "from": "relief",
+      "from_port": 0,
+      "to": "wall_height",
+      "to_port": 1
+    },
+    {
+      "from": "nibs",
+      "from_port": 0,
+      "to": "nib_warp",
+      "to_port": 0
+    },
+    {
+      "from": "orange_peel",
+      "from_port": 0,
+      "to": "nib_warp",
+      "to_port": 1
+    },
+    {
+      "from": "nib_warp",
+      "from_port": 0,
+      "to": "nib_height",
+      "to_port": 0
+    },
+    {
+      "from": "wall_height",
+      "from_port": 0,
+      "to": "paint_soften",
+      "to_port": 0
+    },
+    {
+      "from": "paint_soften",
+      "from_port": 0,
+      "to": "rough_col",
+      "to_port": 0
+    },
+    {
+      "from": "paint_soften",
+      "from_port": 0,
+      "to": "normal_out",
+      "to_port": 0
+    },
+    {
+      "from": "paint_soften",
+      "from_port": 0,
+      "to": "height_to_depth",
+      "to_port": 0
+    }
+  ],
+  "label": "painted_drywall",
+  "name": "painted_drywall",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "nodes": [
+    {
+      "export_paths": {},
+      "name": "Material",
+      "node_position": {
+        "x": 2800.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "albedo_color": {
+          "a": 1.0,
+          "b": 1.0,
+          "g": 1.0,
+          "r": 1.0,
+          "type": "Color"
+        },
+        "ao": 1.0,
+        "depth_scale": 0.0,
+        "emission_energy": 1.0,
+        "flags_transparent": false,
+        "metallic": 1.0,
+        "normal": 0.55,
+        "roughness": 1.0,
+        "size": 10,
+        "sss": 0.0
+      },
+      "seed_int": 0,
+      "type": "material"
+    },
+    {
+      "name": "orange_peel",
+      "node_position": {
+        "x": 0.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "noise": 2,
+        "scale_x": 30.0,
+        "scale_y": 30.0,
+        "folds": 0,
+        "iterations": 3.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 0,
+      "type": "fbm2"
+    },
+    {
+      "name": "broad_var",
+      "node_position": {
+        "x": 0.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "scale_x": 3.0,
+        "scale_y": 3.0,
+        "iterations": 2.0,
+        "persistence": 0.45
+      },
+      "seed_int": 0,
+      "type": "perlin"
+    },
+    {
+      "name": "height_mix",
+      "node_position": {
+        "x": 280.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "blend_type": 0,
+        "amount": 0.2
+      },
+      "seed_int": 0,
+      "type": "blend"
+    },
+    {
+      "name": "albedo_col",
+      "node_position": {
+        "x": 280.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.592157,
+              "g": 0.615686,
+              "pos": 0.0,
+              "r": 0.643137
+            },
+            {
+              "a": 1.0,
+              "b": 0.615686,
+              "g": 0.639216,
+              "pos": 0.5,
+              "r": 0.666667
+            },
+            {
+              "a": 1.0,
+              "b": 0.635294,
+              "g": 0.658824,
+              "pos": 1.0,
+              "r": 0.686275
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "rough_col",
+      "node_position": {
+        "x": 2520.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.823529,
+              "g": 0.823529,
+              "pos": 0.0,
+              "r": 0.823529
+            },
+            {
+              "a": 1.0,
+              "b": 0.886275,
+              "g": 0.886275,
+              "pos": 1.0,
+              "r": 0.886275
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "metal_zero",
+      "node_position": {
+        "x": 0.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "color": 0.0
+      },
+      "seed_int": 0,
+      "type": "uniform_greyscale"
+    },
+    {
+      "name": "normal_out",
+      "node_position": {
+        "x": 2520.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "param2": 0,
+        "size": 10.0,
+        "strength": 0.3,
+        "buffer": 1
+      },
+      "seed_int": 0,
+      "type": "normal_map2"
+    },
+    {
+      "name": "ao_flat",
+      "node_position": {
+        "x": 0.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "color": 0.96
+      },
+      "seed_int": 0,
+      "type": "uniform_greyscale"
+    },
+    {
+      "name": "height_to_depth",
+      "node_position": {
+        "x": 2520.0,
+        "y": -180.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    },
+    {
+      "name": "nap_noise",
+      "node_position": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "noise": 2,
+        "scale_x": 20.0,
+        "scale_y": 20.0,
+        "folds": 1.0,
+        "iterations": 3.0,
+        "persistence": 0.6,
+        "offset": 0
+      },
+      "seed_int": 1804289383,
+      "type": "fbm2"
+    },
+    {
+      "name": "nap_ridges",
+      "node_position": {
+        "x": 280.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "value": 0.22,
+        "width": 0.44,
+        "invert": true
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "nap_patches",
+      "node_position": {
+        "x": 0.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "scale_x": 36.0,
+        "scale_y": 36.0,
+        "iterations": 3.0,
+        "persistence": 0.6
+      },
+      "seed_int": 846930886,
+      "type": "perlin"
+    },
+    {
+      "name": "nap_zone",
+      "node_position": {
+        "x": 280.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "value": 0.47,
+        "width": 0.55,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "nap_mask",
+      "node_position": {
+        "x": 560.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "nap_height",
+      "node_position": {
+        "x": 840.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.27,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "nib_cells",
+      "node_position": {
+        "x": 0.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "scale_x": 24.0,
+        "scale_y": 24.0,
+        "stretch_x": 1,
+        "stretch_y": 1,
+        "intensity": 1.0,
+        "randomness": 0.9
+      },
+      "seed_int": 1681692777,
+      "type": "voronoi2"
+    },
+    {
+      "name": "nib_pick",
+      "node_position": {
+        "x": 280.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "edgecolor": 0.0
+      },
+      "seed_int": 1957747793,
+      "type": "fill_to_random_grey2"
+    },
+    {
+      "name": "nib_dots",
+      "node_position": {
+        "x": 280.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "value": 0.08,
+        "width": 0.14,
+        "invert": true
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "nib_amount",
+      "node_position": {
+        "x": 560.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "value": 0.93,
+        "width": 0.1,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "nibs",
+      "node_position": {
+        "x": 840.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "nib_height",
+      "node_position": {
+        "x": 1400.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.35,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "relief",
+      "node_position": {
+        "x": 1680.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "base_height",
+      "node_position": {
+        "x": 560.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.6,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "wall_height",
+      "node_position": {
+        "x": 1960.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "nib_warp",
+      "node_position": {
+        "x": 1120.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "mode": 0,
+        "amount": 0.01,
+        "eps": 0.01
+      },
+      "seed_int": 0,
+      "type": "warp"
+    },
+    {
+      "name": "paint_soften",
+      "node_position": {
+        "x": 2240.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "param0": 10,
+        "param1": 1.4,
+        "param2": 0,
+        "param3": false
+      },
+      "seed_int": 0,
+      "type": "gaussian_blur"
+    }
+  ],
+  "parameters": {},
+  "type": "graph"
+}

@@ -1,0 +1,843 @@
+{
+  "connections": [
+    {
+      "from": "calcite_src",
+      "from_port": 0,
+      "to": "calcite_warp",
+      "to_port": 0
+    },
+    {
+      "from": "warp_macro",
+      "from_port": 0,
+      "to": "calcite_warp",
+      "to_port": 1
+    },
+    {
+      "from": "vein_primary_vor",
+      "from_port": 1,
+      "to": "vein_warp_1",
+      "to_port": 0
+    },
+    {
+      "from": "warp_macro",
+      "from_port": 0,
+      "to": "vein_warp_1",
+      "to_port": 1
+    },
+    {
+      "from": "vein_warp_1",
+      "from_port": 0,
+      "to": "vein_warp_2",
+      "to_port": 0
+    },
+    {
+      "from": "warp_kink",
+      "from_port": 0,
+      "to": "vein_warp_2",
+      "to_port": 1
+    },
+    {
+      "from": "vein_warp_2",
+      "from_port": 0,
+      "to": "vein_primary_mask",
+      "to_port": 0
+    },
+    {
+      "from": "vein_sec_src",
+      "from_port": 0,
+      "to": "vein_sec_warp",
+      "to_port": 0
+    },
+    {
+      "from": "warp_macro",
+      "from_port": 0,
+      "to": "vein_sec_warp",
+      "to_port": 1
+    },
+    {
+      "from": "vein_sec_warp",
+      "from_port": 0,
+      "to": "vein_sec_mask",
+      "to_port": 0
+    },
+    {
+      "from": "vein_sec_mask",
+      "from_port": 0,
+      "to": "vein_sec_attenuate",
+      "to_port": 0
+    },
+    {
+      "from": "vein_sec_attenuate",
+      "from_port": 0,
+      "to": "vein_combined",
+      "to_port": 1
+    },
+    {
+      "from": "calcite_warp",
+      "from_port": 0,
+      "to": "marble_body_col",
+      "to_port": 0
+    },
+    {
+      "from": "calcite_warp",
+      "from_port": 0,
+      "to": "vein_col",
+      "to_port": 0
+    },
+    {
+      "from": "marble_body_col",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 0
+    },
+    {
+      "from": "vein_col",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 1
+    },
+    {
+      "from": "vein_combined",
+      "from_port": 0,
+      "to": "albedo_mix",
+      "to_port": 2
+    },
+    {
+      "from": "vein_primary_mask",
+      "from_port": 0,
+      "to": "vein_recess",
+      "to_port": 0
+    },
+    {
+      "from": "micro_scratches",
+      "from_port": 0,
+      "to": "scratches_inv",
+      "to_port": 0
+    },
+    {
+      "from": "vein_recess",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 0
+    },
+    {
+      "from": "calcite_warp",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 1
+    },
+    {
+      "from": "scratches_inv",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 3
+    },
+    {
+      "from": "calcite_warp",
+      "from_port": 0,
+      "to": "polish_rough",
+      "to_port": 0
+    },
+    {
+      "from": "polish_rough",
+      "from_port": 0,
+      "to": "rough_mix",
+      "to_port": 0
+    },
+    {
+      "from": "vein_rough",
+      "from_port": 0,
+      "to": "rough_mix",
+      "to_port": 1
+    },
+    {
+      "from": "vein_combined",
+      "from_port": 0,
+      "to": "rough_mix",
+      "to_port": 2
+    },
+    {
+      "from": "micro_scratches",
+      "from_port": 0,
+      "to": "rough_mix",
+      "to_port": 3
+    },
+    {
+      "from": "height_final",
+      "from_port": 0,
+      "to": "normal_out",
+      "to_port": 0
+    },
+    {
+      "from": "height_final",
+      "from_port": 0,
+      "to": "ao_out",
+      "to_port": 0
+    },
+    {
+      "from": "albedo_mix",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "rough_mix",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "normal_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    },
+    {
+      "from": "ao_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 5
+    },
+    {
+      "from": "height_final",
+      "from_port": 0,
+      "to": "height_to_depth",
+      "to_port": 0
+    },
+    {
+      "from": "height_to_depth",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 6
+    },
+    {
+      "from": "vein_warp_2",
+      "from_port": 0,
+      "to": "vein_halo",
+      "to_port": 0
+    },
+    {
+      "from": "vein_halo",
+      "from_port": 0,
+      "to": "halo_soft",
+      "to_port": 0
+    },
+    {
+      "from": "vein_primary_mask",
+      "from_port": 0,
+      "to": "vein_plus",
+      "to_port": 0
+    },
+    {
+      "from": "halo_soft",
+      "from_port": 0,
+      "to": "vein_plus",
+      "to_port": 1
+    },
+    {
+      "from": "vein_strength",
+      "from_port": 0,
+      "to": "vein_zone",
+      "to_port": 0
+    },
+    {
+      "from": "vein_plus",
+      "from_port": 0,
+      "to": "vein_fade",
+      "to_port": 0
+    },
+    {
+      "from": "vein_zone",
+      "from_port": 0,
+      "to": "vein_fade",
+      "to_port": 1
+    },
+    {
+      "from": "vein_fade",
+      "from_port": 0,
+      "to": "vein_combined",
+      "to_port": 0
+    }
+  ],
+  "label": "material",
+  "name": "material",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "nodes": [
+    {
+      "export_paths": {},
+      "name": "Material",
+      "node_position": {
+        "x": 2520.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "albedo_color": {
+          "a": 1.0,
+          "b": 1.0,
+          "g": 1.0,
+          "r": 1.0,
+          "type": "Color"
+        },
+        "ao": 1.0,
+        "depth_scale": 0.04,
+        "emission_energy": 1.0,
+        "flags_transparent": false,
+        "metallic": 0.0,
+        "normal": 1.0,
+        "roughness": 1.0,
+        "size": 10,
+        "sss": 0.0
+      },
+      "seed_int": 0,
+      "type": "material"
+    },
+    {
+      "name": "warp_macro",
+      "node_position": {
+        "x": 0.0,
+        "y": 630.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 3.0,
+        "scale_y": 3.0,
+        "folds": 0.0,
+        "iterations": 3.0,
+        "persistence": 0.42,
+        "offset": 0.0
+      },
+      "seed_int": 1293847561,
+      "type": "fbm2"
+    },
+    {
+      "name": "warp_kink",
+      "node_position": {
+        "x": 0.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "noise": 2,
+        "scale_x": 8.0,
+        "scale_y": 8.0,
+        "folds": 0.0,
+        "iterations": 4.0,
+        "persistence": 0.55,
+        "offset": 0.0
+      },
+      "seed_int": 2481920374,
+      "type": "fbm2"
+    },
+    {
+      "name": "calcite_src",
+      "node_position": {
+        "x": 0.0,
+        "y": -630.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 2.0,
+        "scale_y": 4.0,
+        "folds": 0.0,
+        "iterations": 6.0,
+        "persistence": 0.55,
+        "offset": 0.0
+      },
+      "seed_int": 3918273645,
+      "type": "fbm2"
+    },
+    {
+      "name": "calcite_warp",
+      "node_position": {
+        "x": 280.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "mode": 0,
+        "amount": 0.35,
+        "eps": 0.08
+      },
+      "seed_int": 0,
+      "type": "warp"
+    },
+    {
+      "name": "vein_primary_vor",
+      "node_position": {
+        "x": 0.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "scale_x": 3.0,
+        "scale_y": 2.0,
+        "stretch_x": 1.0,
+        "stretch_y": 1.0,
+        "intensity": 1.0,
+        "randomness": 0.9
+      },
+      "seed_int": 847291034,
+      "type": "voronoi2"
+    },
+    {
+      "name": "vein_warp_1",
+      "node_position": {
+        "x": 280.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "mode": 0,
+        "amount": 0.2,
+        "eps": 0.08
+      },
+      "seed_int": 0,
+      "type": "warp"
+    },
+    {
+      "name": "vein_warp_2",
+      "node_position": {
+        "x": 560.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "mode": 0,
+        "amount": 0.035,
+        "eps": 0.04
+      },
+      "seed_int": 0,
+      "type": "warp"
+    },
+    {
+      "name": "vein_primary_mask",
+      "node_position": {
+        "x": 840.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "value": 0.012,
+        "width": 0.022,
+        "invert": true
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "vein_sec_src",
+      "node_position": {
+        "x": 0.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 5.0,
+        "scale_y": 3.0,
+        "folds": 1.0,
+        "iterations": 4.0,
+        "persistence": 0.42,
+        "offset": 0.0
+      },
+      "seed_int": 1928374655,
+      "type": "fbm2"
+    },
+    {
+      "name": "vein_sec_warp",
+      "node_position": {
+        "x": 280.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "mode": 0,
+        "amount": 0.16,
+        "eps": 0.08
+      },
+      "seed_int": 0,
+      "type": "warp"
+    },
+    {
+      "name": "vein_sec_mask",
+      "node_position": {
+        "x": 560.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "value": 0.012,
+        "width": 0.022,
+        "invert": true
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "vein_sec_attenuate",
+      "node_position": {
+        "x": 840.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.4,
+        "clamp": true
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "vein_combined",
+      "node_position": {
+        "x": 1960.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": true
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "micro_scratches",
+      "node_position": {
+        "x": 0.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "length": 0.09,
+        "width": 0.04,
+        "layers": 10.0,
+        "waviness": 0.35,
+        "angle": 0.0,
+        "randomness": 0.95
+      },
+      "seed_int": 3344556677,
+      "type": "scratches2"
+    },
+    {
+      "name": "scratches_inv",
+      "node_position": {
+        "x": 280.0,
+        "y": -180.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    },
+    {
+      "name": "marble_body_col",
+      "node_position": {
+        "x": 560.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.745098,
+              "g": 0.772549,
+              "pos": 0.0,
+              "r": 0.784314
+            },
+            {
+              "a": 1.0,
+              "b": 0.839216,
+              "g": 0.862745,
+              "pos": 0.5,
+              "r": 0.870588
+            },
+            {
+              "a": 1.0,
+              "b": 0.894118,
+              "g": 0.917647,
+              "pos": 1.0,
+              "r": 0.92549
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "vein_col",
+      "node_position": {
+        "x": 560.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.388235,
+              "g": 0.360784,
+              "pos": 0.0,
+              "r": 0.345098
+            },
+            {
+              "a": 1.0,
+              "b": 0.498039,
+              "g": 0.470588,
+              "pos": 0.5,
+              "r": 0.454902
+            },
+            {
+              "a": 1.0,
+              "b": 0.588235,
+              "g": 0.568627,
+              "pos": 1.0,
+              "r": 0.556863
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "albedo_mix",
+      "node_position": {
+        "x": 2240.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "blend_type1": 0,
+        "amount1": 0.82
+      },
+      "seed_int": 0,
+      "type": "blend2",
+      "generic_size": 1
+    },
+    {
+      "name": "vein_recess",
+      "node_position": {
+        "x": 1120.0,
+        "y": 90.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    },
+    {
+      "name": "height_final",
+      "node_position": {
+        "x": 1400.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "blend_type1": 0,
+        "blend_type2": 10,
+        "amount1": 0.2,
+        "amount2": 0.12
+      },
+      "seed_int": 0,
+      "type": "blend2",
+      "generic_size": 2
+    },
+    {
+      "name": "polish_rough",
+      "node_position": {
+        "x": 560.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.094118,
+              "g": 0.094118,
+              "pos": 0.0,
+              "r": 0.094118
+            },
+            {
+              "a": 1.0,
+              "b": 0.141176,
+              "g": 0.141176,
+              "pos": 0.5,
+              "r": 0.141176
+            },
+            {
+              "a": 1.0,
+              "b": 0.188235,
+              "g": 0.188235,
+              "pos": 1.0,
+              "r": 0.188235
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "vein_rough",
+      "node_position": {
+        "x": 0.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "color": 0.36
+      },
+      "seed_int": 0,
+      "type": "uniform_greyscale"
+    },
+    {
+      "name": "rough_mix",
+      "node_position": {
+        "x": 2240.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "blend_type1": 0,
+        "blend_type2": 3,
+        "amount1": 0.6,
+        "amount2": 0.18
+      },
+      "seed_int": 0,
+      "type": "blend2",
+      "generic_size": 2
+    },
+    {
+      "name": "normal_out",
+      "node_position": {
+        "x": 1680.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "param2": 0,
+        "size": 10,
+        "strength": 0.03,
+        "buffer": 1
+      },
+      "seed_int": 0,
+      "type": "normal_map2"
+    },
+    {
+      "name": "ao_out",
+      "node_position": {
+        "x": 1680.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "param0": 10,
+        "param2": 0.25,
+        "param1": 8.0,
+        "param3": 1.0
+      },
+      "seed_int": 0,
+      "type": "occlusion2"
+    },
+    {
+      "name": "height_to_depth",
+      "node_position": {
+        "x": 1680.0,
+        "y": -90.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    },
+    {
+      "name": "vein_halo",
+      "node_position": {
+        "x": 840.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "value": 0.05,
+        "width": 0.12,
+        "invert": true
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "vein_strength",
+      "node_position": {
+        "x": 0.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 4.0,
+        "scale_y": 4.0,
+        "folds": 0,
+        "iterations": 3.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 1911843211,
+      "type": "fbm2"
+    },
+    {
+      "name": "vein_zone",
+      "node_position": {
+        "x": 280.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "value": 0.48,
+        "width": 0.35,
+        "invert": false
+      },
+      "seed_int": 0,
+      "type": "tones_step"
+    },
+    {
+      "name": "halo_soft",
+      "node_position": {
+        "x": 1120.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.32,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "vein_plus",
+      "node_position": {
+        "x": 1400.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "op": 14,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    },
+    {
+      "name": "vein_fade",
+      "node_position": {
+        "x": 1680.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 0,
+      "type": "math"
+    }
+  ],
+  "parameters": {},
+  "type": "graph"
+}

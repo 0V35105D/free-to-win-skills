@@ -1,0 +1,305 @@
+{
+  "connections": [
+    {
+      "from": "cells",
+      "from_port": 1,
+      "to": "repeat",
+      "to_port": 0
+    },
+    {
+      "from": "tooth",
+      "from_port": 0,
+      "to": "pebble",
+      "to_port": 0
+    },
+    {
+      "from": "repeat",
+      "from_port": 0,
+      "to": "pebble",
+      "to_port": 1
+    },
+    {
+      "from": "pebble",
+      "from_port": 0,
+      "to": "base",
+      "to_port": 0
+    },
+    {
+      "from": "pebble",
+      "from_port": 0,
+      "to": "rough",
+      "to_port": 0
+    },
+    {
+      "from": "pebble",
+      "from_port": 0,
+      "to": "norm",
+      "to_port": 0
+    },
+    {
+      "from": "pebble",
+      "from_port": 0,
+      "to": "ao",
+      "to_port": 0
+    },
+    {
+      "from": "base",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "rough",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "pebble",
+      "from_port": 0,
+      "to": "height_to_depth",
+      "to_port": 0
+    },
+    {
+      "from": "height_to_depth",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 6
+    },
+    {
+      "from": "norm",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    },
+    {
+      "from": "metal",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 1
+    },
+    {
+      "from": "ao",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 5
+    }
+  ],
+  "label": "material",
+  "name": "material",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "nodes": [
+    {
+      "export_paths": {},
+      "name": "Material",
+      "node_position": {
+        "x": 1120.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "albedo_color": {
+          "a": 1.0,
+          "b": 1.0,
+          "g": 1.0,
+          "r": 1.0,
+          "type": "Color"
+        },
+        "ao": 1.0,
+        "depth_scale": 0.5,
+        "emission_energy": 1.0,
+        "flags_transparent": false,
+        "metallic": 1.0,
+        "normal": 1.0,
+        "roughness": 1.0,
+        "size": 10,
+        "sss": 0.0
+      },
+      "seed_int": 0,
+      "type": "material"
+    },
+    {
+      "name": "cells",
+      "node_position": {
+        "x": 0.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "scale_x": 32.0,
+        "scale_y": 32.0,
+        "stretch_x": 1,
+        "stretch_y": 1,
+        "intensity": 1,
+        "randomness": 0.85
+      },
+      "seed_int": 1708123911,
+      "type": "voronoi2"
+    },
+    {
+      "name": "repeat",
+      "node_position": {
+        "x": 280.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "translate_x": 0,
+        "translate_y": 0,
+        "rotate": 0,
+        "scale_x": 0.25,
+        "scale_y": 0.25,
+        "mode": 1
+      },
+      "seed_int": 0,
+      "type": "transform2"
+    },
+    {
+      "name": "tooth",
+      "node_position": {
+        "x": 0.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 32.0,
+        "scale_y": 32.0,
+        "folds": 0,
+        "iterations": 4.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 1735494762,
+      "type": "fbm2"
+    },
+    {
+      "name": "pebble",
+      "node_position": {
+        "x": 560.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "blend_type": 0,
+        "amount": 0.27
+      },
+      "seed_int": 0,
+      "type": "blend"
+    },
+    {
+      "name": "base",
+      "node_position": {
+        "x": 840.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.188235,
+              "g": 0.168627,
+              "pos": 0.0,
+              "r": 0.152941
+            },
+            {
+              "a": 1.0,
+              "b": 0.215686,
+              "g": 0.196078,
+              "pos": 1.0,
+              "r": 0.180392
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "rough",
+      "node_position": {
+        "x": 840.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.74902,
+              "g": 0.74902,
+              "pos": 0.0,
+              "r": 0.74902
+            },
+            {
+              "a": 1.0,
+              "b": 0.54902,
+              "g": 0.54902,
+              "pos": 1.0,
+              "r": 0.54902
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 0,
+      "type": "colorize"
+    },
+    {
+      "name": "norm",
+      "node_position": {
+        "x": 840.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "param2": 0,
+        "size": 10,
+        "strength": 0.19,
+        "buffer": 1
+      },
+      "seed_int": 0,
+      "type": "normal_map2"
+    },
+    {
+      "name": "ao",
+      "node_position": {
+        "x": 840.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "param0": 10,
+        "param2": 0.35,
+        "param1": 5.0,
+        "param3": 1
+      },
+      "seed_int": 0,
+      "type": "occlusion2"
+    },
+    {
+      "name": "metal",
+      "node_position": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "color": 0.0
+      },
+      "seed_int": 1844978166,
+      "type": "uniform_greyscale"
+    },
+    {
+      "name": "height_to_depth",
+      "node_position": {
+        "x": 840.0,
+        "y": 0.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    }
+  ],
+  "parameters": {},
+  "type": "graph"
+}

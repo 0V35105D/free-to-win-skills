@@ -1,0 +1,1669 @@
+{
+  "connections": [
+    {
+      "from": "edge_crumble",
+      "from_port": 0,
+      "to": "crumble_amt",
+      "to_port": 0
+    },
+    {
+      "from": "bed_sway",
+      "from_port": 0,
+      "to": "bed_bend",
+      "to_port": 0
+    },
+    {
+      "from": "crumble_amt",
+      "from_port": 0,
+      "to": "bed_bend",
+      "to_port": 1
+    },
+    {
+      "from": "bed_height_profile",
+      "from_port": 0,
+      "to": "beds_bent",
+      "to_port": 0
+    },
+    {
+      "from": "bed_bend",
+      "from_port": 0,
+      "to": "beds_bent",
+      "to_port": 2
+    },
+    {
+      "from": "beds_bent",
+      "from_port": 0,
+      "to": "beds_height",
+      "to_port": 0
+    },
+    {
+      "from": "bed_colour_profile",
+      "from_port": 0,
+      "to": "beds_colour",
+      "to_port": 0
+    },
+    {
+      "from": "bed_bend",
+      "from_port": 0,
+      "to": "beds_colour",
+      "to_port": 2
+    },
+    {
+      "from": "lamination",
+      "from_port": 0,
+      "to": "lamination_bent",
+      "to_port": 0
+    },
+    {
+      "from": "bed_bend",
+      "from_port": 0,
+      "to": "lamination_bent",
+      "to_port": 2
+    },
+    {
+      "from": "joint_blocks",
+      "from_port": 1,
+      "to": "joints_warped",
+      "to_port": 0
+    },
+    {
+      "from": "edge_crumble",
+      "from_port": 0,
+      "to": "joints_warped",
+      "to_port": 1
+    },
+    {
+      "from": "joints_warped",
+      "from_port": 0,
+      "to": "joint_lines",
+      "to_port": 0
+    },
+    {
+      "from": "beds_height",
+      "from_port": 0,
+      "to": "hard_beds",
+      "to_port": 0
+    },
+    {
+      "from": "joint_zone_noise",
+      "from_port": 0,
+      "to": "joint_zone",
+      "to_port": 0
+    },
+    {
+      "from": "joint_lines",
+      "from_port": 0,
+      "to": "joint_hard",
+      "to_port": 0
+    },
+    {
+      "from": "hard_beds",
+      "from_port": 0,
+      "to": "joint_hard",
+      "to_port": 1
+    },
+    {
+      "from": "joint_hard",
+      "from_port": 0,
+      "to": "joint_mask",
+      "to_port": 0
+    },
+    {
+      "from": "joint_zone",
+      "from_port": 0,
+      "to": "joint_mask",
+      "to_port": 1
+    },
+    {
+      "from": "joint_blocks",
+      "from_port": 2,
+      "to": "block_random",
+      "to_port": 0
+    },
+    {
+      "from": "block_random",
+      "from_port": 0,
+      "to": "block_offsets",
+      "to_port": 0
+    },
+    {
+      "from": "edge_crumble",
+      "from_port": 0,
+      "to": "block_offsets",
+      "to_port": 1
+    },
+    {
+      "from": "weather_pits",
+      "from_port": 0,
+      "to": "pits_warped",
+      "to_port": 0
+    },
+    {
+      "from": "edge_crumble",
+      "from_port": 0,
+      "to": "pits_warped",
+      "to_port": 1
+    },
+    {
+      "from": "pits_warped",
+      "from_port": 0,
+      "to": "pit_shape",
+      "to_port": 0
+    },
+    {
+      "from": "pit_zone_noise",
+      "from_port": 0,
+      "to": "pit_zone",
+      "to_port": 0
+    },
+    {
+      "from": "pit_shape",
+      "from_port": 0,
+      "to": "pit_mask",
+      "to_port": 0
+    },
+    {
+      "from": "pit_zone",
+      "from_port": 0,
+      "to": "pit_mask",
+      "to_port": 1
+    },
+    {
+      "from": "beds_height",
+      "from_port": 0,
+      "to": "h_beds",
+      "to_port": 0
+    },
+    {
+      "from": "h_beds",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 0
+    },
+    {
+      "from": "block_offsets",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 1
+    },
+    {
+      "from": "erosion_broad",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 3
+    },
+    {
+      "from": "lamination_bent",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 5
+    },
+    {
+      "from": "sand_grain",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 7
+    },
+    {
+      "from": "recess_floor",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 9
+    },
+    {
+      "from": "pit_mask",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 10
+    },
+    {
+      "from": "recess_floor",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 11
+    },
+    {
+      "from": "joint_mask",
+      "from_port": 0,
+      "to": "height_final",
+      "to_port": 12
+    },
+    {
+      "from": "lamination_bent",
+      "from_port": 0,
+      "to": "lamina_tone",
+      "to_port": 0
+    },
+    {
+      "from": "erosion_broad",
+      "from_port": 0,
+      "to": "stain_tone",
+      "to_port": 0
+    },
+    {
+      "from": "sand_grain",
+      "from_port": 0,
+      "to": "grain_tone",
+      "to_port": 0
+    },
+    {
+      "from": "height_final",
+      "from_port": 0,
+      "to": "recess_dirt",
+      "to_port": 0
+    },
+    {
+      "from": "beds_colour",
+      "from_port": 0,
+      "to": "albedo_final",
+      "to_port": 0
+    },
+    {
+      "from": "lamina_tone",
+      "from_port": 0,
+      "to": "albedo_final",
+      "to_port": 1
+    },
+    {
+      "from": "stain_tone",
+      "from_port": 0,
+      "to": "albedo_final",
+      "to_port": 3
+    },
+    {
+      "from": "grain_tone",
+      "from_port": 0,
+      "to": "albedo_final",
+      "to_port": 5
+    },
+    {
+      "from": "recess_dirt",
+      "from_port": 0,
+      "to": "albedo_final",
+      "to_port": 7
+    },
+    {
+      "from": "joint_dirt",
+      "from_port": 0,
+      "to": "albedo_final",
+      "to_port": 9
+    },
+    {
+      "from": "joint_mask",
+      "from_port": 0,
+      "to": "albedo_final",
+      "to_port": 10
+    },
+    {
+      "from": "beds_height",
+      "from_port": 0,
+      "to": "rough_beds",
+      "to_port": 0
+    },
+    {
+      "from": "rough_beds",
+      "from_port": 0,
+      "to": "rough_final",
+      "to_port": 0
+    },
+    {
+      "from": "sand_grain",
+      "from_port": 0,
+      "to": "rough_final",
+      "to_port": 1
+    },
+    {
+      "from": "height_final",
+      "from_port": 0,
+      "to": "normal_out",
+      "to_port": 0
+    },
+    {
+      "from": "height_final",
+      "from_port": 0,
+      "to": "ao_out",
+      "to_port": 0
+    },
+    {
+      "from": "albedo_final",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "rough_final",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "normal_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    },
+    {
+      "from": "ao_out",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 5
+    },
+    {
+      "from": "height_final",
+      "from_port": 0,
+      "to": "height_to_depth",
+      "to_port": 0
+    },
+    {
+      "from": "height_to_depth",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 6
+    }
+  ],
+  "label": "material",
+  "name": "material",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "nodes": [
+    {
+      "export_paths": {},
+      "name": "Material",
+      "node_position": {
+        "x": 3080.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "albedo_color": {
+          "a": 1.0,
+          "b": 1.0,
+          "g": 1.0,
+          "r": 1.0,
+          "type": "Color"
+        },
+        "ao": 1.0,
+        "depth_scale": 0.3,
+        "emission_energy": 1.0,
+        "flags_transparent": false,
+        "metallic": 0.0,
+        "normal": 1.0,
+        "roughness": 1.0,
+        "size": 10,
+        "sss": 0.0
+      },
+      "seed_int": 0,
+      "type": "material"
+    },
+    {
+      "name": "bed_sway",
+      "node_position": {
+        "x": 0.0,
+        "y": -720.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 2.0,
+        "scale_y": 3.0,
+        "folds": 0,
+        "iterations": 4.0,
+        "persistence": 0.45,
+        "offset": 0
+      },
+      "seed_int": 2654435761,
+      "type": "fbm2"
+    },
+    {
+      "name": "edge_crumble",
+      "node_position": {
+        "x": 0.0,
+        "y": -540.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 14.0,
+        "scale_y": 18.0,
+        "folds": 0,
+        "iterations": 5.0,
+        "persistence": 0.6,
+        "offset": 0
+      },
+      "seed_int": 1013904227,
+      "type": "fbm2"
+    },
+    {
+      "name": "crumble_amt",
+      "node_position": {
+        "x": 280.0,
+        "y": -450.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.22,
+        "clamp": false
+      },
+      "seed_int": 3668339988,
+      "type": "math"
+    },
+    {
+      "name": "bed_bend",
+      "node_position": {
+        "x": 560.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "op": 0,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 2027808454,
+      "type": "math"
+    },
+    {
+      "name": "bed_height_profile",
+      "node_position": {
+        "x": 0.0,
+        "y": -900.0
+      },
+      "parameters": {
+        "repeat": 1.0,
+        "rotate": 90.0,
+        "mirror": false,
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.760784,
+              "g": 0.760784,
+              "pos": 0.0,
+              "r": 0.760784
+            },
+            {
+              "a": 1.0,
+              "b": 0.721569,
+              "g": 0.721569,
+              "pos": 0.004,
+              "r": 0.721569
+            },
+            {
+              "a": 1.0,
+              "b": 0.721569,
+              "g": 0.721569,
+              "pos": 0.056,
+              "r": 0.721569
+            },
+            {
+              "a": 1.0,
+              "b": 0.298039,
+              "g": 0.298039,
+              "pos": 0.064,
+              "r": 0.298039
+            },
+            {
+              "a": 1.0,
+              "b": 0.298039,
+              "g": 0.298039,
+              "pos": 0.086,
+              "r": 0.298039
+            },
+            {
+              "a": 1.0,
+              "b": 0.858824,
+              "g": 0.858824,
+              "pos": 0.094,
+              "r": 0.858824
+            },
+            {
+              "a": 1.0,
+              "b": 0.858824,
+              "g": 0.858824,
+              "pos": 0.206,
+              "r": 0.858824
+            },
+            {
+              "a": 1.0,
+              "b": 0.419608,
+              "g": 0.419608,
+              "pos": 0.214,
+              "r": 0.419608
+            },
+            {
+              "a": 1.0,
+              "b": 0.419608,
+              "g": 0.419608,
+              "pos": 0.231,
+              "r": 0.419608
+            },
+            {
+              "a": 1.0,
+              "b": 0.678431,
+              "g": 0.678431,
+              "pos": 0.239,
+              "r": 0.678431
+            },
+            {
+              "a": 1.0,
+              "b": 0.678431,
+              "g": 0.678431,
+              "pos": 0.286,
+              "r": 0.678431
+            },
+            {
+              "a": 1.0,
+              "b": 0.239216,
+              "g": 0.239216,
+              "pos": 0.294,
+              "r": 0.239216
+            },
+            {
+              "a": 1.0,
+              "b": 0.239216,
+              "g": 0.239216,
+              "pos": 0.311,
+              "r": 0.239216
+            },
+            {
+              "a": 1.0,
+              "b": 0.921569,
+              "g": 0.921569,
+              "pos": 0.319,
+              "r": 0.921569
+            },
+            {
+              "a": 1.0,
+              "b": 0.921569,
+              "g": 0.921569,
+              "pos": 0.456,
+              "r": 0.921569
+            },
+            {
+              "a": 1.0,
+              "b": 0.501961,
+              "g": 0.501961,
+              "pos": 0.464,
+              "r": 0.501961
+            },
+            {
+              "a": 1.0,
+              "b": 0.501961,
+              "g": 0.501961,
+              "pos": 0.496,
+              "r": 0.501961
+            },
+            {
+              "a": 1.0,
+              "b": 0.298039,
+              "g": 0.298039,
+              "pos": 0.504,
+              "r": 0.298039
+            },
+            {
+              "a": 1.0,
+              "b": 0.298039,
+              "g": 0.298039,
+              "pos": 0.521,
+              "r": 0.298039
+            },
+            {
+              "a": 1.0,
+              "b": 0.760784,
+              "g": 0.760784,
+              "pos": 0.529,
+              "r": 0.760784
+            },
+            {
+              "a": 1.0,
+              "b": 0.760784,
+              "g": 0.760784,
+              "pos": 0.596,
+              "r": 0.760784
+            },
+            {
+              "a": 1.0,
+              "b": 0.4,
+              "g": 0.4,
+              "pos": 0.604,
+              "r": 0.4
+            },
+            {
+              "a": 1.0,
+              "b": 0.4,
+              "g": 0.4,
+              "pos": 0.656,
+              "r": 0.4
+            },
+            {
+              "a": 1.0,
+              "b": 0.839216,
+              "g": 0.839216,
+              "pos": 0.664,
+              "r": 0.839216
+            },
+            {
+              "a": 1.0,
+              "b": 0.839216,
+              "g": 0.839216,
+              "pos": 0.786,
+              "r": 0.839216
+            },
+            {
+              "a": 1.0,
+              "b": 0.258824,
+              "g": 0.258824,
+              "pos": 0.794,
+              "r": 0.258824
+            },
+            {
+              "a": 1.0,
+              "b": 0.258824,
+              "g": 0.258824,
+              "pos": 0.811,
+              "r": 0.258824
+            },
+            {
+              "a": 1.0,
+              "b": 0.639216,
+              "g": 0.639216,
+              "pos": 0.819,
+              "r": 0.639216
+            },
+            {
+              "a": 1.0,
+              "b": 0.639216,
+              "g": 0.639216,
+              "pos": 0.866,
+              "r": 0.639216
+            },
+            {
+              "a": 1.0,
+              "b": 0.458824,
+              "g": 0.458824,
+              "pos": 0.874,
+              "r": 0.458824
+            },
+            {
+              "a": 1.0,
+              "b": 0.458824,
+              "g": 0.458824,
+              "pos": 0.896,
+              "r": 0.458824
+            },
+            {
+              "a": 1.0,
+              "b": 0.8,
+              "g": 0.8,
+              "pos": 0.904,
+              "r": 0.8
+            },
+            {
+              "a": 1.0,
+              "b": 0.8,
+              "g": 0.8,
+              "pos": 0.996,
+              "r": 0.8
+            },
+            {
+              "a": 1.0,
+              "b": 0.760784,
+              "g": 0.760784,
+              "pos": 1.0,
+              "r": 0.760784
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 387276920,
+      "type": "gradient"
+    },
+    {
+      "name": "bed_colour_profile",
+      "node_position": {
+        "x": 0.0,
+        "y": -1080.0
+      },
+      "parameters": {
+        "repeat": 1.0,
+        "rotate": 90.0,
+        "mirror": false,
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.423529,
+              "g": 0.596078,
+              "pos": 0.0,
+              "r": 0.752941
+            },
+            {
+              "a": 1.0,
+              "b": 0.45098,
+              "g": 0.643137,
+              "pos": 0.003,
+              "r": 0.796078
+            },
+            {
+              "a": 1.0,
+              "b": 0.45098,
+              "g": 0.643137,
+              "pos": 0.057,
+              "r": 0.796078
+            },
+            {
+              "a": 1.0,
+              "b": 0.290196,
+              "g": 0.34902,
+              "pos": 0.063,
+              "r": 0.521569
+            },
+            {
+              "a": 1.0,
+              "b": 0.290196,
+              "g": 0.34902,
+              "pos": 0.087,
+              "r": 0.521569
+            },
+            {
+              "a": 1.0,
+              "b": 0.596078,
+              "g": 0.741176,
+              "pos": 0.093,
+              "r": 0.827451
+            },
+            {
+              "a": 1.0,
+              "b": 0.596078,
+              "g": 0.741176,
+              "pos": 0.207,
+              "r": 0.827451
+            },
+            {
+              "a": 1.0,
+              "b": 0.270588,
+              "g": 0.415686,
+              "pos": 0.213,
+              "r": 0.678431
+            },
+            {
+              "a": 1.0,
+              "b": 0.270588,
+              "g": 0.415686,
+              "pos": 0.232,
+              "r": 0.678431
+            },
+            {
+              "a": 1.0,
+              "b": 0.407843,
+              "g": 0.564706,
+              "pos": 0.238,
+              "r": 0.721569
+            },
+            {
+              "a": 1.0,
+              "b": 0.407843,
+              "g": 0.564706,
+              "pos": 0.287,
+              "r": 0.721569
+            },
+            {
+              "a": 1.0,
+              "b": 0.239216,
+              "g": 0.286275,
+              "pos": 0.293,
+              "r": 0.454902
+            },
+            {
+              "a": 1.0,
+              "b": 0.239216,
+              "g": 0.286275,
+              "pos": 0.312,
+              "r": 0.454902
+            },
+            {
+              "a": 1.0,
+              "b": 0.45098,
+              "g": 0.658824,
+              "pos": 0.318,
+              "r": 0.815686
+            },
+            {
+              "a": 1.0,
+              "b": 0.45098,
+              "g": 0.658824,
+              "pos": 0.457,
+              "r": 0.815686
+            },
+            {
+              "a": 1.0,
+              "b": 0.321569,
+              "g": 0.482353,
+              "pos": 0.463,
+              "r": 0.721569
+            },
+            {
+              "a": 1.0,
+              "b": 0.321569,
+              "g": 0.482353,
+              "pos": 0.497,
+              "r": 0.721569
+            },
+            {
+              "a": 1.0,
+              "b": 0.254902,
+              "g": 0.313725,
+              "pos": 0.503,
+              "r": 0.501961
+            },
+            {
+              "a": 1.0,
+              "b": 0.254902,
+              "g": 0.313725,
+              "pos": 0.522,
+              "r": 0.501961
+            },
+            {
+              "a": 1.0,
+              "b": 0.670588,
+              "g": 0.796078,
+              "pos": 0.528,
+              "r": 0.862745
+            },
+            {
+              "a": 1.0,
+              "b": 0.670588,
+              "g": 0.796078,
+              "pos": 0.597,
+              "r": 0.862745
+            },
+            {
+              "a": 1.0,
+              "b": 0.258824,
+              "g": 0.372549,
+              "pos": 0.603,
+              "r": 0.658824
+            },
+            {
+              "a": 1.0,
+              "b": 0.258824,
+              "g": 0.372549,
+              "pos": 0.657,
+              "r": 0.658824
+            },
+            {
+              "a": 1.0,
+              "b": 0.384314,
+              "g": 0.580392,
+              "pos": 0.663,
+              "r": 0.788235
+            },
+            {
+              "a": 1.0,
+              "b": 0.384314,
+              "g": 0.580392,
+              "pos": 0.787,
+              "r": 0.788235
+            },
+            {
+              "a": 1.0,
+              "b": 0.266667,
+              "g": 0.321569,
+              "pos": 0.793,
+              "r": 0.482353
+            },
+            {
+              "a": 1.0,
+              "b": 0.266667,
+              "g": 0.321569,
+              "pos": 0.812,
+              "r": 0.482353
+            },
+            {
+              "a": 1.0,
+              "b": 0.541176,
+              "g": 0.690196,
+              "pos": 0.818,
+              "r": 0.803922
+            },
+            {
+              "a": 1.0,
+              "b": 0.541176,
+              "g": 0.690196,
+              "pos": 0.867,
+              "r": 0.803922
+            },
+            {
+              "a": 1.0,
+              "b": 0.298039,
+              "g": 0.384314,
+              "pos": 0.873,
+              "r": 0.584314
+            },
+            {
+              "a": 1.0,
+              "b": 0.298039,
+              "g": 0.384314,
+              "pos": 0.897,
+              "r": 0.584314
+            },
+            {
+              "a": 1.0,
+              "b": 0.4,
+              "g": 0.54902,
+              "pos": 0.903,
+              "r": 0.709804
+            },
+            {
+              "a": 1.0,
+              "b": 0.4,
+              "g": 0.54902,
+              "pos": 0.997,
+              "r": 0.709804
+            },
+            {
+              "a": 1.0,
+              "b": 0.423529,
+              "g": 0.596078,
+              "pos": 1.0,
+              "r": 0.752941
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 3041712681,
+      "type": "gradient"
+    },
+    {
+      "name": "lamination",
+      "node_position": {
+        "x": 0.0,
+        "y": 360.0
+      },
+      "parameters": {
+        "noise": 0,
+        "scale_x": 3.0,
+        "scale_y": 60.0,
+        "folds": 0,
+        "iterations": 3.0,
+        "persistence": 0.6,
+        "offset": 0
+      },
+      "seed_int": 1401181147,
+      "type": "fbm2"
+    },
+    {
+      "name": "beds_bent",
+      "node_position": {
+        "x": 840.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "angle": 90.0,
+        "strength": 0.1
+      },
+      "seed_int": 4055616908,
+      "type": "directional_warp"
+    },
+    {
+      "name": "beds_height",
+      "node_position": {
+        "x": 1120.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "size": 10,
+        "filter": true,
+        "mipmap": true,
+        "f32": true
+      },
+      "seed_int": 2415085374,
+      "type": "buffer",
+      "version": 2
+    },
+    {
+      "name": "beds_colour",
+      "node_position": {
+        "x": 840.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "angle": 90.0,
+        "strength": 0.1
+      },
+      "seed_int": 774553840,
+      "type": "directional_warp"
+    },
+    {
+      "name": "lamination_bent",
+      "node_position": {
+        "x": 840.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "angle": 90.0,
+        "strength": 0.1
+      },
+      "seed_int": 3428989601,
+      "type": "directional_warp"
+    },
+    {
+      "name": "joint_blocks",
+      "node_position": {
+        "x": 0.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "scale_x": 4.0,
+        "scale_y": 9.0,
+        "stretch_x": 1.0,
+        "stretch_y": 1.0,
+        "intensity": 1.0,
+        "randomness": 0.9
+      },
+      "seed_int": 1788458067,
+      "type": "voronoi2"
+    },
+    {
+      "name": "joints_warped",
+      "node_position": {
+        "x": 280.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "mode": 0,
+        "amount": 0.03,
+        "eps": 0.02
+      },
+      "seed_int": 147926533,
+      "type": "warp"
+    },
+    {
+      "name": "joint_lines",
+      "node_position": {
+        "x": 560.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "value": 0.022,
+        "width": 0.035,
+        "invert": true
+      },
+      "seed_int": 2802362294,
+      "type": "tones_step"
+    },
+    {
+      "name": "hard_beds",
+      "node_position": {
+        "x": 1400.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "value": 0.6,
+        "width": 0.2,
+        "invert": false
+      },
+      "seed_int": 1161830760,
+      "type": "tones_step"
+    },
+    {
+      "name": "joint_zone_noise",
+      "node_position": {
+        "x": 0.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 5.0,
+        "scale_y": 4.0,
+        "folds": 0,
+        "iterations": 2.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 3816266521,
+      "type": "fbm2"
+    },
+    {
+      "name": "joint_zone",
+      "node_position": {
+        "x": 280.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "value": 0.52,
+        "width": 0.1,
+        "invert": false
+      },
+      "seed_int": 2175734987,
+      "type": "tones_step"
+    },
+    {
+      "name": "joint_hard",
+      "node_position": {
+        "x": 1680.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 535203453,
+      "type": "math"
+    },
+    {
+      "name": "joint_mask",
+      "node_position": {
+        "x": 1960.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 3189639214,
+      "type": "math"
+    },
+    {
+      "name": "block_random",
+      "node_position": {
+        "x": 280.0,
+        "y": -630.0
+      },
+      "parameters": {
+        "edgecolor": 0.5
+      },
+      "seed_int": 1549107680,
+      "type": "fill_to_random_grey2"
+    },
+    {
+      "name": "block_offsets",
+      "node_position": {
+        "x": 560.0,
+        "y": -90.0
+      },
+      "parameters": {
+        "mode": 0,
+        "amount": 0.03,
+        "eps": 0.02
+      },
+      "seed_int": 4203543441,
+      "type": "warp"
+    },
+    {
+      "name": "erosion_broad",
+      "node_position": {
+        "x": 0.0,
+        "y": -360.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 4.0,
+        "scale_y": 7.0,
+        "folds": 0,
+        "iterations": 5.0,
+        "persistence": 0.55,
+        "offset": 0
+      },
+      "seed_int": 2563011907,
+      "type": "fbm2"
+    },
+    {
+      "name": "sand_grain",
+      "node_position": {
+        "x": 0.0,
+        "y": 900.0
+      },
+      "parameters": {
+        "noise": 2,
+        "scale_x": 90.0,
+        "scale_y": 90.0,
+        "folds": 0,
+        "iterations": 4.0,
+        "persistence": 0.7,
+        "offset": 0
+      },
+      "seed_int": 922480373,
+      "type": "fbm2"
+    },
+    {
+      "name": "weather_pits",
+      "node_position": {
+        "x": 0.0,
+        "y": 1080.0
+      },
+      "parameters": {
+        "scale_x": 30.0,
+        "scale_y": 34.0,
+        "stretch_x": 1.0,
+        "stretch_y": 1.0,
+        "intensity": 1.0,
+        "randomness": 1.0
+      },
+      "seed_int": 3576916134,
+      "type": "voronoi2"
+    },
+    {
+      "name": "pits_warped",
+      "node_position": {
+        "x": 280.0,
+        "y": 450.0
+      },
+      "parameters": {
+        "mode": 0,
+        "amount": 0.03,
+        "eps": 0.02
+      },
+      "seed_int": 1936384600,
+      "type": "warp"
+    },
+    {
+      "name": "pit_shape",
+      "node_position": {
+        "x": 560.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.1,
+              "r": 1.0
+            },
+            {
+              "a": 1.0,
+              "b": 0.0,
+              "g": 0.0,
+              "pos": 0.45,
+              "r": 0.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 295853066,
+      "type": "colorize"
+    },
+    {
+      "name": "pit_zone_noise",
+      "node_position": {
+        "x": 0.0,
+        "y": 540.0
+      },
+      "parameters": {
+        "noise": 1,
+        "scale_x": 4.0,
+        "scale_y": 9.0,
+        "folds": 0,
+        "iterations": 3.0,
+        "persistence": 0.5,
+        "offset": 0
+      },
+      "seed_int": 2950288827,
+      "type": "fbm2"
+    },
+    {
+      "name": "pit_zone",
+      "node_position": {
+        "x": 280.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "value": 0.56,
+        "width": 0.1,
+        "invert": false
+      },
+      "seed_int": 1309757293,
+      "type": "tones_step"
+    },
+    {
+      "name": "pit_mask",
+      "node_position": {
+        "x": 840.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0,
+        "clamp": false
+      },
+      "seed_int": 3964193054,
+      "type": "math"
+    },
+    {
+      "name": "recess_floor",
+      "node_position": {
+        "x": 0.0,
+        "y": 720.0
+      },
+      "parameters": {
+        "color": 0.0
+      },
+      "seed_int": 2323661520,
+      "type": "uniform_greyscale"
+    },
+    {
+      "name": "h_beds",
+      "node_position": {
+        "x": 1400.0,
+        "y": -180.0
+      },
+      "parameters": {
+        "op": 2,
+        "default_in1": 0,
+        "default_in2": 0.6,
+        "clamp": false
+      },
+      "seed_int": 683129986,
+      "type": "math"
+    },
+    {
+      "name": "height_final",
+      "node_position": {
+        "x": 2240.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "blend_type1": 12,
+        "blend_type2": 12,
+        "blend_type3": 12,
+        "blend_type4": 12,
+        "blend_type5": 0,
+        "blend_type6": 0,
+        "amount1": 0.21,
+        "amount2": 0.18,
+        "amount3": 0.07,
+        "amount4": 0.035,
+        "amount5": 0.18,
+        "amount6": 0.35
+      },
+      "seed_int": 3337565747,
+      "type": "blend2",
+      "generic_size": 6
+    },
+    {
+      "name": "lamina_tone",
+      "node_position": {
+        "x": 1120.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.698039,
+              "g": 0.745098,
+              "pos": 0.2,
+              "r": 0.815686
+            },
+            {
+              "a": 1.0,
+              "b": 0.870588,
+              "g": 0.901961,
+              "pos": 0.5,
+              "r": 0.933333
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.75,
+              "r": 1.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 1697034213,
+      "type": "colorize"
+    },
+    {
+      "name": "stain_tone",
+      "node_position": {
+        "x": 280.0,
+        "y": 630.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.603922,
+              "g": 0.670588,
+              "pos": 0.25,
+              "r": 0.768627
+            },
+            {
+              "a": 1.0,
+              "b": 0.886275,
+              "g": 0.913725,
+              "pos": 0.55,
+              "r": 0.941176
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.8,
+              "r": 1.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 56502679,
+      "type": "colorize"
+    },
+    {
+      "name": "grain_tone",
+      "node_position": {
+        "x": 280.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.698039,
+              "g": 0.698039,
+              "pos": 0.25,
+              "r": 0.698039
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.7,
+              "r": 1.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 2710938440,
+      "type": "colorize"
+    },
+    {
+      "name": "recess_dirt",
+      "node_position": {
+        "x": 2520.0,
+        "y": 270.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.501961,
+              "g": 0.501961,
+              "pos": 0.2,
+              "r": 0.501961
+            },
+            {
+              "a": 1.0,
+              "b": 0.85098,
+              "g": 0.85098,
+              "pos": 0.48,
+              "r": 0.85098
+            },
+            {
+              "a": 1.0,
+              "b": 1.0,
+              "g": 1.0,
+              "pos": 0.75,
+              "r": 1.0
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 1070406906,
+      "type": "colorize"
+    },
+    {
+      "name": "joint_dirt",
+      "node_position": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "color": {
+          "a": 1.0,
+          "b": 0.180392,
+          "g": 0.219608,
+          "r": 0.329412,
+          "type": "Color"
+        }
+      },
+      "seed_int": 3724842667,
+      "type": "uniform"
+    },
+    {
+      "name": "albedo_final",
+      "node_position": {
+        "x": 2800.0,
+        "y": 0.0
+      },
+      "parameters": {
+        "blend_type1": 2,
+        "blend_type2": 2,
+        "blend_type3": 2,
+        "blend_type4": 2,
+        "blend_type5": 0,
+        "amount1": 0.8,
+        "amount2": 0.7,
+        "amount3": 0.55,
+        "amount4": 0.9,
+        "amount5": 0.65
+      },
+      "seed_int": 2084311133,
+      "type": "blend2",
+      "generic_size": 5
+    },
+    {
+      "name": "rough_beds",
+      "node_position": {
+        "x": 1400.0,
+        "y": 180.0
+      },
+      "parameters": {
+        "gradient": {
+          "interpolation": 1,
+          "points": [
+            {
+              "a": 1.0,
+              "b": 0.929412,
+              "g": 0.929412,
+              "pos": 0.25,
+              "r": 0.929412
+            },
+            {
+              "a": 1.0,
+              "b": 0.780392,
+              "g": 0.780392,
+              "pos": 0.9,
+              "r": 0.780392
+            }
+          ],
+          "type": "Gradient"
+        }
+      },
+      "seed_int": 443779599,
+      "type": "colorize"
+    },
+    {
+      "name": "rough_final",
+      "node_position": {
+        "x": 1680.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "blend_type1": 12,
+        "amount1": 0.06
+      },
+      "seed_int": 3098215360,
+      "type": "blend2"
+    },
+    {
+      "name": "normal_out",
+      "node_position": {
+        "x": 2520.0,
+        "y": 90.0
+      },
+      "parameters": {
+        "param2": 0,
+        "size": 10,
+        "strength": 0.75,
+        "buffer": 1
+      },
+      "seed_int": 1457683826,
+      "type": "normal_map2"
+    },
+    {
+      "name": "ao_out",
+      "node_position": {
+        "x": 2520.0,
+        "y": -270.0
+      },
+      "parameters": {
+        "param0": 10,
+        "param2": 2.0,
+        "param1": 32.0,
+        "param3": 1.0
+      },
+      "seed_int": 4112119587,
+      "type": "occlusion2"
+    },
+    {
+      "name": "height_to_depth",
+      "node_position": {
+        "x": 2520.0,
+        "y": -90.0
+      },
+      "parameters": {},
+      "seed_int": 0,
+      "type": "invert"
+    }
+  ],
+  "parameters": {},
+  "type": "graph"
+}
