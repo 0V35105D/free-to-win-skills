@@ -11,14 +11,15 @@ the user has already told you. If they only want to change the guards, go straig
 ## 1. Look first
 
 - Read `.ftw-lock.json` (installed profile), `.claude/hooks/guard_config.json` (guard choices, if any), and
-  `AGENTS.md`. Look for `project.godot` or `package.json`.
+  `AGENTS.md`. Use the Read tool: the guard asks for approval when a shell command that runs programs names the guard
+  file. Look for `project.godot` or `package.json`.
 - Check what is installed: `godot --version`, `blender --version`, `node --version`, `ffmpeg -version`. Report what is
   missing. Install nothing without a yes.
 
 ## 2. The game and the software
 
-Ask what they want to make: a sentence or two on the game, 2D or 3D, and where it should be played. Then ask which
-software they want to use. Suggest an answer, but let them choose.
+First ask only what they want to make: a sentence or two on the game, 2D or 3D, and where it should be played. Wait for
+the answer. Then, in a new round, ask which software they want to use, and suggest the row that fits their answer.
 
 | They want | Profile |
 | --- | --- |
@@ -55,9 +56,10 @@ whether to keep the defaults or change them:
 
 Show the game summary, software, profile and guard choices together. After a yes:
 
-1. **Profile**, if it changes. Ask for the folder of their suite checkout, then run
-   `python3 <suite>/scripts/install.py install --profile <profile> --target .`. If it reports a local edit or an existing
-   file, show the user. Do not add `--force` yourself.
+1. **Profile**, if it changes. Look for the `free-to-win-skills` folder they cloned, starting with
+   `../free-to-win-skills`; ask where it is only if it is not there. Then run
+   `python3 <free-to-win-skills>/scripts/install.py install --profile <profile> --target .`. If it reports a local edit
+   or an existing file, show the user. Do not add `--force` yourself.
 2. **Guards.** Write `.claude/hooks/guard_config.json` with the Write tool. Claude Code asks the user to approve it.
 
    ```json
@@ -77,7 +79,7 @@ Show the game summary, software, profile and guard choices together. After a yes
 
 - `python3 -B .claude/hooks/class1_guard.py --show` must exit 0 and print the choices they made. An invalid file blocks
   every category until it is fixed.
-- `python3 <suite>/scripts/install.py check --target .` must print `OK`.
+- `python3 <free-to-win-skills>/scripts/install.py check --target .` must print `OK`.
 - Tell them to restart Claude Code if the profile changed, so new skills and hooks load.
 - Be honest about the limit: the guard reads commands and tool names. It cannot see what a script does once it runs, so
   paid API keys should stay out of the agent's environment.

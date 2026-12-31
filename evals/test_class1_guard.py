@@ -806,7 +806,10 @@ class TestClass1Guard(unittest.TestCase):
             for cmd in (f"echo '{{}}' > {path}", f"rm {path}", f"sed -i s/block/allow/ {path}", f"cp x .claude/hooks/guard_con''fig.json", f"bash -c 'rm {path}'"):
                 with self.subTest(cmd):
                     self.assert_asks(bash_payload(cmd), script=guard, msg=cmd)
-            for cmd in (f"cat {path}", f"git add {path}"):
+            for cmd in (f"cat x 2>&1 > {path}", f"cat {path} > {path}", f"echo x &> {path}", f"echo x >& {path}", f"cat {path} 2>&1 | tee {path}"):
+                with self.subTest(cmd):
+                    self.assert_asks(bash_payload(cmd), script=guard, msg=cmd)
+            for cmd in (f"cat {path}", f"git add {path}", f"cat {path} 2>&1", f"ls -la .; cat {path} 2>/dev/null"):
                 with self.subTest(cmd):
                     self.assert_allowed(bash_payload(cmd), script=guard, msg=cmd)
             show = subprocess.run([sys.executable, "-B", str(guard), "--show"], text=True, capture_output=True, timeout=5, check=False)

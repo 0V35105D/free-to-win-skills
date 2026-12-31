@@ -22,6 +22,7 @@ import json
 import re
 import sys
 from dataclasses import dataclass
+from itertools import zip_longest
 from pathlib import Path
 from typing import Any
 
@@ -183,6 +184,8 @@ SEGMENT_OPS = frozenset({";", "&&", "||", "|", "|&", "&", ";;", "(", ")"})
 REDIRECT_OPS = frozenset({"<", ">", ">>", "<>", ">&", "<&", "&>", "&>>", "<<<", "<<", "<<-"})
 FD_NUM_PREFIX_RE = re.compile(r"^\d+$")
 WRITE_OPS = frozenset({">", ">>", "<>", ">&", "&>", "&>>"})
+# Redirecting to another stream or to /dev/null, as in "2>&1", changes no file.
+HARMLESS_TARGET_RE = re.compile(r"\d+|-|/dev/null")
 SHELL_KEYWORDS = frozenset(
     {"if", "then", "else", "elif", "fi", "do", "done", "while", "until", "for", "in", "!", "coproc"}
 )
@@ -1933,7 +1936,10 @@ def _check_shell_command(command: str, depth: int = 0, *, ansi_c: bool = True) -
             _decide_host(host, "command contacts paid API host")
         if names_config:
             ASKS.append(f"command may change {CONFIG_NAME}, which holds the spending rules")
-    elif names_config and any(tok.kind == "OP" and tok.value in WRITE_OPS for tok in tokens):
+    elif names_config and any(
+        op.kind == "OP" and op.value in WRITE_OPS and not (target and HARMLESS_TARGET_RE.fullmatch(target.value))
+        for op, target in zip_longest(tokens, tokens[1:])
+    ):
         ASKS.append(f"command may change {CONFIG_NAME}, which holds the spending rules")
     for seg in _split_segments(tokens):
         cmd_words = _strip_redirections_and_prefixes(seg)
